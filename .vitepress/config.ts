@@ -94,10 +94,37 @@ export default defineMd3Config({
           text: "Guide",
           items: [
             { text: "What is vpay?", link: "/guide/what-is-vpay" },
-            { text: "What works today", link: "/guide/status", items: [{ text: "Sandbox evidence and the road to an MVP", link: "/guide/status-evidence" }] },
+            {
+              text: "What works today",
+              link: "/guide/status",
+              items: [
+                {
+                  text: "Sandbox evidence and the road to an MVP",
+                  link: "/guide/status-evidence",
+                },
+              ],
+            },
             { text: "Core concepts", link: "/guide/concepts" },
-            { text: "Run it locally", link: "/guide/quickstart", items: [{ text: "Run the binaries and the tests", link: "/guide/quickstart-binaries" }] },
-            { text: "Architecture decisions", link: "/guide/decisions", items: [{ text: "Architecture decisions by area", link: "/guide/decisions-by-area" }] },
+            {
+              text: "Run it locally",
+              link: "/guide/quickstart",
+              items: [
+                {
+                  text: "Run the binaries and the tests",
+                  link: "/guide/quickstart-binaries",
+                },
+              ],
+            },
+            {
+              text: "Architecture decisions",
+              link: "/guide/decisions",
+              items: [
+                {
+                  text: "Architecture decisions by area",
+                  link: "/guide/decisions-by-area",
+                },
+              ],
+            },
           ],
         },
         {
@@ -105,8 +132,26 @@ export default defineMd3Config({
           items: [
             { text: "Payment lifecycle", link: "/payments/lifecycle" },
             { text: "Money", link: "/payments/money" },
-            { text: "Crash safety", link: "/payments/crash-safety", items: [{ text: "Two-step and redirect rails", link: "/payments/crash-safety-other-rails" }] },
-            { text: "The reconciler", link: "/payments/reconciler", items: [{ text: "Timers and callbacks", link: "/payments/reconciler-callbacks" }] },
+            {
+              text: "Crash safety",
+              link: "/payments/crash-safety",
+              items: [
+                {
+                  text: "Two-step and redirect rails",
+                  link: "/payments/crash-safety-other-rails",
+                },
+              ],
+            },
+            {
+              text: "The reconciler",
+              link: "/payments/reconciler",
+              items: [
+                {
+                  text: "Timers and callbacks",
+                  link: "/payments/reconciler-callbacks",
+                },
+              ],
+            },
             { text: "The ledger", link: "/payments/ledger" },
             { text: "Failures", link: "/payments/failures" },
             { text: "Errors", link: "/payments/errors" },
@@ -115,10 +160,42 @@ export default defineMd3Config({
         {
           text: "Rails",
           items: [
-            { text: "The provider port", link: "/rails/provider-port", items: [{ text: "Capabilities and callbacks", link: "/rails/provider-port-capabilities" }, { text: "Stub rails and new rails", link: "/rails/provider-port-rails" }] },
-            { text: "MTN MoMo", link: "/rails/mtn-momo", items: [{ text: "Credentials, refunds and the sandbox", link: "/rails/mtn-momo-operations" }] },
+            {
+              text: "The provider port",
+              link: "/rails/provider-port",
+              items: [
+                {
+                  text: "Capabilities and callbacks",
+                  link: "/rails/provider-port-capabilities",
+                },
+                {
+                  text: "Stub rails and new rails",
+                  link: "/rails/provider-port-rails",
+                },
+              ],
+            },
+            {
+              text: "MTN MoMo",
+              link: "/rails/mtn-momo",
+              items: [
+                {
+                  text: "Credentials, refunds and the sandbox",
+                  link: "/rails/mtn-momo-operations",
+                },
+              ],
+            },
             { text: "Orange Money", link: "/rails/orange-money" },
-            { text: "Notch Pay", link: "/rails/notchpay", items: [{ text: "The push payment", link: "/rails/notchpay-payment" }, { text: "Configuration and callbacks", link: "/rails/notchpay-callbacks" }] },
+            {
+              text: "Notch Pay",
+              link: "/rails/notchpay",
+              items: [
+                { text: "The push payment", link: "/rails/notchpay-payment" },
+                {
+                  text: "Configuration and callbacks",
+                  link: "/rails/notchpay-callbacks",
+                },
+              ],
+            },
             {
               text: "Account-holder lookup",
               link: "/rails/account-holder-lookup",
@@ -128,9 +205,27 @@ export default defineMd3Config({
         {
           text: "Merchant API",
           items: [
-            { text: "Overview", link: "/api/", items: [{ text: "Payment methods, idempotency and refunds", link: "/api/requests" }] },
+            {
+              text: "Overview",
+              link: "/api/",
+              items: [
+                {
+                  text: "Payment methods, idempotency and refunds",
+                  link: "/api/requests",
+                },
+              ],
+            },
             { text: "Signed requests", link: "/api/signed-requests" },
-            { text: "Authentication", link: "/api/authentication", items: [{ text: "The token handshake", link: "/api/authentication-handshake" }] },
+            {
+              text: "Authentication",
+              link: "/api/authentication",
+              items: [
+                {
+                  text: "The token handshake",
+                  link: "/api/authentication-handshake",
+                },
+              ],
+            },
             { text: "Webhooks", link: "/api/webhooks" },
             { text: "Customers", link: "/api/customers" },
             { text: "Invoices", link: "/api/invoices" },
@@ -141,17 +236,44 @@ export default defineMd3Config({
         {
           text: "Checkout",
           items: [
-            { text: "Hosted checkout", link: "/checkout/hosted", items: [{ text: "The hosted checkout page", link: "/checkout/hosted-page" }] },
+            {
+              text: "Hosted checkout",
+              link: "/checkout/hosted",
+              items: [
+                {
+                  text: "The hosted checkout page",
+                  link: "/checkout/hosted-page",
+                },
+              ],
+            },
             { text: "Browser checkout", link: "/checkout/browser" },
             { text: "Mobile checkout", link: "/checkout/mobile" },
-            { text: "Tauri checkout", link: "/checkout/tauri", items: [{ text: "The flow and each platform", link: "/checkout/tauri-platforms" }] },
+            {
+              text: "Tauri checkout",
+              link: "/checkout/tauri",
+              items: [
+                {
+                  text: "The flow and each platform",
+                  link: "/checkout/tauri-platforms",
+                },
+              ],
+            },
           ],
         },
         {
           text: "SDKs",
           items: [
             { text: "Overview and parity", link: "/sdks/" },
-            { text: "Node.js", link: "/sdks/nodejs", items: [{ text: "Errors, webhooks and tests", link: "/sdks/nodejs-errors" }] },
+            {
+              text: "Node.js",
+              link: "/sdks/nodejs",
+              items: [
+                {
+                  text: "Errors, webhooks and tests",
+                  link: "/sdks/nodejs-errors",
+                },
+              ],
+            },
             { text: "Rust", link: "/sdks/rust" },
             { text: "Flutter", link: "/sdks/flutter" },
             { text: "Stripe-compatible SDKs", link: "/sdks/stripe" },
@@ -161,15 +283,52 @@ export default defineMd3Config({
           text: "Dashboard",
           items: [
             { text: "The merchant dashboard", link: "/dashboard/" },
-            { text: "Staff sign-in", link: "/dashboard/authentication", items: [{ text: "Staff sign-in", link: "/dashboard/authentication-staff" }] },
+            {
+              text: "Staff sign-in",
+              link: "/dashboard/authentication",
+              items: [
+                {
+                  text: "Staff sign-in",
+                  link: "/dashboard/authentication-staff",
+                },
+              ],
+            },
           ],
         },
         {
           text: "Operate",
           items: [
-            { text: "Configuration", link: "/operate/configuration", items: [{ text: "Credentials and boot rules", link: "/operate/configuration-credentials" }] },
-            { text: "Deployment", link: "/operate/deployment", items: [{ text: "Deployment on Kubernetes", link: "/operate/deployment-kubernetes" }] },
-            { text: "Runbooks", link: "/operate/runbooks", items: [{ text: "Incidents", link: "/operate/runbooks-incidents" }, { text: "Running it yourself", link: "/operate/runbooks-self-hosted" }] },
+            {
+              text: "Configuration",
+              link: "/operate/configuration",
+              items: [
+                {
+                  text: "Credentials and boot rules",
+                  link: "/operate/configuration-credentials",
+                },
+              ],
+            },
+            {
+              text: "Deployment",
+              link: "/operate/deployment",
+              items: [
+                {
+                  text: "Deployment on Kubernetes",
+                  link: "/operate/deployment-kubernetes",
+                },
+              ],
+            },
+            {
+              text: "Runbooks",
+              link: "/operate/runbooks",
+              items: [
+                { text: "Incidents", link: "/operate/runbooks-incidents" },
+                {
+                  text: "Running it yourself",
+                  link: "/operate/runbooks-self-hosted",
+                },
+              ],
+            },
           ],
         },
         {
