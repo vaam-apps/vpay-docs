@@ -163,7 +163,23 @@ for (const p of pages) {
 }
 
 // ---- docs -> vpay ----------------------------------------------------------------
-const exists = (path) => existsSync(join(vpay, path.replace(/\/+$/, "")));
+// A page that left vpay on 2026-12-03 is checked at the archive commit, the
+// last that has it (vpay.lock.json's `vpay.archive`). Needs a full clone.
+const archive = lock.vpay.archive;
+const archived = (path) =>
+  !!archive &&
+  archive.prefixes.some((prefix) =>
+    prefix.endsWith("/")
+      ? path.startsWith(prefix) || `${path}/` === prefix
+      : path === prefix,
+  );
+const exists = (path) => {
+  const clean = path.replace(/\/+$/, "");
+  if (existsSync(join(vpay, clean))) return true;
+  return (
+    archived(clean) && git("cat-file", "-e", `${archive.ref}:${clean}`) !== null
+  );
+};
 for (const p of pages) {
   for (const s of p.sources) {
     if (!exists(s))

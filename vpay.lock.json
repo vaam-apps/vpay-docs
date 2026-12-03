@@ -9,6 +9,24 @@
     "previous": {
       "tag": "v0.15.0",
       "ref": "de8a7b7286f0c6889fd9f58893c91bddbec6c40c"
+    },
+    "archive": {
+      "//": "vpay's long docs left the repository on 2026-12-03 (the maintainers' private records hold them now). A `sources:` path or `vpay:` link under one of these prefixes is read, and linked, at this commit: the last one that holds them. verify-parity checks it exists there.",
+      "ref": "1deb2873dfda4398b2438dd5498b6264681b7d34",
+      "prefixes": [
+        "docs/adr/",
+        "docs/flows/",
+        "docs/plans/",
+        "docs/reference/",
+        "docs/rfc/",
+        "docs/runbooks/",
+        "docs/security/",
+        "docs/status/",
+        "docs/status.md",
+        "docs/open-decisions.md",
+        "docs/sdks/parity.md",
+        "docs/api/mcp-parity.md"
+      ]
     }
   },
   "skills": {
