@@ -96,7 +96,7 @@ export default defineMd3Config({
             { text: "What is vpay?", link: "/guide/what-is-vpay" },
             { text: "What works today", link: "/guide/status", items: [{ text: "Sandbox evidence and the road to an MVP", link: "/guide/status-evidence" }] },
             { text: "Core concepts", link: "/guide/concepts" },
-            { text: "Run it locally", link: "/guide/quickstart" },
+            { text: "Run it locally", link: "/guide/quickstart", items: [{ text: "Run the binaries and the tests", link: "/guide/quickstart-binaries" }] },
             { text: "Architecture decisions", link: "/guide/decisions", items: [{ text: "Architecture decisions by area", link: "/guide/decisions-by-area" }] },
           ],
         },
