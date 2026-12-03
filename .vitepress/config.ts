@@ -130,7 +130,7 @@ export default defineMd3Config({
           items: [
             { text: "Overview", link: "/api/", items: [{ text: "Payment methods, idempotency and refunds", link: "/api/requests" }] },
             { text: "Signed requests", link: "/api/signed-requests" },
-            { text: "Authentication", link: "/api/authentication" },
+            { text: "Authentication", link: "/api/authentication", items: [{ text: "The token handshake", link: "/api/authentication-handshake" }] },
             { text: "Webhooks", link: "/api/webhooks" },
             { text: "Customers", link: "/api/customers" },
             { text: "Invoices", link: "/api/invoices" },
