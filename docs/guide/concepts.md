@@ -123,7 +123,7 @@ The core never asks _which_ rail it is talking to. It reads the rail's declared
 | `supports_partial_refunds` | `true`     | `false`        | `true`     |
 
 That is three of the eleven the port declares; the others are listed on
-[the provider port](/rails/provider-port#branch-on-capabilities-never-on-provider-codes).
+[the provider port](/rails/provider-port-capabilities#branch-on-capabilities-never-on-provider-codes).
 
 Code outside an adapter crate that branches on a provider code, as in
 `if provider == "mtn_momo"`, is a defect. Adding a rail means making the one

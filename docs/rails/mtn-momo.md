@@ -41,7 +41,7 @@ Agents working on this adapter should load [vpay-mtn-momo](skill:vpay-mtn-momo).
 
 A push rail is only safe if two things hold, because the payer's phone starts
 buzzing _before_ vpay learns whether its own request succeeded
-([the provider port](/rails/provider-port#adding-a-rail)). MTN satisfies both:
+([the provider port](/rails/provider-port-rails#adding-a-rail)). MTN satisfies both:
 
 | Precondition                                | MTN                                                   |
 | ------------------------------------------- | ----------------------------------------------------- |
