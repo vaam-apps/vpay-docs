@@ -144,7 +144,7 @@ export default defineMd3Config({
             { text: "Hosted checkout", link: "/checkout/hosted", items: [{ text: "The hosted checkout page", link: "/checkout/hosted-page" }] },
             { text: "Browser checkout", link: "/checkout/browser" },
             { text: "Mobile checkout", link: "/checkout/mobile" },
-            { text: "Tauri checkout", link: "/checkout/tauri" },
+            { text: "Tauri checkout", link: "/checkout/tauri", items: [{ text: "The flow and each platform", link: "/checkout/tauri-platforms" }] },
           ],
         },
         {
