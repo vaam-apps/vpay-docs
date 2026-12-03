@@ -250,7 +250,7 @@ with a generous failure threshold. Two rules follow, and both bite on rollback:
   file's bytes, comments included, and a changed file stops every database that
   applied the original from booting (exit 78). `MANIFEST.sha256` and
   `cargo xtask verify-migrations` make the rule a build failure; the
-  [migrations runbook](/operate/runbooks#migrations) is the repair for a
+  [migrations runbook](/operate/runbooks-incidents#migrations) is the repair for a
   database already in that state.
 
 `/livez` is bound _last_, so a liveness probe against a process still booting —
@@ -275,7 +275,7 @@ The `PrometheusRule` carries six alerts. The sixth, new in v0.11.0, is
 `metrics.prometheusRule.callbackEndpointWindow` (`3h`, proposed), no pass of the
 worker's `ensure_callbacks` job confirmed vpay's callback endpoint on a rail,
 read from `vpay_callback_endpoint_checks_total{provider,state}`, the fourteenth
-metric ([callback endpoints runbook](/operate/runbooks#callback-endpoints)). It
+metric ([callback endpoints runbook](/operate/runbooks-incidents#callback-endpoints)). It
 cannot fire for a rail whose `callbacks.register` is `off`, which is Notch
 Pay's default since v0.12.0.
 
@@ -309,7 +309,7 @@ host processes against a local Postgres, not with these files:
 | `compose.demo.yml` | The overlay `just demo`, `just test-e2e` and CI's `e2e` job run under                              |
 
 Every rail and every webhook receiver in these stacks is a `wiremock/wiremock`
-container reached over HTTP. See the [demo runbook](/operate/runbooks#demo).
+container reached over HTTP. See the [demo runbook](/operate/runbooks-self-hosted#demo).
 
 ## The release pipeline
 

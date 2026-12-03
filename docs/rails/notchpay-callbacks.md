@@ -134,7 +134,7 @@ An explicit `register:` always wins
   must then carry vpay's description, or the pass cannot see it.
 - **`off`**: the pass skips the rail and counts nothing, so the alert
   `VpayCallbackEndpointUnconfirmed` cannot fire for it
-  ([runbooks](/operate/runbooks#callback-endpoints)), and
+  ([runbooks](/operate/runbooks-incidents#callback-endpoints)), and
   `vpay-server callbacks ensure` prints `notchpay off off -`.
 
 The sandbox profile, `config/application-notchpay-sandbox.yml`, sets

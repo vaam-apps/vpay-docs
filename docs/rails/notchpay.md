@@ -163,7 +163,7 @@ persons; and Notch Pay's fraud system rejects some payments outright.
 | Wired into the compose, demo or e2e stacks | <Status s="not-built" /> | The block in `config/application.yml` is commented out. The real runs used the `notchpay-sandbox` profile on the maintainer's machine                                                                                                                                                                                                                       |
 
 The runs are described in
-[the runbook section](/operate/runbooks#test-notch-pay-against-its-sandbox):
+[the runbook section](/operate/runbooks-self-hosted#test-notch-pay-against-its-sandbox):
 Part A (the probe) and Part B (vpay itself, steps 5 and B3b). The probe's
 2026-10-23 phases measured the two-step split and the per-network channels on
 Notch Pay's side. None received a webhook. The probe's

@@ -283,7 +283,7 @@ accepts tokens, those two steps fail and say so.
 Nothing in the program tells vpay what should happen: each outcome is selected
 at the WireMock stub by a field a merchant genuinely controls (the MSISDN on
 MTN, the amount on Orange). It is a real run of real code against stub rails —
-no money moves. [Demo runbook](/operate/runbooks#demo).
+no money moves. [Demo runbook](/operate/runbooks-self-hosted#demo).
 
 ## What its tests talk to
 

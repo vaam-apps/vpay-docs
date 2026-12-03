@@ -101,10 +101,10 @@ sandbox-shaped (`livemode: false`, rail hosts pointing at the compose WireMock
 stubs). `application-sandbox.yml` is the CLI's default profile.
 `application-live.yml` is a _prod-shaped local_ overlay: it still has
 `livemode: false`, but points `mtn_momo` at MTN's real sandbox — it is what the
-[live sandbox runbook](/operate/runbooks#live-sandbox-test) runs.
+[live sandbox runbook](/operate/runbooks-self-hosted#live-sandbox-test) runs.
 `application-notchpay-sandbox.yml`, new in v0.9.0, does the same for
 `notchpay` and Notch Pay's real sandbox, with `notchpay` as its only rail; it is
-what the [Notch Pay sandbox runbook](/operate/runbooks#test-notch-pay-against-its-sandbox)
+what the [Notch Pay sandbox runbook](/operate/runbooks-self-hosted#test-notch-pay-against-its-sandbox)
 runs. It took six test-mode payments through Notch Pay's sandbox on 2026-10-21
 and -22. It sets the rail's `callbacks.register` to `check`, so a worker
 started for the runbook lists the sandbox account's webhook endpoints but never

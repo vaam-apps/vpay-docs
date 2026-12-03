@@ -346,11 +346,11 @@ right bytes" and "the SDK works against vpay".
 - **Real sandbox evidence:** over seven MTN sandbox payments succeeded on
   2026-09-15. A documented sandbox run minted a payment with
   `examples/checkout-browser/mint.mjs` through this SDK
-  ([live sandbox test](/operate/runbooks#live-sandbox-test)). On 2026-10-21
+  ([live sandbox test](/operate/runbooks-self-hosted#live-sandbox-test)). On 2026-10-21
   Part B of the Notch Pay runbook ran `examples/merchant-node` three times
   against a local `vpay-server`, worker and Postgres whose `notchpay` adapter
   called Notch Pay's real sandbox
-  ([Notch Pay sandbox runbook](/operate/runbooks#test-notch-pay-against-its-sandbox)):
+  ([Notch Pay sandbox runbook](/operate/runbooks-self-hosted#test-notch-pay-against-its-sandbox)):
   one payment succeeded, one failed, and one that Notch Pay read as complete for
   less than its amount stayed `pending`. Test keys, no production, no real
   payer on record, and no webhook from Notch Pay.

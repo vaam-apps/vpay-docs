@@ -169,7 +169,7 @@ export default defineMd3Config({
           items: [
             { text: "Configuration", link: "/operate/configuration" },
             { text: "Deployment", link: "/operate/deployment" },
-            { text: "Runbooks", link: "/operate/runbooks" },
+            { text: "Runbooks", link: "/operate/runbooks", items: [{ text: "Incidents", link: "/operate/runbooks-incidents" }, { text: "Running it yourself", link: "/operate/runbooks-self-hosted" }] },
           ],
         },
         {
