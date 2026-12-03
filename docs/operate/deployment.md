@@ -166,7 +166,7 @@ it is small:
 
 Staff can sign in to the dashboard through an external OpenID Connect provider
 where the overlay serves `human_login`
-([Staff sign-in](/dashboard/authentication#single-sign-on)).
+([Staff sign-in](/dashboard/authentication-staff#single-sign-on)).
 **It is configured in the profile overlay, not in a chart value**: a
 `staff_auth.sso` block in `config.overlay` is the whole switch, and a release
 whose overlay has none renders exactly what it did before. Things the YAML

@@ -161,7 +161,7 @@ export default defineMd3Config({
           text: "Dashboard",
           items: [
             { text: "The merchant dashboard", link: "/dashboard/" },
-            { text: "Staff sign-in", link: "/dashboard/authentication" },
+            { text: "Staff sign-in", link: "/dashboard/authentication", items: [{ text: "Staff sign-in", link: "/dashboard/authentication-staff" }] },
           ],
         },
         {
