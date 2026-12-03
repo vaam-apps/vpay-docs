@@ -97,7 +97,7 @@ export default defineMd3Config({
             { text: "What works today", link: "/guide/status" },
             { text: "Core concepts", link: "/guide/concepts" },
             { text: "Run it locally", link: "/guide/quickstart" },
-            { text: "Architecture decisions", link: "/guide/decisions" },
+            { text: "Architecture decisions", link: "/guide/decisions", items: [{ text: "Architecture decisions by area", link: "/guide/decisions-by-area" }] },
           ],
         },
         {

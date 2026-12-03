@@ -97,7 +97,7 @@ This page continues on [Notch Pay: the push payment](/rails/notchpay-payment) an
 
 ## Admitted under ADR-0031
 
-[ADR-0029](/guide/decisions#architecture)'s third hard rule refused an adapter
+[ADR-0029](/guide/decisions-by-area#architecture)'s third hard rule refused an adapter
 to any provider whose status read accepts a publishable key. Notch Pay's
 `GET /payments/{reference}` is documented as authenticated by the key Notch Pay
 itself calls **public**. So `notchpay` does not pass that rule as written.
