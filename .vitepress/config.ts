@@ -167,7 +167,7 @@ export default defineMd3Config({
         {
           text: "Operate",
           items: [
-            { text: "Configuration", link: "/operate/configuration" },
+            { text: "Configuration", link: "/operate/configuration", items: [{ text: "Credentials and boot rules", link: "/operate/configuration-credentials" }] },
             { text: "Deployment", link: "/operate/deployment" },
             { text: "Runbooks", link: "/operate/runbooks", items: [{ text: "Incidents", link: "/operate/runbooks-incidents" }, { text: "Running it yourself", link: "/operate/runbooks-self-hosted" }] },
           ],

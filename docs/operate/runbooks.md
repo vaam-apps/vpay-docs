@@ -189,7 +189,7 @@ _Evidence:_ no `kubectl` step has been run, and no credential rotation has been
 observed. The MTN sandbox tests of 2026-09-15 used real sandbox credentials, but
 they do not exercise this procedure.
 [docs/runbooks/rotate-rail-credentials.md](vpay:docs/runbooks/rotate-rail-credentials.md)
-· background: [Configuration](/operate/configuration#rail-credentials)
+· background: [Configuration](/operate/configuration-credentials#rail-credentials)
 
 ## Status in this release
 
