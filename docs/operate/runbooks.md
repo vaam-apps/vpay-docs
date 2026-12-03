@@ -201,7 +201,7 @@ _Evidence:_ written with the rule on 2026-10-23; the rule is tested by
 `promtool` against synthetic series only, and the registration it watches has
 never run against a real Notch Pay account.
 [docs/runbooks/callback-endpoints.md](vpay:docs/runbooks/callback-endpoints.md)
-· background: [Notch Pay](/rails/notchpay#callbacks)
+· background: [Notch Pay](/rails/notchpay-callbacks#callbacks)
 
 ### Webhook delivery failures
 

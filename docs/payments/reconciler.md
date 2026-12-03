@@ -203,7 +203,7 @@ own adapter docs.
 Between finding the charge and moving its poll, the route hands the adapter the
 headers and the raw body (`verify_callback`). Only `notchpay` checks: its
 `x-notch-signature`, where the rail's Hash Key is configured
-([Notch Pay](/rails/notchpay#webhook-signatures)). MTN and Orange answer
+([Notch Pay](/rails/notchpay-callbacks#webhook-signatures)). MTN and Orange answer
 `NotChecked`. A refused callback gets the same `202` and moves nothing, and the
 ladder still asks the rail at its next rung. A verified one is still only a
 hint: what the check buys is that an anonymous POST stops pulling a signing
@@ -231,7 +231,7 @@ it still held, report the rail `locked` and leave it unchecked until the next
 pass an hour later
 ([verification](vpay:docs/status/verification/2026-10-25-callback-lock-release.md)). **Since v0.12.0 Notch Pay's default is `off`**: with `register` unset,
 vpay asks a Notch Pay account nothing, and the operator registers vpay's URL in
-Notch Pay's dashboard ([Notch Pay](/rails/notchpay#callbacks)). In the sandbox
+Notch Pay's dashboard ([Notch Pay](/rails/notchpay-callbacks#callbacks)). In the sandbox
 an endpoint created through Notch Pay's API delivered nothing, and one
 registered in the dashboard delivered (2026-10-24). None of this changes what a callback can do, and a rail with no
 endpoint registered sends nothing: its charges settle by polling.

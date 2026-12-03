@@ -237,7 +237,7 @@ start and hourly, and by `vpay-server callbacks ensure`, and only for an
 account — today `notchpay` alone. Unset (no block, or `callbacks: {}`), it is
 the rail's own default, which its adapter declares: `ensure`, except
 `notchpay`, which is `off` since v0.12.0, so vpay asks a Notch Pay account
-nothing unless told to ([Notch Pay](/rails/notchpay#callbacks)). With `ensure`
+nothing unless told to ([Notch Pay](/rails/notchpay-callbacks#callbacks)). With `ensure`
 vpay lists the account's webhook endpoints and creates its own when it is
 missing; it never modifies or deletes one. A misspelt key inside the block is
 refused, not ignored. The pass has been proven against a WireMock Notch Pay
@@ -255,7 +255,7 @@ acknowledgement, not a switch: a configured secret is checked whatever it says.
 secret, and the server warns at every boot that says it. The boot rules are in
 the table below. The check itself is proven against stubs, and on 2026-10-24
 it verified four real sandbox webhooks offline; none has reached a running
-vpay ([Notch Pay](/rails/notchpay#webhook-signatures)).
+vpay ([Notch Pay](/rails/notchpay-callbacks#webhook-signatures)).
 
 ### Routing weights
 

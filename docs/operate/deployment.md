@@ -222,7 +222,7 @@ unresolved placeholder is exit 78. A livemode deployment without the Hash Key
 refuses to boot unless the overlay says `callbacks: { verify: off }`. Create
 the value without a trailing newline (`--from-literal` or `printf %s`, not
 `echo` into a file): a value with surrounding whitespace is refused with exit
-78 too ([Notch Pay](/rails/notchpay#webhook-signatures)).
+78 too ([Notch Pay](/rails/notchpay-callbacks#webhook-signatures)).
 
 ## Boot, and migrations
 
