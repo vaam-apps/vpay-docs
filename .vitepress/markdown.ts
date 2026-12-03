@@ -4,7 +4,9 @@ import type MarkdownIt from "markdown-it";
  * Two authoring conventions, both resolved here so a page never hard-codes a
  * version:
  *
- *   [text](vpay:docs/flows/money.md)   -> vpay's file AT THE LOCKED TAG
+ *   [text](vpay:docs/flows/money.md)   -> vpay's file AT THE LOCKED TAG, or at
+ *                                        the archive commit for a page that
+ *                                        left vpay (vpay.lock.json)
  *   [text](skill:vpay-payments)        -> the skill AT THE LOCKED REF
  *
  * A hard-coded `blob/v0.4.1/...` would be wrong the day the lock moves and
@@ -12,15 +14,33 @@ import type MarkdownIt from "markdown-it";
  * fails a link whose target does not exist in the checkout it is given.
  */
 export interface Lock {
-  vpay: { repository: string; tag: string; ref: string };
+  vpay: {
+    repository: string;
+    tag: string;
+    ref: string;
+    archive?: { ref: string; prefixes: string[] };
+  };
   skills: { repository: string; ref: string };
 }
 
 export function vpayUrl(lock: Lock, path: string): string {
   const [p, hash] = path.split("#");
   const clean = p!.replace(/^\/+/, "").replace(/\/+$/, "");
+  // A page that left vpay is linked at the archive commit, the last that has it.
+  const archive = lock.vpay.archive;
+  const at =
+    archive && archived(archive.prefixes, clean) ? archive.ref : lock.vpay.tag;
   // GitHub redirects /blob/ to /tree/ for a directory, so one form serves both.
-  return `https://github.com/${lock.vpay.repository}/blob/${lock.vpay.tag}/${clean}${hash ? `#${hash}` : ""}`;
+  return `https://github.com/${lock.vpay.repository}/blob/${at}/${clean}${hash ? `#${hash}` : ""}`;
+}
+
+/** Whether `path` sits under one of the archive's prefixes. */
+export function archived(prefixes: string[], path: string): boolean {
+  return prefixes.some((prefix) =>
+    prefix.endsWith("/")
+      ? path.startsWith(prefix) || `${path}/` === prefix
+      : path === prefix,
+  );
 }
 
 export function skillUrl(lock: Lock, name: string): string {
