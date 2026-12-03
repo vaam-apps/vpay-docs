@@ -19,6 +19,8 @@ const base = process.env.DOCS_BASE || "/";
 // .vitepress/theme/custom.css uses those tokens rather than colours of its own.
 export default defineMd3Config({
   srcDir: "docs",
+  // docs/architecture/ is the arc42 of this site, for contributors: not published.
+  srcExclude: ["architecture/**"],
   base,
   lang: "en",
   title: "vpay",
