@@ -159,7 +159,7 @@ caller's value: `/v1` admits only digits for MTN's number, and since v0.9.1
 `notchpay` addresses a payment by the `trx.…` reference Notch Pay's own
 initialize answer returned, which the `vpay-notchpay` client puts in the path
 through the same helper. The merchant SDKs refuse the same values for the ids
-they put in `/v1` paths, since v0.9.1 (see [Node.js](/sdks/nodejs#errors) and
+they put in `/v1` paths, since v0.9.1 (see [Node.js](/sdks/nodejs-errors#errors) and
 [Rust](/sdks/rust#errors)).
 
 ## Status in this release

@@ -151,7 +151,7 @@ export default defineMd3Config({
           text: "SDKs",
           items: [
             { text: "Overview and parity", link: "/sdks/" },
-            { text: "Node.js", link: "/sdks/nodejs" },
+            { text: "Node.js", link: "/sdks/nodejs", items: [{ text: "Errors, webhooks and tests", link: "/sdks/nodejs-errors" }] },
             { text: "Rust", link: "/sdks/rust" },
             { text: "Flutter", link: "/sdks/flutter" },
             { text: "Stripe-compatible SDKs", link: "/sdks/stripe" },

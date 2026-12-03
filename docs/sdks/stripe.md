@@ -27,7 +27,7 @@ ports over. **`sdks/stripe-compat`** ships nothing: it is a conformance suite
 proving that a _merchant's_ server code written against the official `stripe`
 Node package works against a real vpay once the Node SDK's sealing
 `httpClient` is plugged in. The server-side half of that story is on
-[Node.js SDK](/sdks/nodejs#using-the-official-stripe-sdk) and
+[Node.js SDK](/sdks/nodejs-errors#using-the-official-stripe-sdk) and
 [Stripe-shaped API](/api/stripe-compat).
 
 Agents working on either should load [vpay-sdks](skill:vpay-sdks); for the payer
