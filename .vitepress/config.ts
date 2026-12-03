@@ -106,7 +106,7 @@ export default defineMd3Config({
             { text: "Payment lifecycle", link: "/payments/lifecycle" },
             { text: "Money", link: "/payments/money" },
             { text: "Crash safety", link: "/payments/crash-safety", items: [{ text: "Two-step and redirect rails", link: "/payments/crash-safety-other-rails" }] },
-            { text: "The reconciler", link: "/payments/reconciler" },
+            { text: "The reconciler", link: "/payments/reconciler", items: [{ text: "Timers and callbacks", link: "/payments/reconciler-callbacks" }] },
             { text: "The ledger", link: "/payments/ledger" },
             { text: "Failures", link: "/payments/failures" },
             { text: "Errors", link: "/payments/errors" },

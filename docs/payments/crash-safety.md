@@ -175,7 +175,7 @@ Three more things about the rows it reads:
   the bottom row and advancing a charge whose fate nobody knows. A
   `NeedsReconciliation` resubmit also escalates the charge to `unresolved` at
   once, so it is never resubmitted again
-  ([reconciler](/payments/reconciler#timers-assert-nothing)).
+  ([reconciler](/payments/reconciler-callbacks#timers-assert-nothing)).
 - **A resubmit the rail declines ends the table for that charge.** The worker
   fails it (charge `failed`, intent back to the payer with the reason, one
   `payment_intent.payment_failed`) and only then marks the attempt row answered,
