@@ -128,7 +128,7 @@ export default defineMd3Config({
         {
           text: "Merchant API",
           items: [
-            { text: "Overview", link: "/api/" },
+            { text: "Overview", link: "/api/", items: [{ text: "Payment methods, idempotency and refunds", link: "/api/requests" }] },
             { text: "Signed requests", link: "/api/signed-requests" },
             { text: "Authentication", link: "/api/authentication" },
             { text: "Webhooks", link: "/api/webhooks" },
