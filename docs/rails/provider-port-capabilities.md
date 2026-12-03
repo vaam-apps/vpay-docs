@@ -100,7 +100,7 @@ Two different errors mean "this will not work", and the difference is the point:
 A rail leaving that list says nothing about whether its written call has ever
 been made. `mtn_momo::refund` left it on 2026-09-15 when the Disbursements call
 was written — and that call has **never been made against MTN** (see
-[MTN MoMo](/rails/mtn-momo#refunds-via-disbursements)).
+[MTN MoMo](/rails/mtn-momo-operations#refunds-via-disbursements)).
 
 ## Callbacks are hints
 

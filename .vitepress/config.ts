@@ -116,7 +116,7 @@ export default defineMd3Config({
           text: "Rails",
           items: [
             { text: "The provider port", link: "/rails/provider-port", items: [{ text: "Capabilities and callbacks", link: "/rails/provider-port-capabilities" }, { text: "Stub rails and new rails", link: "/rails/provider-port-rails" }] },
-            { text: "MTN MoMo", link: "/rails/mtn-momo" },
+            { text: "MTN MoMo", link: "/rails/mtn-momo", items: [{ text: "Credentials, refunds and the sandbox", link: "/rails/mtn-momo-operations" }] },
             { text: "Orange Money", link: "/rails/orange-money" },
             { text: "Notch Pay", link: "/rails/notchpay", items: [{ text: "The push payment", link: "/rails/notchpay-payment" }, { text: "Configuration and callbacks", link: "/rails/notchpay-callbacks" }] },
             {

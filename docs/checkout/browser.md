@@ -308,7 +308,7 @@ opens a real popup.
 
 Nothing on this page has taken real money: the sandbox's test number settles
 by itself, and no handset was prompted. The live-sandbox walk is described on
-[MTN MoMo](/rails/mtn-momo#the-sandbox-run-of-2026-09-15). The full record is
+[MTN MoMo](/rails/mtn-momo-operations#the-sandbox-run-of-2026-09-15). The full record is
 [browser-checkout.md § Status](vpay:docs/flows/browser-checkout.md#status).
 
 ## Go deeper
