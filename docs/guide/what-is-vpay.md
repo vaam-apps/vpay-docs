@@ -72,7 +72,7 @@ safety: Notch Pay's reference exists only in its own answer, so vpay cannot
 save it before asking for it. Since v0.11.0 vpay asks in two calls: the first
 creates the payment and prompts nobody, vpay commits the reference it
 returns, and only then does the second call prompt the payer
-([crash safety](/payments/crash-safety#two-step-push-rails-notch-pay-commit-the-rail-s-reference-before-the-prompt)).
+([crash safety](/payments/crash-safety-other-rails#two-step-push-rails-notch-pay-commit-the-rail-s-reference-before-the-prompt)).
 vpay has run that split against WireMock only; Notch Pay's side of it was
 measured through vpay's probe on 2026-10-23. Until v0.11.0 one call did both,
 and a crash between the prompt and the commit left a payment vpay could not

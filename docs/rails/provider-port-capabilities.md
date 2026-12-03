@@ -61,7 +61,7 @@ refuses to boot, and so does `Registered` on a rail that does not declare
 `delivers_callbacks`. `submit_steps` exists because Notch Pay names a payment
 by **its own** reference, issued only in the answer to its first call; the
 core puts a commit between that call and the prompt
-([crash safety](/payments/crash-safety#two-step-push-rails-notch-pay-commit-the-rail-s-reference-before-the-prompt)).
+([crash safety](/payments/crash-safety-other-rails#two-step-push-rails-notch-pay-commit-the-rail-s-reference-before-the-prompt)).
 
 Since v0.12.0 the port also tells an adapter which **payment-method type** the
 payer chose. `ChargeRef::method_type` is `mtn_wallet` or `orange_wallet`, or
