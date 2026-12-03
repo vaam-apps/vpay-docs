@@ -218,7 +218,7 @@ succeeded, three failed with the code vpay maps them to, and one that read
 `complete` for less than its amount was refused and was still `pending` when its
 run ended 15 minutes later. Those runs used the one-call build: since v0.11.0
 Notch Pay's push is two port calls with a commit between them
-([crash safety](/payments/crash-safety#two-step-push-rails-notch-pay-commit-the-rail-s-reference-before-the-prompt)),
+([crash safety](/payments/crash-safety-other-rails#two-step-push-rails-notch-pay-commit-the-rail-s-reference-before-the-prompt)),
 and vpay has run that split against WireMock only. Notch Pay's sandbox answered
 the same two calls as the split expects when vpay's probe made them on
 2026-10-23

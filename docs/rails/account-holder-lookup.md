@@ -238,6 +238,6 @@ The full record, with every test named, is in vpay's
   privacy rules and the evidence table
 - [Adapter: MTN MoMo § the account-holder call](vpay:docs/flows/adapter-mtn-momo.md#the-account-holder-call)
 - [Customers](/api/customers) and
-  [refund destinations on MTN](/rails/mtn-momo#refunds-via-disbursements) on
+  [refund destinations on MTN](/rails/mtn-momo-operations#refunds-via-disbursements) on
   this site
 - Skill: [vpay-customers](skill:vpay-customers)

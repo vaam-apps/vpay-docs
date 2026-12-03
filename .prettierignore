@@ -1,2 +1,4 @@
 docs/releases/index.md
 pnpm-lock.yaml
+# A byte-for-byte copy of the aa-context-budget skill script; keep it identical.
+tools/context-budget.mjs

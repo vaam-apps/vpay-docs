@@ -220,7 +220,7 @@ left, so `customers().del("..")` was a `DELETE /v1/`. A caller matching on
 
 `Error::InvalidParams` carries `param` and `message`, and displays as
 `invalid request parameter {param}: {message}`. Its twin in the
-[Node.js SDK](/sdks/nodejs#errors) is `VpayInvalidParamsError`, which carries
+[Node.js SDK](/sdks/nodejs-errors#errors) is `VpayInvalidParamsError`, which carries
 the same `param` and writes the same prefix. The id refusal reads byte for byte
 the same in both; the amount refusal keeps each SDK's own wording. The Node
 refusals are `VpayError`s since v0.10.0, and were bare `TypeError`s before.
@@ -283,7 +283,7 @@ accepts tokens, those two steps fail and say so.
 Nothing in the program tells vpay what should happen: each outcome is selected
 at the WireMock stub by a field a merchant genuinely controls (the MSISDN on
 MTN, the amount on Orange). It is a real run of real code against stub rails —
-no money moves. [Demo runbook](/operate/runbooks#demo).
+no money moves. [Demo runbook](/operate/runbooks-self-hosted#demo).
 
 ## What its tests talk to
 

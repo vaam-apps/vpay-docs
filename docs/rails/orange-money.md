@@ -98,7 +98,7 @@ Where the value comes from is the core's decision: the merchant's own
 
 Since v0.12.0 `orange_money` serves the payment-method type `orange_wallet`,
 and so does `notchpay`, a push rail. A confirm by type is routed to one of the
-two (see [the merchant API](/api/#payment-method-types-and-routing)). With the
+two (see [the merchant API](/api/requests#payment-method-types-and-routing)). With the
 default equal weights, the tie-break sends `orange_wallet` to `notchpay`, so
 this rail takes an `orange_wallet` payment only when it is pinned, re-weighted
 above Notch Pay, or the only eligible rail. A merchant naming the rail code

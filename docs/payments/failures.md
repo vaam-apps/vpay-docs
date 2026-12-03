@@ -121,7 +121,7 @@ the worker escalates the charge to `unresolved` on the first such read; it was
 `Malformed`, retried quietly for 24 hours, before. A `503` or a timeout is a
 transport error, never a decline. `provider_unavailable` comes from one place
 only, since v0.11.0: the first of the adapter's two calls,
-[`prepare`](/rails/notchpay#the-push-payment), answered `409` for a reference
+[`prepare`](/rails/notchpay-payment#the-push-payment), answered `409` for a reference
 no submit was ever made for. That is an initialize whose answer was lost and
 that prompted nobody, so the charge fails and the payer can try again
 ([ADR-0032](vpay:docs/adr/0032-a-rail-issued-reference-is-committed-before-the-prompt.md)).

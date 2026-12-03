@@ -83,6 +83,12 @@ jobs:
         working-directory: vpay-docs
         run: pnpm format:check
 
+      - name: page length and agent guide budget
+        working-directory: vpay-docs
+        run: |
+          node tools/check-page-length.mjs
+          node tools/context-budget.mjs --strict
+
       - name: vitepress build
         working-directory: vpay-docs
         env:
