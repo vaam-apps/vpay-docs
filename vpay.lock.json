@@ -2,36 +2,18 @@
   "//": "What these pages were last verified against. tools/verify-parity.mjs reads it; .github/workflows/release-parity.yml compares vpay.tag to vpay's latest release. Bump it only in a change that also re-reads every page the parity report names as stale — a bump is a claim, not a formality.",
   "vpay": {
     "repository": "vaam-apps/vpay",
-    "tag": "v0.16.0",
-    "ref": "ea469b40aae7e62c87cbfbe60ce15b54d45943c1",
-    "tagDate": "2026-11-02",
-    "verifiedAt": "2026-11-17",
+    "tag": "v0.24.0",
+    "ref": "58f9e74d6fcac6269857d38cf5a22e9b819cf6a9",
+    "tagDate": "2026-12-16",
+    "verifiedAt": null,
     "previous": {
-      "tag": "v0.15.0",
-      "ref": "de8a7b7286f0c6889fd9f58893c91bddbec6c40c"
-    },
-    "archive": {
-      "//": "vpay's long docs left the repository on 2026-12-03 (the maintainers' private records hold them now). A `sources:` path or `vpay:` link under one of these prefixes is read, and linked, at this commit: the last one that holds them. verify-parity checks it exists there.",
-      "ref": "1deb2873dfda4398b2438dd5498b6264681b7d34",
-      "prefixes": [
-        "docs/adr/",
-        "docs/flows/",
-        "docs/plans/",
-        "docs/reference/",
-        "docs/rfc/",
-        "docs/runbooks/",
-        "docs/security/",
-        "docs/status/",
-        "docs/status.md",
-        "docs/open-decisions.md",
-        "docs/sdks/parity.md",
-        "docs/api/mcp-parity.md"
-      ]
+      "tag": "v0.16.0",
+      "ref": "ea469b40aae7e62c87cbfbe60ce15b54d45943c1"
     }
   },
   "skills": {
     "repository": "vaam-apps/vpay-skills",
-    "ref": "8898ff87d12889a5e95ca9a7d0f08a5dcac25bdf",
-    "verifiedAt": "2026-11-17"
+    "ref": "7071e7384473d6392ee03b51aea1d0c61d492fe3",
+    "verifiedAt": null
   }
 }
