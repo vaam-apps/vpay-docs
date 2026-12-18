@@ -3,6 +3,7 @@ title: "Configuration: status, the rest"
 description: Routing weights, signing keys, auth methods and what is not built.
 status: partial
 sources:
+  - docs/flows/configuration.md
 skills:
   - vpay-ops
 ---
@@ -19,4 +20,4 @@ Part of [Status in this release](/operate/configuration-status).
 - **Hot reload** <Status s="not-built" />: by design: a config change is a redeploy.
 - **Checkout-page files in Kubernetes** <Status s="not-built" />: the chart templates no ConfigMap for them.
 
-The full record is the Status section of [docs/flows/configuration.md](vpay:docs/flows/configuration.md#status).
+The full record is [the flow's Status section](vpay:docs/flows/configuration.md#status).
