@@ -16,7 +16,8 @@ The human documentation site of vpay, built with VitePress. People start at
 
 ```bash
 pnpm format && pnpm verify && pnpm build
-node tools/check-page-length.mjs && node tools/context-budget.mjs --strict
+node tools/check-page-length.mjs && node tools/check-page-tokens.mjs
+node tools/context-budget.mjs --strict
 ```
 
 ## Pointers
