@@ -1706,15 +1706,97 @@ export default defineMd3Config({
                 },
               ],
             },
-            { text: "Mobile checkout", link: "/checkout/mobile" },
+            {
+              text: "Mobile checkout",
+              link: "/checkout/mobile",
+              items: [
+                { text: "The two rules", link: "/checkout/mobile-rules" },
+                { text: "Using it", link: "/checkout/mobile-using" },
+                { text: "The five results", link: "/checkout/mobile-results" },
+                {
+                  text: "What happens, in order",
+                  link: "/checkout/mobile-flow",
+                },
+                {
+                  text: "Resolving the outcome",
+                  link: "/checkout/mobile-flow-more",
+                },
+                {
+                  text: "Why a browser, never a WebView",
+                  link: "/checkout/mobile-webview",
+                },
+                {
+                  text: "App Store and Play policy",
+                  link: "/checkout/mobile-policy",
+                },
+                {
+                  text: "What can go wrong",
+                  link: "/checkout/mobile-problems",
+                },
+                {
+                  text: "Status in this release",
+                  link: "/checkout/mobile-status",
+                },
+                {
+                  text: "Status, the other platforms",
+                  link: "/checkout/mobile-status-more",
+                },
+                { text: "Go deeper", link: "/checkout/mobile-deeper" },
+              ],
+            },
             {
               text: "Tauri checkout",
               link: "/checkout/tauri",
               items: [
+                { text: "What it is made of", link: "/checkout/tauri-pieces" },
+                {
+                  text: "The hosts decide nothing",
+                  link: "/checkout/tauri-hosts-rule",
+                },
+                { text: "The two rules", link: "/checkout/tauri-rules" },
+                { text: "Using it", link: "/checkout/tauri-using" },
+                { text: "The five results", link: "/checkout/tauri-results" },
+                { text: "Adding the crate", link: "/checkout/tauri-install" },
+                {
+                  text: "Relation to Flutter",
+                  link: "/checkout/tauri-compare",
+                },
                 {
                   text: "The flow and each platform",
                   link: "/checkout/tauri-platforms",
+                  items: [
+                    {
+                      text: "What happens, in order",
+                      link: "/checkout/tauri-flow",
+                    },
+                    { text: "Per platform", link: "/checkout/tauri-hosts" },
+                    {
+                      text: "Android, iOS and desktop",
+                      link: "/checkout/tauri-hosts-notes",
+                    },
+                    {
+                      text: "What can go wrong",
+                      link: "/checkout/tauri-problems",
+                    },
+                    {
+                      text: "What can go wrong, the rest",
+                      link: "/checkout/tauri-problems-more",
+                    },
+                  ],
                 },
+                {
+                  text: "Status in this release",
+                  link: "/checkout/tauri-status",
+                },
+                {
+                  text: "Status, the other parts",
+                  link: "/checkout/tauri-status-more",
+                },
+                {
+                  text: "Status, what has never run",
+                  link: "/checkout/tauri-status-last",
+                },
+                { text: "Go deeper", link: "/checkout/tauri-deeper" },
               ],
             },
           ],
@@ -1953,14 +2035,126 @@ export default defineMd3Config({
         {
           text: "Dashboard",
           items: [
-            { text: "The merchant dashboard", link: "/dashboard/" },
+            {
+              text: "The merchant dashboard",
+              link: "/dashboard/",
+              items: [
+                { text: "The boundary", link: "/dashboard/boundary" },
+                {
+                  text: "Between a request and a row",
+                  link: "/dashboard/boundary-chain",
+                },
+                { text: "What /dash/v1 serves", link: "/dashboard/routes" },
+                { text: "The application today", link: "/dashboard/app" },
+                {
+                  text: "Its rules and configuration",
+                  link: "/dashboard/app-details",
+                },
+                {
+                  text: "The rules VP-6b's pages inherit",
+                  link: "/dashboard/vp6b-rules",
+                },
+                { text: "What it cannot do", link: "/dashboard/limits" },
+                { text: "Deployment traps", link: "/dashboard/traps" },
+                { text: "Status in this release", link: "/dashboard/status" },
+                { text: "Status, the rest", link: "/dashboard/status-more" },
+                { text: "Go deeper", link: "/dashboard/deeper" },
+              ],
+            },
             {
               text: "Staff sign-in",
               link: "/dashboard/authentication",
               items: [
                 {
+                  text: "The two doors",
+                  link: "/dashboard/authentication-two-doors",
+                },
+                {
+                  text: "What the application can do",
+                  link: "/dashboard/authentication-app",
+                },
+                {
+                  text: "Which door a deployment has",
+                  link: "/dashboard/authentication-doors",
+                },
+                {
+                  text: "The boot rules",
+                  link: "/dashboard/authentication-doors-rules",
+                },
+                {
+                  text: "The console key",
+                  link: "/dashboard/authentication-key",
+                },
+                {
+                  text: "Pairing a key",
+                  link: "/dashboard/authentication-pairing",
+                },
+                {
+                  text: "Key lifetime and revocation",
+                  link: "/dashboard/authentication-pairing-rules",
+                },
+                {
+                  text: "One signed request",
+                  link: "/dashboard/authentication-signed",
+                },
+                {
+                  text: "Upgrading from v0.15.0",
+                  link: "/dashboard/authentication-upgrade",
+                },
+                {
+                  text: "The rest of the upgrade",
+                  link: "/dashboard/authentication-upgrade-more",
+                },
+                {
+                  text: "Status in this release",
+                  link: "/dashboard/authentication-status",
+                },
+                {
+                  text: "Status, the rest",
+                  link: "/dashboard/authentication-status-more",
+                },
+                { text: "Go deeper", link: "/dashboard/authentication-deeper" },
+                {
                   text: "Staff sign-in",
                   link: "/dashboard/authentication-staff",
+                  items: [
+                    {
+                      text: "Step by step",
+                      link: "/dashboard/authentication-staff-login",
+                    },
+                    {
+                      text: "The password",
+                      link: "/dashboard/authentication-staff-password",
+                    },
+                    {
+                      text: "The code grant and the token",
+                      link: "/dashboard/authentication-staff-token",
+                    },
+                    {
+                      text: "The session",
+                      link: "/dashboard/authentication-staff-session",
+                    },
+                    {
+                      text: "The cookie",
+                      link: "/dashboard/authentication-staff-cookie",
+                    },
+                    {
+                      text: "Refusals and rate limits",
+                      link: "/dashboard/authentication-staff-limits",
+                    },
+                    {
+                      text: "Single sign-on",
+                      link: "/dashboard/authentication-staff-sso",
+                    },
+                    {
+                      text: "Single sign-on in the application",
+                      link: "/dashboard/authentication-staff-sso-app",
+                    },
+                    {
+                      text: "Recovering a member, and admins",
+                      link: "/dashboard/authentication-staff-members",
+                    },
+                  ],
                 },
               ],
             },
@@ -1974,8 +2168,107 @@ export default defineMd3Config({
               link: "/operate/configuration",
               items: [
                 {
+                  text: "Two layers: flags, then the file",
+                  link: "/operate/configuration-layers",
+                },
+                {
+                  text: "The envelope key flags",
+                  link: "/operate/configuration-envelope",
+                },
+                {
+                  text: "A profile selects a file, never a code path",
+                  link: "/operate/configuration-profile",
+                },
+                {
+                  text: "The four shipped files",
+                  link: "/operate/configuration-files",
+                },
+                {
+                  text: "How a configuration is resolved at boot",
+                  link: "/operate/configuration-boot",
+                },
+                {
+                  text: "Boot rules: placeholders and reconcile",
+                  link: "/operate/configuration-boot-rules",
+                },
+                {
+                  text: "The checkout page reads its own files",
+                  link: "/operate/configuration-checkout",
+                },
+                {
+                  text: "What can go wrong",
+                  link: "/operate/configuration-problems",
+                },
+                {
+                  text: "Status in this release",
+                  link: "/operate/configuration-status",
+                },
+                {
+                  text: "Status, the rest",
+                  link: "/operate/configuration-status-more",
+                },
+                { text: "Go deeper", link: "/operate/configuration-deeper" },
+                {
                   text: "Credentials and boot rules",
                   link: "/operate/configuration-credentials",
+                  items: [
+                    {
+                      text: "Rail credentials",
+                      link: "/operate/configuration-rail-credentials",
+                    },
+                    {
+                      text: "Required keys per rail",
+                      link: "/operate/configuration-required-keys",
+                    },
+                    {
+                      text: "Callbacks: registration and signatures",
+                      link: "/operate/configuration-callbacks",
+                    },
+                    {
+                      text: "Callback signatures",
+                      link: "/operate/configuration-callbacks-secret",
+                    },
+                    {
+                      text: "Routing weights",
+                      link: "/operate/configuration-routing",
+                    },
+                    {
+                      text: "Which ways in: auth:",
+                      link: "/operate/configuration-auth",
+                    },
+                    {
+                      text: "Permitted is not served",
+                      link: "/operate/configuration-auth-served",
+                    },
+                    {
+                      text: "The console: dashboard: and service_clients:",
+                      link: "/operate/configuration-console",
+                    },
+                    {
+                      text: "Upgrading a v0.15.0 configuration",
+                      link: "/operate/configuration-console-upgrade",
+                    },
+                    {
+                      text: "Rules that refuse to boot",
+                      link: "/operate/configuration-refusals",
+                    },
+                    {
+                      text: "Refusals: checkout and workers",
+                      link: "/operate/configuration-refusals-checkout",
+                    },
+                    {
+                      text: "Refusals: callbacks",
+                      link: "/operate/configuration-refusals-callbacks",
+                    },
+                    {
+                      text: "Refusals: routing and keys",
+                      link: "/operate/configuration-refusals-keys",
+                    },
+                    {
+                      text: "Refusals: auth and the console",
+                      link: "/operate/configuration-refusals-auth",
+                    },
+                  ],
                 },
               ],
             },
@@ -1983,9 +2276,85 @@ export default defineMd3Config({
               text: "Deployment",
               link: "/operate/deployment",
               items: [
+                { text: "What ships", link: "/operate/deployment-images" },
+                {
+                  text: "The worker, and the Node images",
+                  link: "/operate/deployment-worker",
+                },
+                {
+                  text: "Local and CI: compose",
+                  link: "/operate/deployment-compose",
+                },
+                {
+                  text: "The release pipeline",
+                  link: "/operate/deployment-release",
+                },
+                {
+                  text: "What the pipeline has done",
+                  link: "/operate/deployment-release-done",
+                },
+                {
+                  text: "What can go wrong",
+                  link: "/operate/deployment-problems",
+                },
+                {
+                  text: "Status in this release",
+                  link: "/operate/deployment-status",
+                },
+                {
+                  text: "Status, the rest",
+                  link: "/operate/deployment-status-more",
+                },
+                { text: "Go deeper", link: "/operate/deployment-deeper" },
                 {
                   text: "Deployment on Kubernetes",
                   link: "/operate/deployment-kubernetes",
+                  items: [
+                    {
+                      text: "The shape of a Kubernetes deployment",
+                      link: "/operate/deployment-kubernetes-shape",
+                    },
+                    {
+                      text: "As a dependency of another chart",
+                      link: "/operate/deployment-kubernetes-subchart",
+                    },
+                    {
+                      text: "The console and the staff sign-in",
+                      link: "/operate/deployment-kubernetes-console",
+                    },
+                    {
+                      text: "Staff single sign-on",
+                      link: "/operate/deployment-kubernetes-sso",
+                    },
+                    {
+                      text: "Single sign-on: egress and the button",
+                      link: "/operate/deployment-kubernetes-sso-egress",
+                    },
+                    {
+                      text: "What must exist before a pod can start",
+                      link: "/operate/deployment-kubernetes-needed",
+                    },
+                    {
+                      text: "A Notch Pay overlay adds three keys",
+                      link: "/operate/deployment-kubernetes-notchpay",
+                    },
+                    {
+                      text: "Boot, and migrations",
+                      link: "/operate/deployment-kubernetes-boot",
+                    },
+                    {
+                      text: "Probes, ports and shutdown",
+                      link: "/operate/deployment-kubernetes-probes",
+                    },
+                    {
+                      text: "Alerts",
+                      link: "/operate/deployment-kubernetes-alerts",
+                    },
+                    {
+                      text: "Fifteen metrics",
+                      link: "/operate/deployment-kubernetes-metrics",
+                    },
+                  ],
                 },
               ],
             },
@@ -1993,10 +2362,132 @@ export default defineMd3Config({
               text: "Runbooks",
               link: "/operate/runbooks",
               items: [
-                { text: "Incidents", link: "/operate/runbooks-incidents" },
+                {
+                  text: "Which runbook do I need?",
+                  link: "/operate/runbooks-which",
+                },
+                {
+                  text: "The evidence behind the runbooks",
+                  link: "/operate/runbooks-evidence",
+                },
+                { text: "Release", link: "/operate/runbooks-release" },
+                {
+                  text: "Release evidence",
+                  link: "/operate/runbooks-release-evidence",
+                },
+                {
+                  text: "Deploy and rollback",
+                  link: "/operate/runbooks-deploy",
+                },
+                {
+                  text: "Deploying the v0.16.0 changes",
+                  link: "/operate/runbooks-deploy-upgrade",
+                },
+                {
+                  text: "Rotate the signing key",
+                  link: "/operate/runbooks-signing-key",
+                },
+                {
+                  text: "Rotate rail credentials",
+                  link: "/operate/runbooks-rail-credentials",
+                },
+                {
+                  text: "Status in this release",
+                  link: "/operate/runbooks-status",
+                },
+                {
+                  text: "Status, the rest, and go deeper",
+                  link: "/operate/runbooks-status-more",
+                },
+                {
+                  text: "Incidents",
+                  link: "/operate/runbooks-incidents",
+                  items: [
+                    {
+                      text: "Unresolved charges",
+                      link: "/operate/runbooks-unresolved",
+                    },
+                    {
+                      text: "Reading the timeline",
+                      link: "/operate/runbooks-unresolved-more",
+                    },
+                    {
+                      text: "Provider error rate",
+                      link: "/operate/runbooks-provider-error",
+                    },
+                    {
+                      text: "Worker queue",
+                      link: "/operate/runbooks-worker-queue",
+                    },
+                    {
+                      text: "Callback endpoints",
+                      link: "/operate/runbooks-callbacks",
+                    },
+                    {
+                      text: "Fixing a callback endpoint",
+                      link: "/operate/runbooks-callbacks-fix",
+                    },
+                    {
+                      text: "Limits and evidence",
+                      link: "/operate/runbooks-callbacks-evidence",
+                    },
+                    {
+                      text: "Webhook delivery failures",
+                      link: "/operate/runbooks-webhooks",
+                    },
+                    {
+                      text: "Migrations",
+                      link: "/operate/runbooks-migrations",
+                    },
+                    {
+                      text: "Restore from backup",
+                      link: "/operate/runbooks-restore",
+                    },
+                  ],
+                },
                 {
                   text: "Running it yourself",
                   link: "/operate/runbooks-self-hosted",
+                  items: [
+                    { text: "Demo", link: "/operate/runbooks-demo" },
+                    {
+                      text: "The demo, continued",
+                      link: "/operate/runbooks-demo-more",
+                    },
+                    { text: "Checkout", link: "/operate/runbooks-checkout" },
+                    {
+                      text: "Live sandbox test",
+                      link: "/operate/runbooks-live-sandbox",
+                    },
+                    {
+                      text: "Test Notch Pay against its sandbox",
+                      link: "/operate/runbooks-notchpay-sandbox",
+                    },
+                    {
+                      text: "Part B",
+                      link: "/operate/runbooks-notchpay-part-b",
+                    },
+                    {
+                      text: "Endpoints, and A8",
+                      link: "/operate/runbooks-notchpay-endpoints",
+                    },
+                    {
+                      text: "Test keys, and TLS",
+                      link: "/operate/runbooks-notchpay-keys",
+                    },
+                    {
+                      text: "Evidence: the first runs",
+                      link: "/operate/runbooks-notchpay-evidence",
+                    },
+                    {
+                      text: "Evidence: B3b, A6 and A7",
+                      link: "/operate/runbooks-notchpay-evidence-b3b",
+                    },
+                    {
+                      text: "Evidence: A8 and what is not run",
+                      link: "/operate/runbooks-notchpay-evidence-more",
+                    },
+                  ],
                 },
               ],
             },

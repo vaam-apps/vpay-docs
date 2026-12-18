@@ -19,11 +19,11 @@ The real-rail evidence comes from two sandboxes.
 
 ## MTN, 2026-09-15
 
-Over seven payments succeeded. A documented sandbox run minted a payment with `examples/checkout-browser/mint.mjs` through the Node SDK and confirmed it in the browser through `vpay-stripe-js` ([live sandbox test](/operate/runbooks-self-hosted#live-sandbox-test)).
+Over seven payments succeeded. A documented sandbox run minted a payment with `examples/checkout-browser/mint.mjs` through the Node SDK and confirmed it in the browser through `vpay-stripe-js` ([live sandbox test](/operate/runbooks-live-sandbox#live-sandbox-test)).
 
 ## Notch Pay, 2026-10-21 and 2026-10-22
 
-`examples/merchant-node` took six test-mode payments through the Node SDK to a local vpay whose `notchpay` adapter called Notch Pay. Two succeeded, three failed with the code vpay maps them to, and one collected less than its amount and was never counted as a success ([Notch Pay sandbox runbook](/operate/runbooks-self-hosted#test-notch-pay-against-its-sandbox)).
+`examples/merchant-node` took six test-mode payments through the Node SDK to a local vpay whose `notchpay` adapter called Notch Pay. Two succeeded, three failed with the code vpay maps them to, and one collected less than its amount and was never counted as a success ([Notch Pay sandbox runbook](/operate/runbooks-notchpay-sandbox#test-notch-pay-against-its-sandbox)).
 
 Neither is production, and the Notch Pay runs used no payer-side client.
 

@@ -22,4 +22,4 @@ No deployment running any of them is on record. The provider callback route is p
 
 ## Where to read each
 
-[Signed requests](/api/signed-requests), [Browser checkout](/checkout/browser), [Dashboard auth](/dashboard/authentication), [pairing a key](/dashboard/authentication#pairing-a-key), [MCP for agents](/api/mcp) and the [Reconciler](/payments/reconciler).
+[Signed requests](/api/signed-requests), [Browser checkout](/checkout/browser), [Dashboard auth](/dashboard/authentication), [pairing a key](/dashboard/authentication-pairing#pairing-a-key), [MCP for agents](/api/mcp) and the [Reconciler](/payments/reconciler).
