@@ -919,15 +919,65 @@ export default defineMd3Config({
         },
         {
           text: "For agents",
-          items: [{ text: "Agent skills", link: "/skills/" }],
+          items: [
+            {
+              text: "Agent skills",
+              link: "/skills/",
+              collapsed: true,
+              items: [
+                { text: "Three audiences, three tiers", link: "/skills/tiers" },
+                { text: "The parity rule", link: "/skills/parity" },
+                { text: "Every skill", link: "/skills/every-skill" },
+                { text: "Which skill by task", link: "/skills/by-task" },
+                {
+                  text: "Installing more than one skill",
+                  link: "/skills/install",
+                },
+              ],
+            },
+          ],
         },
         {
           text: "About these docs",
           items: [
-            { text: "How they stay current", link: "/about/parity" },
+            {
+              text: "How these docs stay current",
+              link: "/about/parity",
+              collapsed: true,
+              items: [
+                { text: "The release loop", link: "/about/parity-loop" },
+                {
+                  text: "What the check refuses",
+                  link: "/about/parity-refuses",
+                },
+                { text: "A real parity run", link: "/about/parity-dry-run" },
+                {
+                  text: "When a bump is merged unsigned",
+                  link: "/about/parity-unsigned",
+                },
+                {
+                  text: "How a page declares what it covers",
+                  link: "/about/parity-declare",
+                },
+                {
+                  text: "What the parity check cannot see",
+                  link: "/about/parity-blind",
+                },
+                {
+                  text: "Run the parity check yourself",
+                  link: "/about/parity-run",
+                },
+                { text: "Who opens the parity PR", link: "/about/parity-bot" },
+                {
+                  text: "Unsigned bumps from v0.10 to v0.12",
+                  link: "/about/parity-unsigned-later",
+                },
+              ],
+            },
             {
               text: "Visual charter",
               link: "/about/charter/",
+              collapsed: true,
               items: [
                 { text: "Tokens", link: "/about/charter/tokens" },
                 { text: "Layouts", link: "/about/charter/layouts" },
