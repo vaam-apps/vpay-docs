@@ -17,4 +17,4 @@ Part of [Hosted and embedded checkout](/checkout/hosted).
 
 Both modes render the same screens from the same state machine. The mode is fixed on the session at create, and the page refuses to run in the wrong one: `/c/{id}` refuses if it _is_ framed, `/e/{id}` refuses if it is _not_.
 
-A merchant can also open the **hosted** page in a popup with `openCheckoutPopup`: see [Browser checkout](/checkout/browser#popup).
+A merchant can also open the **hosted** page in a popup with `openCheckoutPopup`: see [Browser checkout](/checkout/browser-popup#popup).
