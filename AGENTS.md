@@ -18,6 +18,7 @@ The human documentation site of vpay, built with VitePress. People start at
 pnpm format && pnpm verify && pnpm build
 node tools/check-page-length.mjs && node tools/check-page-tokens.mjs
 node --test tools/check-page-tokens.test.mjs
+# tools/check-page-tokens.allow.json lists the pages still over budget; it only shrinks.
 node tools/context-budget.mjs --strict
 ```
 
