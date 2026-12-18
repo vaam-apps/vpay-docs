@@ -87,6 +87,7 @@ jobs:
         working-directory: vpay-docs
         run: |
           node tools/check-page-length.mjs
+          node --test tools/check-page-tokens.test.mjs
           node tools/check-page-tokens.mjs
           node tools/context-budget.mjs --strict
 
