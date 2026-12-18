@@ -16,7 +16,7 @@ Both SDKs can **create** an intent that names the payer's wallet network (`mtn_w
 
 Neither can **confirm** one by type. The server routes such a confirm, and a merchant reaches it through the hosted checkout or raw HTTP. A type needs a server with migration `0053`; an older one refuses it as an unknown rail.
 
-See [Payment lifecycle](/payments/lifecycle#which-rail-a-confirm-reaches) for how the rail is picked, and [merchant-sdks.md](vpay:docs/status/merchant-sdks.md) for the dated gap.
+See [Payment lifecycle](/payments/lifecycle-routing) for how the rail is picked, and [merchant-sdks.md](vpay:docs/status/merchant-sdks.md) for the dated gap.
 
 ## A refund's `destination`
 

@@ -117,7 +117,7 @@ acknowledgement, not a switch: a configured secret is checked whatever it says.
 secret, and the server warns at every boot that says it. The boot rules are in
 the table below. The check itself is proven against stubs, and on 2026-10-24
 it verified four real sandbox webhooks offline; none has reached a running
-vpay ([Notch Pay](/rails/notchpay-callbacks#webhook-signatures)).
+vpay ([Notch Pay](/rails/notchpay-signatures#webhook-signatures)).
 
 ### Routing weights
 
