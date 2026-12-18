@@ -11,7 +11,7 @@ skills:
 
 # Callback signature checks
 
-Part of [Callbacks are hints](/payments/reconciler-callbacks). **A rail that signs its callbacks has them checked** ([RFC-0014](vpay:docs/rfc/0014-verifying-rail-callbacks.md), since v0.12.0). Between finding the charge and moving its poll, the route hands the adapter the headers and raw body (`verify_callback`). Only `notchpay` checks: its `x-notch-signature`, where the rail's Hash Key is configured ([Notch Pay](/rails/notchpay-callbacks#webhook-signatures)). MTN and Orange answer `NotChecked`.
+Part of [Callbacks are hints](/payments/reconciler-callbacks). **A rail that signs its callbacks has them checked** ([RFC-0014](vpay:docs/rfc/0014-verifying-rail-callbacks.md), since v0.12.0). Between finding the charge and moving its poll, the route hands the adapter the headers and raw body (`verify_callback`). Only `notchpay` checks: its `x-notch-signature`, where the rail's Hash Key is configured ([Notch Pay](/rails/notchpay-signatures#webhook-signatures)). MTN and Orange answer `NotChecked`.
 
 A refused callback gets the same `202` and moves nothing. The ladder still asks the rail at its next rung. A verified callback is still only a hint: the check stops an anonymous POST from pulling a signing rail's polls forward. Each verdict is counted on `vpay_provider_callbacks_total{provider,verdict}`.
 

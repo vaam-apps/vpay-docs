@@ -735,42 +735,448 @@ export default defineMd3Config({
             {
               text: "The provider port",
               link: "/rails/provider-port",
+              collapsed: true,
               items: [
                 {
-                  text: "Capabilities and callbacks",
+                  text: "The shape of the port",
+                  link: "/rails/provider-port-shape",
+                },
+                {
+                  text: "The port's operations, charge calls",
+                  link: "/rails/provider-port-operations",
+                },
+                {
+                  text: "The provider port: capabilities",
                   link: "/rails/provider-port-capabilities",
+                },
+                {
+                  text: "Callbacks are hints to the port",
+                  link: "/rails/provider-port-callbacks",
                 },
                 {
                   text: "Stub rails and new rails",
                   link: "/rails/provider-port-rails",
+                },
+                {
+                  text: "The shared conformance suite",
+                  link: "/rails/provider-port-conformance",
+                },
+                { text: "Adding a rail", link: "/rails/provider-port-adding" },
+                {
+                  text: "What can go wrong with a rail",
+                  link: "/rails/provider-port-problems",
+                },
+                {
+                  text: "Provider port status in this release",
+                  link: "/rails/provider-port-status",
+                },
+                {
+                  text: "The callback route has no rate limit",
+                  link: "/rails/provider-port-callbacks-rate-limit",
+                },
+                {
+                  text: "What a missed callback costs",
+                  link: "/rails/provider-port-callbacks-retry",
+                },
+                {
+                  text: "What the callback route answers",
+                  link: "/rails/provider-port-callbacks-route",
+                },
+                {
+                  text: "The Notch Pay signature check",
+                  link: "/rails/provider-port-callbacks-verify",
+                },
+                {
+                  text: "Capabilities, continued",
+                  link: "/rails/provider-port-capabilities-more",
+                },
+                {
+                  text: "Notch Pay's capability firsts",
+                  link: "/rails/provider-port-capabilities-notchpay",
+                },
+                {
+                  text: "The port's declarations",
+                  link: "/rails/provider-port-declarations",
+                },
+                {
+                  text: "The method type on a charge",
+                  link: "/rails/provider-port-method-type",
+                },
+                {
+                  text: "NeedsReconciliation at the port",
+                  link: "/rails/provider-port-needs-reconciliation",
+                },
+                {
+                  text: "The port's operations, callbacks and refunds",
+                  link: "/rails/provider-port-operations-more",
+                },
+                {
+                  text: "The port's operations, registration and declarations",
+                  link: "/rails/provider-port-operations-rest",
+                },
+                {
+                  text: "The path_segment helper",
+                  link: "/rails/provider-port-path",
+                },
+                {
+                  text: "prepare, the first of two calls",
+                  link: "/rails/provider-port-prepare",
+                },
+                {
+                  text: "Provider port status, the last parts",
+                  link: "/rails/provider-port-status-more",
+                },
+                {
+                  text: "Provider port parts still unproven",
+                  link: "/rails/provider-port-status-unproven",
+                },
+                {
+                  text: "Unsupported and NotImplemented",
+                  link: "/rails/provider-port-unsupported",
                 },
               ],
             },
             {
               text: "MTN MoMo",
               link: "/rails/mtn-momo",
+              collapsed: true,
               items: [
                 {
-                  text: "Credentials, refunds and the sandbox",
+                  text: "Why MTN is a safe push rail",
+                  link: "/rails/mtn-momo-safe",
+                },
+                { text: "The MTN push charge", link: "/rails/mtn-momo-charge" },
+                { text: "The MTN callback", link: "/rails/mtn-momo-callback" },
+                {
+                  text: "MTN failure mapping",
+                  link: "/rails/mtn-momo-failures",
+                },
+                {
+                  text: "MTN credentials and tokens",
+                  link: "/rails/mtn-momo-credentials",
+                },
+                {
+                  text: "MTN refunds via Disbursements",
                   link: "/rails/mtn-momo-operations",
+                },
+                {
+                  text: "The MTN sandbox testing of 2026-09-15",
+                  link: "/rails/mtn-momo-sandbox",
+                },
+                {
+                  text: "MTN MoMo status in this release",
+                  link: "/rails/mtn-momo-status",
+                },
+                {
+                  text: "Which HTTP method MTN sends the callback with",
+                  link: "/rails/mtn-momo-callback-method",
+                },
+                {
+                  text: "MTN sandbox and production values",
+                  link: "/rails/mtn-momo-environments",
+                },
+                {
+                  text: "MTN logical errors and what can go wrong",
+                  link: "/rails/mtn-momo-problems",
+                },
+                {
+                  text: "MTN refunds have never been called",
+                  link: "/rails/mtn-momo-refunds-never-called",
+                },
+                {
+                  text: "What a first real Disbursements call would confirm",
+                  link: "/rails/mtn-momo-refunds-unconfirmed",
+                },
+                {
+                  text: "What the MTN sandbox proved",
+                  link: "/rails/mtn-momo-sandbox-proven",
+                },
+                {
+                  text: "Reproducing the MTN sandbox testing",
+                  link: "/rails/mtn-momo-sandbox-reproduce",
+                },
+                {
+                  text: "MTN MoMo status, the last parts",
+                  link: "/rails/mtn-momo-status-more",
+                },
+                {
+                  text: "The MTN token grant and cache",
+                  link: "/rails/mtn-momo-token",
                 },
               ],
             },
-            { text: "Orange Money", link: "/rails/orange-money" },
+            {
+              text: "Orange Money",
+              link: "/rails/orange-money",
+              collapsed: true,
+              items: [
+                {
+                  text: "Why a redirect rail is still safe",
+                  link: "/rails/orange-money-safe",
+                },
+                {
+                  text: "The Orange redirect payment",
+                  link: "/rails/orange-money-redirect",
+                },
+                {
+                  text: "Orange in routing by method type",
+                  link: "/rails/orange-money-routing",
+                },
+                {
+                  text: "The three Orange calls",
+                  link: "/rails/orange-money-calls",
+                },
+                {
+                  text: "Things worth knowing about the Orange calls",
+                  link: "/rails/orange-money-calls-notes",
+                },
+                {
+                  text: "Orange status mapping",
+                  link: "/rails/orange-money-status-mapping",
+                },
+                {
+                  text: "The Orange payer window",
+                  link: "/rails/orange-money-payer-window",
+                },
+                {
+                  text: "What the Orange rail cannot say",
+                  link: "/rails/orange-money-failures",
+                },
+                {
+                  text: "Orange refunds are NotImplemented",
+                  link: "/rails/orange-money-refunds",
+                },
+                {
+                  text: "What is unverified about Orange",
+                  link: "/rails/orange-money-unverified",
+                },
+                {
+                  text: "Open questions about Orange's notification",
+                  link: "/rails/orange-money-callback-questions",
+                },
+                {
+                  text: "Orange Money status in this release",
+                  link: "/rails/orange-money-status",
+                },
+                {
+                  text: "A charge that lost its pay_token",
+                  link: "/rails/orange-money-lost-pay-token",
+                },
+                {
+                  text: "The Orange notif_token comparison and issue 331",
+                  link: "/rails/orange-money-notif-token",
+                },
+                {
+                  text: "Does the Orange notification carry order_id",
+                  link: "/rails/orange-money-order-id",
+                },
+                {
+                  text: "The return is not the outcome",
+                  link: "/rails/orange-money-return",
+                },
+              ],
+            },
             {
               text: "Notch Pay",
               link: "/rails/notchpay",
+              collapsed: true,
               items: [
-                { text: "The push payment", link: "/rails/notchpay-payment" },
                 {
-                  text: "Configuration and callbacks",
+                  text: "What the Notch Pay sandbox runs covered",
+                  link: "/rails/notchpay-sandbox",
+                },
+                {
+                  text: "What Notch Pay has not proven",
+                  link: "/rails/notchpay-not-proven",
+                },
+                {
+                  text: "Notch Pay is admitted under ADR-0031",
+                  link: "/rails/notchpay-adr-0031",
+                },
+                {
+                  text: "The Notch Pay production risk",
+                  link: "/rails/notchpay-risk",
+                },
+                {
+                  text: "The Notch Pay push payment",
+                  link: "/rails/notchpay-payment",
+                },
+                {
+                  text: "The Notch Pay channel follows the payer's network",
+                  link: "/rails/notchpay-channel",
+                },
+                {
+                  text: "The Notch Pay status read",
+                  link: "/rails/notchpay-read",
+                },
+                {
+                  text: "Notch Pay status mapping",
+                  link: "/rails/notchpay-status-mapping",
+                },
+                {
+                  text: "Notch Pay configuration",
+                  link: "/rails/notchpay-callbacks-config",
+                },
+                {
+                  text: "Notch Pay callbacks",
                   link: "/rails/notchpay-callbacks",
+                },
+                {
+                  text: "Notch Pay refunds are NotImplemented",
+                  link: "/rails/notchpay-refunds",
+                },
+                {
+                  text: "Notch Pay status in this release",
+                  link: "/rails/notchpay-status",
+                },
+                {
+                  text: "ADR-0031 conditions three to six",
+                  link: "/rails/notchpay-adr-0031-more",
+                },
+                {
+                  text: "Why Notch Pay callbacks default to off",
+                  link: "/rails/notchpay-callbacks-default",
+                },
+                {
+                  text: "Notch Pay callback register modes",
+                  link: "/rails/notchpay-callbacks-modes",
+                },
+                {
+                  text: "Notch Pay callbacks are optional",
+                  link: "/rails/notchpay-callbacks-optional",
+                },
+                {
+                  text: "The Notch Pay sandbox callback profile",
+                  link: "/rails/notchpay-callbacks-sandbox",
+                },
+                {
+                  text: "Notch Pay accounts and legal entities",
+                  link: "/rails/notchpay-config-accounts",
+                },
+                {
+                  text: "Notch Pay signing-secret boot rules",
+                  link: "/rails/notchpay-config-secret",
+                },
+                {
+                  text: "The Notch Pay crash window",
+                  link: "/rails/notchpay-crash-window",
+                },
+                {
+                  text: "Charges left by the one-call build",
+                  link: "/rails/notchpay-crash-window-old",
+                },
+                {
+                  text: "What the probe measured about the two-step split",
+                  link: "/rails/notchpay-crash-window-probe",
+                },
+                {
+                  text: "Notch Pay names the event under event",
+                  link: "/rails/notchpay-event-key",
+                },
+                {
+                  text: "Notch Pay request headers and Malformed answers",
+                  link: "/rails/notchpay-payment-headers",
+                },
+                {
+                  text: "What else an operator takes on with Notch Pay",
+                  link: "/rails/notchpay-risk-more",
+                },
+                {
+                  text: "Notch Pay in the stacks",
+                  link: "/rails/notchpay-sandbox-stubs",
+                },
+                {
+                  text: "A short collection is never a success",
+                  link: "/rails/notchpay-short-collection",
+                },
+                {
+                  text: "Notch Pay webhook signatures",
+                  link: "/rails/notchpay-signatures",
+                },
+                {
+                  text: "Notch Pay verdict answers and counters",
+                  link: "/rails/notchpay-signatures-counters",
+                },
+                {
+                  text: "Notch Pay signatures verified offline",
+                  link: "/rails/notchpay-signatures-offline",
+                },
+                {
+                  text: "Notch Pay callback status",
+                  link: "/rails/notchpay-status-callbacks",
+                },
+                {
+                  text: "Notch Pay boot rules and signature check status",
+                  link: "/rails/notchpay-status-callbacks-more",
+                },
+                {
+                  text: "Notch Pay outcome numbers run through vpay",
+                  link: "/rails/notchpay-status-mapping-runs",
+                },
+                {
+                  text: "Notch Pay status, the rest",
+                  link: "/rails/notchpay-status-more",
+                },
+                {
+                  text: "The Notch Pay sandbox runs",
+                  link: "/rails/notchpay-status-runs",
+                },
+                {
+                  text: "Notch Pay parts not yet met",
+                  link: "/rails/notchpay-status-unproven",
+                },
+                {
+                  text: "A wrong-network number is invalid_payer",
+                  link: "/rails/notchpay-wrong-network",
                 },
               ],
             },
             {
               text: "Account-holder lookup",
               link: "/rails/account-holder-lookup",
+              collapsed: true,
+              items: [
+                {
+                  text: "What an account-holder lookup does",
+                  link: "/rails/account-holder-lookup-flow",
+                },
+                {
+                  text: "The account-holder wire",
+                  link: "/rails/account-holder-lookup-wire",
+                },
+                {
+                  text: "Three answers, never two",
+                  link: "/rails/account-holder-lookup-answers",
+                },
+                {
+                  text: "Account-holder lookup privacy",
+                  link: "/rails/account-holder-lookup-privacy",
+                },
+                {
+                  text: "Refunds ask the same question",
+                  link: "/rails/account-holder-lookup-refunds",
+                },
+                {
+                  text: "Capability, not provider code",
+                  link: "/rails/account-holder-lookup-capability",
+                },
+                {
+                  text: "Account-holder lookup metrics",
+                  link: "/rails/account-holder-lookup-metrics",
+                },
+                {
+                  text: "What can go wrong with account-holder lookup",
+                  link: "/rails/account-holder-lookup-problems",
+                },
+                {
+                  text: "Account-holder lookup status in this release",
+                  link: "/rails/account-holder-lookup-status",
+                },
+                {
+                  text: "Account-holder lookup: rate limit, audit and scope are not built",
+                  link: "/rails/account-holder-lookup-not-built",
+                },
+              ],
             },
           ],
         },
