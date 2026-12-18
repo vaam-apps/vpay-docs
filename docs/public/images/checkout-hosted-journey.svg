@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="680" height="560" role="img" aria-labelledby="t d"><title id="t">The payer's journey on the hosted page</title><desc id="d">The merchant server creates a payment intent and a checkout session with ui_mode hosted, and redirects the payer to the session url, with the secret in the fragment. The page reads the session and its intent. On MTN, a push rail, the page confirms with the msisdn, vpay submits, the handset prompts for a PIN and the page polls until terminal. On Orange, a redirect rail, the page confirms, vpay submits with its own return page as return_url and answers next_action redirect_to_url, the payer approves on the rail's page, returns to the return page, and the page polls the return route until terminal. The payer presses Back to merchant and lands on success_url or cancel_url. vpay sends the signed payment_intent.succeeded webhook.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="560" rx="10" fill="#fff"/>
+<rect class="b" x="8" y="10" width="124" height="26" rx="4"/><text class="c" x="70" y="27">Merchant server</text><line class="l" x1="70" y1="36" x2="70" y2="550"/>
+<rect class="b" x="180" y="10" width="100" height="26" rx="4"/><text class="c" x="230" y="27">vpay API</text><line class="l" x1="230" y1="36" x2="230" y2="550"/>
+<rect class="b" x="338" y="10" width="124" height="26" rx="4"/><text class="c" x="400" y="27">Payer browser</text><line class="l" x1="400" y1="36" x2="400" y2="550"/>
+<rect class="b" x="528" y="10" width="124" height="26" rx="4"/><text class="c" x="590" y="27">Rail (WireMock)</text><line class="l" x1="590" y1="36" x2="590" y2="550"/>
+<path class="m" d="M70 66H230"/><text class="c" x="150" y="61">1 POST /v1/payment_intents</text>
+<path class="m" d="M70 90H230"/><text class="c" x="150" y="85">2 POST /v1/checkout/sessions</text>
+<path class="m r" d="M230 114H70"/><text class="c" x="150" y="109">3 session with url</text>
+<path class="m" d="M70 138H400"/><text class="c" x="235" y="133">4 redirect to url, secret in #</text>
+<path class="m" d="M400 162H230"/><text class="c" x="315" y="157">5 GET browser/checkout/sessions/{id}</text>
+<path class="m r" d="M230 186H400"/><text class="c" x="315" y="181">6 session, intent, client_secret</text>
+<rect class="n" x="40" y="202" width="600" height="20" rx="4"/><text class="c q" x="340" y="216">MTN MoMo (push)</text>
+<path class="m" d="M400 240H230"/><text class="c" x="315" y="235">7 confirm with msisdn</text>
+<path class="m" d="M230 264H590"/><text class="c" x="410" y="259">8 submit the charge</text>
+<rect class="n" x="440" y="276" width="200" height="20" rx="4"/><text class="c q" x="540" y="290">handset prompts, payer enters PIN</text>
+<path class="m" d="M400 312H230"/><text class="c" x="315" y="307">9 poll payment_intents/{id} until terminal</text>
+<rect class="n" x="40" y="328" width="600" height="20" rx="4"/><text class="c q" x="340" y="342">Orange Money (redirect)</text>
+<path class="m" d="M400 366H230"/><text class="c" x="315" y="361">10 confirm</text>
+<path class="m" d="M230 390H590"/><text class="c" x="410" y="385">11 submit, vpay's return page as return_url</text>
+<path class="m r" d="M230 414H400"/><text class="c" x="315" y="409">12 next_action redirect_to_url</text>
+<path class="m" d="M400 438H590"/><text class="c" x="495" y="433">13 payer approves on the rail's page</text>
+<path class="m r" d="M590 462H400"/><text class="c" x="495" y="457">14 back to /c/{id}/return?t=</text>
+<path class="m" d="M400 486H230"/><text class="c" x="315" y="481">15 poll .../return until terminal</text>
+<path class="m" d="M400 510H70"/><text class="c" x="235" y="505">16 Back to merchant: success or cancel URL</text>
+<path class="m r" d="M230 534H70"/><text class="c" x="150" y="529">17 signed payment_intent.succeeded</text>
+</svg>

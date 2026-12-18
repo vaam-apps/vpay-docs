@@ -12,6 +12,8 @@ skills:
 
 Part of [Crash safety](/payments/crash-safety). `submitting` covers two physical situations. The worker reads the latest **`submit`** row, and nothing else:
 
+![Recovering a submitting charge](/images/payments-crash-recovery-submitting.svg){.diagram}
+
 - **Charge younger than 60 s.** A confirm may still be running. **Wait**: reschedule once for the rest of the window and touch nothing.
 - **No `provider_requests` row.** Crashed before the POST. **Resubmit**, same reference.
 - **Row exists, `status_code IS NULL`.** POST issued, outcome unknown. **Poll.** Only after 3 consecutive `NotFound` **and** at least 60 s, treat it as never received and resubmit with the same reference.

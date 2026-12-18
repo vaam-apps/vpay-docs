@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d"><title id="t">How a vpay release reaches these pages</title><desc id="d">vpay tags a release with release-please. Its notify-docs workflow sends a dispatch to the release-parity workflow, which also runs every 3 hours in case the dispatch is lost. If the lock already names the tag there is nothing to do. Otherwise the vaam-apps app opens a draft pull request that moves the lock to the tag and clears verifiedAt. The pull request's verify check fails and lists every stale page. A person re-reads each page, fixes what changed and writes the dates back. Verify goes green, the pull request is marked ready and merged, and the site deploys to GitHub Pages.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.p{stroke:#555C66;fill:none}.k{fill:#555C66}</style>
+<rect width="680" height="420" rx="10" fill="#fff"/>
+<rect class="b" x="210" y="14" width="260" height="36" rx="6"/><text class="c q" x="340" y="30">vpay tags vX.Y.Z</text><text class="c q" x="340" y="42">(release-please)</text>
+<rect class="b" x="210" y="78" width="260" height="36" rx="6"/><text class="c q" x="340" y="94">notify-docs sends</text><text class="c q" x="340" y="106">a dispatch</text>
+<rect class="b" x="210" y="142" width="260" height="36" rx="6"/><text class="c q" x="340" y="158">release-parity workflow:</text><text class="c q" x="340" y="170">on dispatch, or every 3 hours</text>
+<rect class="n" x="210" y="206" width="260" height="28" rx="15"/><text class="c q" x="340" y="224">lock names vX.Y.Z already?</text>
+<rect class="b" x="520" y="206" width="140" height="28" rx="6"/><text class="c q" x="590" y="224">nothing to do</text>
+<rect class="b" x="210" y="262" width="260" height="36" rx="6"/><text class="c q" x="340" y="278">the vaam-apps app opens a draft PR:</text><text class="c q" x="340" y="290">lock to vX.Y.Z, verifiedAt cleared</text>
+<rect class="b" x="210" y="326" width="260" height="36" rx="6"/><text class="c q" x="340" y="342">the PR's verify check fails,</text><text class="c q" x="340" y="354">lists every stale page</text>
+<rect class="b" x="20" y="326" width="160" height="36" rx="6"/><text class="c q" x="100" y="342">a person re-reads, fixes</text><text class="c q" x="100" y="354">writes the dates back</text>
+<rect class="b" x="20" y="262" width="160" height="36" rx="6"/><text class="c q" x="100" y="278">verify goes green:</text><text class="c q" x="100" y="290">PR ready, merged</text>
+<rect class="b" x="20" y="206" width="160" height="28" rx="6"/><text class="c q" x="100" y="224">deploy to GitHub Pages</text>
+<path class="m" d="M340 50V78"/>
+<path class="m" d="M340 114V142"/>
+<path class="m" d="M340 178V206"/>
+<path class="m" d="M470 220H520"/>
+<text x="480" y="214">yes</text>
+<path class="m" d="M340 234V262"/>
+<text x="346" y="252">no</text>
+<path class="m" d="M340 298V326"/>
+<path class="m" d="M210 344H180"/>
+<path class="m" d="M100 326V298"/>
+<path class="m" d="M100 262V234"/>
+<path class="m r" d="M210 32H150V160H210"/>
+<text x="10" y="88">if the dispatch is</text>
+<text x="10" y="100">lost, the 3-hour</text>
+<text x="10" y="112">schedule catches it</text>
+</svg>

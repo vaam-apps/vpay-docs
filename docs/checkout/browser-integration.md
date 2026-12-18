@@ -12,6 +12,8 @@ skills:
 
 Part of [Browser checkout](/checkout/browser). The merchant's **server** creates the intent and renders the key and the secret into the page. The **browser** confirms and polls.
 
+![A direct integration: server, browser, vpay and the rail](/images/checkout-browser-direct.svg){.diagram}
+
 1. The merchant server creates `POST /v1/payment_intents` (merchant token). vpay returns the intent with its `client_secret`.
 2. The page carries the publishable key and `client_secret`.
 3. The browser reads `GET /v1/browser/payment_intents/{id}?key&client_secret`: `requires_payment_method`.

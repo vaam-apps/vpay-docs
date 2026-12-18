@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" role="img" aria-labelledby="t d"><title id="t">Redirect rails: the commit is the gate</title><desc id="d">vpay-server commits the charge as submitting with the order_id, return_url and a poll_charge job, then posts to Orange webpayment. A crash here is safe: the payer never got a URL, so no payment can exist. Orange returns pay_token and payment_url. The server commits the pay_token and redirect_url on the charge and marks it submitted. The commit is the gate on the redirect. The server then answers the merchant 200 with next_action.redirect_to_url built from the committed row.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="320" rx="10" fill="#fff"/>
+<rect class="b" x="20" y="10" width="100" height="26" rx="4"/><text class="c" x="70" y="27">Merchant</text><line class="l" x1="70" y1="36" x2="70" y2="310"/>
+<rect class="b" x="170" y="10" width="160" height="26" rx="4"/><text class="c" x="250" y="27">vpay-server confirm</text><line class="l" x1="250" y1="36" x2="250" y2="310"/>
+<rect class="b" x="390" y="10" width="100" height="26" rx="4"/><text class="c" x="440" y="27">Postgres</text><line class="l" x1="440" y1="36" x2="440" y2="310"/>
+<rect class="b" x="540" y="10" width="120" height="26" rx="4"/><text class="c" x="600" y="27">Orange Money</text><line class="l" x1="600" y1="36" x2="600" y2="310"/>
+<path class="m" d="M250 66H440"/><text class="c" x="345" y="61">1 COMMIT submitting, order_id, job</text>
+<path class="m" d="M250 90H600"/><text class="c" x="425" y="85">2 POST /webpayment</text>
+<rect class="n" x="150" y="108" width="390" height="20" rx="4"/><text class="c q" x="345" y="122">crash here: no URL given, so no payment can exist</text>
+<path class="m r" d="M600 146H250"/><text class="c" x="425" y="141">3 pay_token, payment_url</text>
+<path class="m" d="M250 170H440"/><text class="c" x="345" y="165">4 COMMIT pay_token, redirect_url</text>
+<rect class="n" x="150" y="188" width="390" height="20" rx="4"/><text class="c q" x="345" y="202">the commit is the gate on the redirect</text>
+<path class="m r" d="M250 226H70"/><text class="c" x="160" y="221">5 200, next_action.redirect_to_url</text>
+</svg>

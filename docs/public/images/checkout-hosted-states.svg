@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="t d"><title id="t">The hosted page's states</title><desc id="d">The page starts in loading. From loading it goes to error when credentials are missing, refused when framed wrongly or no rail can be driven, expired when the session is past its horizon, outcome when the session already finished, waiting when the intent is already processing, resume_redirect when the payer abandoned the rail page, select_rail when more than one rail is offered, collect_msisdn when only MTN is offered, or ready_redirect when only Orange is offered. select_rail goes to collect_msisdn for MTN or ready_redirect for Orange. collect_msisdn goes to confirming, then waiting. ready_redirect and resume_redirect go to redirecting, which ends at the rail's own page. waiting goes to outcome when the poll reaches a terminal status, outcome goes to forwarding when the payer presses Back to merchant, and forwarding ends.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="400" rx="10" fill="#fff"/>
+<circle cx="40" cy="60" r="5" fill="#555C66"/><path class="m" d="M45 60H70"/>
+<rect class="b" x="70" y="46" width="90" height="28" rx="14"/><text class="c q" x="115" y="64">loading</text>
+<path class="m" d="M160 60H215"/><text class="c" x="188" y="50">fan out</text>
+<text x="222" y="40">to error: credentials missing</text><text x="222" y="54">to refused: framed wrongly, no rail</text><text x="222" y="68">to expired: past its horizon</text><text x="222" y="82">to outcome: session finished</text>
+<text x="222" y="96">to waiting: intent processing (reload)</text><text x="222" y="110">to resume_redirect: payer abandoned rail</text>
+<text x="222" y="124">to select_rail / collect_msisdn / ready_redirect</text>
+<rect class="b" x="40" y="170" width="100" height="28" rx="14"/><text class="c q" x="90" y="188">select_rail</text>
+<rect class="b" x="200" y="170" width="120" height="28" rx="14"/><text class="c q" x="260" y="188">collect_msisdn</text>
+<rect class="b" x="40" y="260" width="120" height="28" rx="14"/><text class="c q" x="100" y="278">ready_redirect</text>
+<rect class="b" x="40" y="330" width="130" height="28" rx="14"/><text class="c q" x="105" y="348">resume_redirect</text>
+<rect class="b" x="400" y="170" width="100" height="28" rx="14"/><text class="c q" x="450" y="188">confirming</text>
+<rect class="b" x="560" y="170" width="90" height="28" rx="14"/><text class="c q" x="605" y="188">waiting</text>
+<rect class="b" x="560" y="260" width="90" height="28" rx="14"/><text class="c q" x="605" y="278">outcome</text>
+<rect class="b" x="540" y="330" width="110" height="28" rx="14"/><text class="c q" x="595" y="348">forwarding</text>
+<rect class="b" x="200" y="296" width="120" height="28" rx="14"/><text class="c q" x="260" y="314">redirecting</text>
+<path class="m" d="M140 184H200"/><text class="c" x="170" y="176">MTN</text>
+<path class="m" d="M90 198V212H100V260"/><text x="104" y="236">Orange</text>
+<path class="m" d="M320 184H400"/><text class="c" x="360" y="176">confirm</text>
+<path class="m" d="M500 184H560"/>
+<path class="m" d="M605 198V260"/><text class="end" x="590" y="232" style="text-anchor:end">poll: terminal</text>
+<path class="m" d="M595 288V330"/><text style="text-anchor:end" x="588" y="320">Back to merchant</text>
+<path class="m" d="M160 274H180V310H200"/><text x="120" y="256">confirm</text>
+<path class="m" d="M170 344H190V318H200"/><text x="206" y="346">payer presses the button</text>
+<path class="m" d="M320 310H380"/><text x="384" y="314">end: rail's page</text>
+<path class="m" d="M650 344H660"/><circle cx="668" cy="344" r="4" fill="#555C66"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 408" width="680" height="408" role="img" aria-labelledby="t d"><title id="t">A redirect-rail payment, end to end</title><desc id="d">The merchant creates a payment intent, vpay-server answers requires_payment_method. The merchant confirms with a return_url. The server commits the charge as submitting with the return_url and a poll_charge job, posts webpayment to Orange Money and receives pay_token and payment_url, then commits them on the charge. It answers 200 with requires_action and next_action.redirect_to_url. The merchant redirects the payer to the rail's page where the payer enters an OTP from USSD. The worker polls transactionstatus on the poll ladder with order_id, amount and pay_token until Orange answers pending or a terminal result. In one transaction it settles the charge, the intent and the event, and sends the payment_intent.succeeded webhook.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="408" rx="10" fill="#fff"/>
+<rect class="b" x="5" y="10" width="100" height="26" rx="4"/><text class="c" x="55" y="27">Merchant</text><line class="l" x1="55" y1="36" x2="55" y2="398"/>
+<rect class="b" x="111" y="10" width="108" height="26" rx="4"/><text class="c" x="165" y="27">Payer browser</text><line class="l" x1="165" y1="36" x2="165" y2="398"/>
+<rect class="b" x="225" y="10" width="100" height="26" rx="4"/><text class="c" x="275" y="27">vpay-server</text><line class="l" x1="275" y1="36" x2="275" y2="398"/>
+<rect class="b" x="337" y="10" width="96" height="26" rx="4"/><text class="c" x="385" y="27">Postgres</text><line class="l" x1="385" y1="36" x2="385" y2="398"/>
+<rect class="b" x="440" y="10" width="110" height="26" rx="4"/><text class="c" x="495" y="27">Orange Money</text><line class="l" x1="495" y1="36" x2="495" y2="398"/>
+<rect class="b" x="555" y="10" width="110" height="26" rx="4"/><text class="c" x="610" y="27">vpay worker</text><line class="l" x1="610" y1="36" x2="610" y2="398"/>
+<path class="m" d="M55 66H275"/><text class="c" x="165" y="61">1 POST payment_intents</text>
+<path class="m r" d="M275 90H55"/><text class="c" x="165" y="85">2 200 requires_payment_method</text>
+<path class="m" d="M55 114H275"/><text class="c" x="165" y="109">3 confirm with return_url</text>
+<path class="m" d="M275 138H385"/><text class="c" x="330" y="133">4 commit, job</text>
+<path class="m" d="M275 162H495"/><text class="c" x="385" y="157">5 POST /webpayment</text>
+<path class="m r" d="M495 186H275"/><text class="c" x="385" y="181">6 pay_token, payment_url</text>
+<path class="m" d="M275 210H385"/><text class="c" x="330" y="205">7 commit pay_token</text>
+<path class="m r" d="M275 234H55"/><text class="c" x="165" y="229">8 200 requires_action, redirect_to_url</text>
+<path class="m" d="M55 258H165"/><text class="c" x="110" y="253">9 redirect</text>
+<path class="m" d="M165 282H495"/><text class="c" x="330" y="277">10 payer enters an OTP from USSD</text>
+<path class="m" d="M610 306H495"/><text class="c" x="552" y="301">11 POST transactionstatus</text>
+<path class="m r" d="M495 330H610"/><text class="c" x="552" y="325">12 pending, or terminal</text>
+<path class="m" d="M610 354H385"/><text class="c" x="497" y="349">13 one transaction: charge, intent, event</text>
+<path class="m" d="M610 378H55"/><text class="c" x="332" y="373">14 webhook payment_intent.succeeded</text>
+</svg>

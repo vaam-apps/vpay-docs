@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 524" width="680" height="524" role="img" aria-labelledby="t d"><title id="t">One MTN MoMo charge</title><desc id="d">The merchant server confirms a payment intent with mtn_momo and the payer's MSISDN. vpay-api calls the adapter submit, which fetches a token from MTN Collections (access_token, expires_in 3600), then posts requesttopay with X-Reference-Id and X-Callback-Url. MTN answers 202 with an empty body, the adapter returns Submitted and the API answers 200 with the intent processing and next_action null. MTN prompts the payer's handset and the payer enters the PIN. Optionally MTN calls the callback route, a hint only, which it documents as sent once with no retry and which has never been received, and the API answers 202 and pulls the poll job forward. The worker calls query_status, the adapter reads GET requesttopay/{ref} and MTN answers PENDING, SUCCESSFUL or FAILED. The worker settles the charge and the intent and emits payment_intent.succeeded.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="524" rx="10" fill="#fff"/>
+<rect class="b" x="6" y="10" width="88" height="26" rx="4"/><text class="c" x="50" y="27">Merchant</text><line class="l" x1="50" y1="36" x2="50" y2="514"/>
+<rect class="b" x="114" y="10" width="92" height="26" rx="4"/><text class="c" x="160" y="27">vpay-api</text><line class="l" x1="160" y1="36" x2="160" y2="514"/>
+<rect class="b" x="223" y="10" width="104" height="26" rx="4"/><text class="c" x="275" y="27">mtn adapter</text><line class="l" x1="275" y1="36" x2="275" y2="514"/>
+<rect class="b" x="333" y="10" width="124" height="26" rx="4"/><text class="c" x="395" y="27">MTN Collections</text><line class="l" x1="395" y1="36" x2="395" y2="514"/>
+<rect class="b" x="461" y="10" width="108" height="26" rx="4"/><text class="c" x="515" y="27">Payer handset</text><line class="l" x1="515" y1="36" x2="515" y2="514"/>
+<rect class="b" x="568" y="10" width="104" height="26" rx="4"/><text class="c" x="620" y="27">vpay worker</text><line class="l" x1="620" y1="36" x2="620" y2="514"/>
+<path class="m" d="M50 66H160"/><text class="c" x="105" y="61">1 confirm: msisdn</text>
+<path class="m" d="M160 90H275"/><text class="c" x="217" y="85">2 submit(charge)</text>
+<path class="m" d="M275 114H395"/><text class="c" x="335" y="109">3 POST /collection/token/</text>
+<path class="m r" d="M395 138H275"/><text class="c" x="335" y="133">4 access_token, 3600</text>
+<path class="m" d="M275 162H395"/><text class="c" x="335" y="157">5 POST requesttopay (X-Reference-Id)</text>
+<path class="m r" d="M395 186H275"/><text class="c" x="335" y="181">6 202, empty body</text>
+<path class="m r" d="M275 210H160"/><text class="c" x="217" y="205">7 Submitted</text>
+<path class="m r" d="M160 234H50"/><text class="c" x="105" y="229">8 200 processing</text>
+<path class="m" d="M395 258H515"/><text class="c" x="455" y="253">9 payment prompt</text>
+<path class="m" d="M515 282H395"/><text class="c" x="455" y="277">10 payer enters PIN</text>
+<rect class="n" x="160" y="306" width="460" height="20" rx="4"/><text class="c q" x="390" y="320">optional callback: a hint, sent once, never yet received</text>
+<path class="m" d="M395 340H160"/><text class="c" x="277" y="335">11 callback to /provider/mtn_momo/callback</text>
+<path class="m r" d="M160 364H395"/><text class="c" x="277" y="359">12 202, poll job pulled forward</text>
+<path class="m" d="M620 388H275"/><text class="c" x="447" y="383">13 query_status(charge)</text>
+<path class="m" d="M275 412H395"/><text class="c" x="335" y="407">14 GET requesttopay/{ref}</text>
+<path class="m r" d="M395 436H275"/><text class="c" x="335" y="431">15 PENDING, SUCCESSFUL or FAILED</text>
+<path class="m r" d="M275 460H620"/><text class="c" x="447" y="455">16 ChargeStatus</text>
+<rect class="n" x="330" y="484" width="310" height="20" rx="4"/><text class="c q" x="485" y="498">17 worker settles the charge and the intent, emits the event</text>
+</svg>

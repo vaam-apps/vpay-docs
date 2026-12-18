@@ -12,6 +12,8 @@ skills:
 
 Part of [Account-holder lookup](/rails/account-holder-lookup).
 
+![An account-holder lookup, with its three outcomes](/images/rails-account-holder-lookup.svg){.diagram}
+
 1. The merchant sends `GET /v1/account_holders?msisdn=...&payment_method_type=mtn_momo`, a signed request (or a bearer token, where permitted), with `payments:read` or `payments:write`.
 2. The route resolves the tenant and checks the rail is offered and enabled.
 3. It checks `supports_account_holder_lookup`, else `400`.

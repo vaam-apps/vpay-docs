@@ -12,6 +12,8 @@ skills:
 
 Part of [the hosted page](/checkout/hosted-page). `frontends/apps/checkout` keeps its logic in a pure reducer, with no `fetch`, timer or DOM, so every transition is a unit test. The state names are the reducer's own.
 
+![The hosted page's states and transitions](/images/checkout-hosted-states.svg){.diagram}
+
 From `loading`:
 
 - `error`: credentials missing (invalid link).

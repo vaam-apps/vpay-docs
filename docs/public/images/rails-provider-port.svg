@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480" role="img" aria-labelledby="t d"><title id="t">The provider port: trait, capabilities and adapters</title><desc id="d">ProviderAdapter is a trait with these methods: code, capabilities, payer_fields, accepted_exposure, prepare, submit, query_status, parse_callback, verify_callback, parse_destination, refund, account_holder_name, ensure_callback_endpoint and default_callback_registration. It declares Capabilities: flow Push or Redirect, supports_refunds, supports_partial_refunds, delivers_callbacks, requires_ip_allowlist, supports_account_holder_lookup, refund_destination Origin or Required, callback_url_mode PerRequest or Registered, submit_steps One or PrepareThenSubmit, method_types and callback_check None, BodyToken or Signature. Three adapters implement it: MtnMomo (vpay-adapter-mtn-momo, Push), OrangeMoney (vpay-adapter-orange-money, Redirect) and NotchPay (vpay-adapter-notchpay, Push). Measured wraps every shipping adapter, holds the inner adapter and emits vpay_provider_requests_total.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="480" rx="10" fill="#fff"/>
+<rect class="b" x="12" y="20" width="360" height="282" rx="6"/><text class="c q" x="192" y="38" style="font-weight:700">ProviderAdapter</text><text class="c q k" x="192" y="51">trait</text><line class="l" x1="12" y1="58" x2="372" y2="58"/>
+<text class="q" x="24" y="75">code() str</text>
+<text class="q" x="24" y="90">capabilities() Capabilities</text>
+<text class="q" x="24" y="105">payer_fields() PayerField[]</text>
+<text class="q" x="24" y="120">accepted_exposure() AcceptedExposure</text>
+<text class="q" x="24" y="135">prepare(charge, config, prior) RefExtra</text>
+<text class="q" x="24" y="150">submit(charge, config) Submitted</text>
+<text class="q" x="24" y="165">query_status(charge, config) ChargeStatus</text>
+<text class="q" x="24" y="180">parse_callback(body) CallbackRef</text>
+<text class="q" x="24" y="195">verify_callback(request, charge, config) CallbackVerdict</text>
+<text class="q" x="24" y="208">parse_destination(raw) RefundTarget</text>
+<text class="q" x="24" y="223">refund(charge, amount, destination, config)</text>
+<text class="q" x="24" y="238">account_holder_name(msisdn, config)</text>
+<text class="q" x="24" y="253">ensure_callback_endpoint(check, config)</text>
+<text class="q" x="24" y="268" style="font-size:9px">default_callback_registration() CallbackRegistrationDefault</text>
+<rect class="b" x="395" y="20" width="273" height="190" rx="6"/><text class="c q" x="531" y="38" style="font-weight:700">Capabilities</text><line class="l" x1="395" y1="46" x2="668" y2="46"/>
+<text class="q" x="405" y="63">flow: Push or Redirect</text>
+<text class="q" x="405" y="78">supports_refunds</text>
+<text class="q" x="405" y="93">supports_partial_refunds</text>
+<text class="q" x="405" y="108">delivers_callbacks</text>
+<text class="q" x="405" y="123">requires_ip_allowlist</text>
+<text class="q" x="405" y="138">supports_account_holder_lookup</text>
+<text class="q" x="405" y="153">refund_destination: Origin, Required</text>
+<text class="q" x="405" y="168">callback_url_mode: PerRequest, Registered</text>
+<text class="q" x="405" y="183">submit_steps: One, PrepareThenSubmit</text>
+<text class="q" x="405" y="198">method_types, callback_check</text>
+<path class="m r" d="M372 100H395"/><text class="c" x="383" y="92">declares</text>
+<rect class="b" x="20" y="380" width="190" height="52" rx="6"/><text class="c q" x="115" y="400" style="font-weight:700">MtnMomo</text><text class="c q k" x="115" y="416">vpay-adapter-mtn-momo</text><text class="c q k" x="115" y="428">flow Push</text>
+<rect class="b" x="245" y="380" width="190" height="52" rx="6"/><text class="c q" x="340" y="400" style="font-weight:700">OrangeMoney</text><text class="c q k" x="340" y="416">vpay-adapter-orange-money</text><text class="c q k" x="340" y="428">flow Redirect</text>
+<rect class="b" x="470" y="380" width="190" height="52" rx="6"/><text class="c q" x="565" y="400" style="font-weight:700">NotchPay</text><text class="c q k" x="565" y="416">vpay-adapter-notchpay</text><text class="c q k" x="565" y="428">flow Push</text>
+<path class="m r" d="M115 380V340H150V302"/><path class="m r" d="M340 380V302"/><path class="m r" d="M565 380V340H240V302"/>
+<text x="300" y="334">implement the trait</text>
+<rect class="b" x="395" y="240" width="273" height="62" rx="6"/><text class="c q" x="531" y="258" style="font-weight:700">Measured</text><text class="q k" x="405" y="273">wraps every shipping adapter,</text><text class="q k" x="405" y="286">emits vpay_provider_requests_total</text>
+<path class="m r" d="M395 271H372"/><text class="c" x="383" y="263">inner</text>
+</svg>
