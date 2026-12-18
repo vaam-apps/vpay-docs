@@ -141,36 +141,212 @@ export default defineMd3Config({
         {
           text: "Guide",
           items: [
-            { text: "What is vpay?", link: "/guide/what-is-vpay" },
             {
-              text: "What works today",
-              link: "/guide/status",
+              text: "What is vpay?",
+              link: "/guide/what-is-vpay",
+              collapsed: true,
               items: [
+                { text: "Who it is for", link: "/guide/what-is-vpay-readers" },
+                { text: "Two rules", link: "/guide/what-is-vpay-rules" },
+                { text: "Two rails", link: "/guide/what-is-vpay-rails" },
                 {
-                  text: "Sandbox evidence and the road to an MVP",
-                  link: "/guide/status-evidence",
+                  text: "Notch Pay in the journey",
+                  link: "/guide/what-is-vpay-notchpay",
+                },
+                {
+                  text: "Routing by network",
+                  link: "/guide/what-is-vpay-routing",
+                },
+                {
+                  text: "A Stripe-shaped API",
+                  link: "/guide/what-is-vpay-api",
+                },
+                { text: "Signed /v1", link: "/guide/what-is-vpay-signed" },
+                { text: "The system", link: "/guide/what-is-vpay-system" },
+                { text: "Surfaces", link: "/guide/what-is-vpay-surfaces" },
+                {
+                  text: "The repository",
+                  link: "/guide/what-is-vpay-repository",
+                },
+                { text: "SDKs and plugins", link: "/guide/what-is-vpay-sdks" },
+                { text: "Status", link: "/guide/what-is-vpay-status" },
+                {
+                  text: "Notch Pay status",
+                  link: "/guide/what-is-vpay-status-notchpay",
                 },
               ],
             },
-            { text: "Core concepts", link: "/guide/concepts" },
+            { text: "What vpay does", link: "/guide/highlights" },
+            { text: "Where to start", link: "/guide/start-here" },
+            {
+              text: "What works today",
+              link: "/guide/status",
+              collapsed: true,
+              items: [
+                { text: "Backend and data", link: "/guide/status-backend" },
+                {
+                  text: "MTN and Orange adapters",
+                  link: "/guide/status-adapters",
+                },
+                { text: "Notch Pay adapter", link: "/guide/status-notchpay" },
+                {
+                  text: "Frontend and infrastructure",
+                  link: "/guide/status-frontend",
+                },
+                { text: "SDKs and plugins", link: "/guide/status-sdks" },
+                { text: "What partial means", link: "/guide/status-partial" },
+                {
+                  text: "Dashboard and MCP",
+                  link: "/guide/status-dashboard-mcp",
+                },
+                {
+                  text: "NotImplemented",
+                  link: "/guide/status-notimplemented",
+                },
+                {
+                  text: "A short list",
+                  link: "/guide/status-notimplemented-more",
+                },
+                { text: "This release", link: "/guide/status-release" },
+                {
+                  text: "Routing and callbacks",
+                  link: "/guide/status-release-routing",
+                },
+                {
+                  text: "Sandbox evidence",
+                  link: "/guide/status-evidence",
+                  collapsed: true,
+                  items: [
+                    { text: "MTN sandbox", link: "/guide/status-evidence-mtn" },
+                    {
+                      text: "Notch Pay, 21 Oct",
+                      link: "/guide/status-evidence-notchpay",
+                    },
+                    {
+                      text: "Notch Pay, 22 Oct",
+                      link: "/guide/status-evidence-notchpay-22",
+                    },
+                    {
+                      text: "Notch Pay, 23 and 24 Oct",
+                      link: "/guide/status-evidence-notchpay-23",
+                    },
+                    { text: "Limits", link: "/guide/status-evidence-limits" },
+                    { text: "By rail", link: "/guide/status-evidence-rails" },
+                    { text: "MVP conditions", link: "/guide/status-mvp" },
+                    {
+                      text: "MVP conditions 5 to 8",
+                      link: "/guide/status-mvp-more",
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              text: "Core concepts",
+              link: "/guide/concepts",
+              collapsed: true,
+              items: [
+                {
+                  text: "PaymentIntent and Charge",
+                  link: "/guide/concepts-payment-intent",
+                },
+                { text: "Money and rails", link: "/guide/concepts-rails" },
+                { text: "Capabilities", link: "/guide/concepts-capabilities" },
+                {
+                  text: "Payment-method types",
+                  link: "/guide/concepts-method-types",
+                },
+                {
+                  text: "Callbacks are hints",
+                  link: "/guide/concepts-callbacks",
+                },
+                { text: "Crash safety", link: "/guide/concepts-crash-safety" },
+                {
+                  text: "The attempt row",
+                  link: "/guide/concepts-attempt-row",
+                },
+                {
+                  text: "Idempotency and webhooks",
+                  link: "/guide/concepts-webhooks",
+                },
+                { text: "The reconciler", link: "/guide/concepts-reconciler" },
+              ],
+            },
             {
               text: "Run it locally",
               link: "/guide/quickstart",
+              collapsed: true,
               items: [
+                { text: "Install", link: "/guide/quickstart-install" },
+                { text: "The demo", link: "/guide/quickstart-demo" },
+                { text: "Services", link: "/guide/quickstart-services" },
+                { text: "Walkthrough", link: "/guide/quickstart-walkthrough" },
+                { text: "Six payments", link: "/guide/quickstart-payments" },
+                { text: "What it proves", link: "/guide/quickstart-proves" },
+                { text: "After the demo", link: "/guide/quickstart-after" },
+                { text: "Problems", link: "/guide/quickstart-problems" },
                 {
-                  text: "Run the binaries and the tests",
+                  text: "Test and build problems",
+                  link: "/guide/quickstart-problems-tests",
+                },
+                {
+                  text: "Run the binaries",
                   link: "/guide/quickstart-binaries",
+                },
+                { text: "Server flags", link: "/guide/quickstart-flags" },
+                { text: "Run the tests", link: "/guide/quickstart-tests" },
+                {
+                  text: "What ci leaves out",
+                  link: "/guide/quickstart-tests-extra",
+                },
+                {
+                  text: "What the demo has shown",
+                  link: "/guide/quickstart-status",
                 },
               ],
             },
             {
               text: "Architecture decisions",
               link: "/guide/decisions",
+              collapsed: true,
               items: [
                 {
-                  text: "Architecture decisions by area",
-                  link: "/guide/decisions-by-area",
+                  text: "Port and configuration",
+                  link: "/guide/decisions-port",
                 },
+                {
+                  text: "Surfaces and agents",
+                  link: "/guide/decisions-surfaces",
+                },
+                { text: "Routing", link: "/guide/decisions-routing" },
+                {
+                  text: "Server-side status key",
+                  link: "/guide/decisions-notchpay",
+                },
+                { text: "Two-step submit", link: "/guide/decisions-two-step" },
+                { text: "TLS and replay", link: "/guide/decisions-privacy" },
+                { text: "Inventories", link: "/guide/decisions-inventories" },
+                { text: "OpenID Provider", link: "/guide/decisions-oidc" },
+                { text: "Staff sign-in", link: "/guide/decisions-staff" },
+                { text: "Signed messages", link: "/guide/decisions-signed" },
+                {
+                  text: "Authentication methods",
+                  link: "/guide/decisions-auth-methods",
+                },
+                { text: "Customers", link: "/guide/decisions-customers" },
+                {
+                  text: "Build and operations",
+                  link: "/guide/decisions-operations",
+                },
+                { text: "Dashboard", link: "/guide/decisions-dashboard" },
+                { text: "Checkout plugins", link: "/guide/decisions-checkout" },
+                { text: "Standards", link: "/guide/decisions-standards" },
+                { text: "Supersession", link: "/guide/decisions-supersession" },
+                {
+                  text: "Supersession in auth",
+                  link: "/guide/decisions-supersession-auth",
+                },
+                { text: "Not built", link: "/guide/decisions-unbuilt" },
               ],
             },
           ],
