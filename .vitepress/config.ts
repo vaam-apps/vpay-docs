@@ -182,6 +182,16 @@ export default defineMd3Config({
             {
               text: "Accept a mobile money payment",
               link: "/payments/accept-mobile-money",
+              items: [
+                {
+                  text: "Wait for the result",
+                  link: "/payments/accept-mobile-money-result",
+                },
+                {
+                  text: "Show the result in a Flutter app",
+                  link: "/payments/accept-mobile-money-flutter",
+                },
+              ],
             },
             { text: "Money", link: "/payments/money" },
             {
@@ -271,6 +281,16 @@ export default defineMd3Config({
             {
               text: "Confirm a PaymentIntent",
               link: "/api/payment-intents-confirm",
+              items: [
+                {
+                  text: "Parameters",
+                  link: "/api/payment-intents-confirm-parameters",
+                },
+                {
+                  text: "Returns and errors",
+                  link: "/api/payment-intents-confirm-errors",
+                },
+              ],
             },
             {
               text: "Authentication",

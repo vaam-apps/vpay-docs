@@ -46,8 +46,30 @@ test("one code group per step passes", () => {
   assert.equal(r.status, 0, r.stdout);
 });
 
-test("two code groups on an API page fail", () => {
-  const g = "::: code-group A\n\n```ts\nx\n```\n\n:::\n\n";
-  const r = run("api/f.md", `# T\n\n${g}## Resp\n\n${g}`);
+function group(title) {
+  return `::: code-group ${title}\n\n\`\`\`ts\nx\n\`\`\`\n\n:::\n\n`;
+}
+
+test("an API page may hold one Request and one Response group", () => {
+  const r = run("api/f.md", `# T\n\n${group("Request")}${group("Response")}`);
+  assert.equal(r.status, 0, r.stdout);
+});
+
+test("two Request groups on an API page fail", () => {
+  const r = run("api/g.md", `# T\n\n${group("Request")}${group("Request")}`);
   assert.equal(r.status, 1, r.stdout);
+});
+
+test("an extra group on an API page fails", () => {
+  const r = run(
+    "api/h.md",
+    `# T\n\n${group("Request")}${group("Response")}${group("Other")}`,
+  );
+  assert.equal(r.status, 1, r.stdout);
+});
+
+test("the default run covers every page under docs/", () => {
+  const r = spawnSync("node", [script, "--list"], { encoding: "utf8" });
+  assert.match(r.stdout, /docs\/api\//);
+  assert.match(r.stdout, /docs\/about\/charter\//);
 });

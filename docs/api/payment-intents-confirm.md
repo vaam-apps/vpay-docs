@@ -99,59 +99,8 @@ node sdks/nodejs/scripts/vpay-call.mjs \
 
 ## Parameters
 
-<VdParam name="id" type="string" required where="path">
+Every parameter is on [Confirm a PaymentIntent: parameters](/api/payment-intents-confirm-parameters).
 
-The PaymentIntent to confirm.
+## Returns and errors
 
-</VdParam>
-
-<VdParam name="Idempotency-Key" type="string" required where="header">
-
-One key per attempt. Repeating a key replays the first answer.
-
-</VdParam>
-
-<VdParam name="payment_method_data" type="object">
-
-The instrument, nested under the rail's own code.
-
-</VdParam>
-
-<VdParam name="type" type="string" :depth="1">
-
-The rail's code, such as `mtn_momo` or `orange_money`.
-
-</VdParam>
-
-<VdParam name="mtn_momo[msisdn]" type="string" :depth="1">
-
-Push rails. The payer's number with country code.
-
-</VdParam>
-
-<VdParam name="return_url" type="string">
-
-Redirect rails. Where the payer lands after the rail's page.
-
-</VdParam>
-
-<VdParam name="payment_method_options[type][rail]" type="string">
-
-Pins one rail when several serve the same type. The SDKs cannot send it at <Release />.
-
-</VdParam>
-
-`capture_method` and `application_fee_amount` are refused. vpay has no authorise-then-capture.
-
-## Returns
-
-The PaymentIntent. If the rail declines, `status` stays `requires_payment_method` and `last_payment_error` says why.
-
-## Errors
-
-| Status | Meaning                                                                                                        |
-| ------ | -------------------------------------------------------------------------------------------------------------- |
-| `400`  | A rail the intent's currency does not allow, a bad `return_url`, or a refused parameter. No charge exists yet. |
-| `404`  | No such intent for this merchant. A foreign intent answers the same way.                                       |
-| `409`  | `charge_declined`, or the intent's status or its charge forbids a confirm.                                     |
-| `502`  | `provider_unavailable`. Retry under the same `Idempotency-Key`.                                                |
+What a confirm returns, and every error it can answer, are on [Confirm a PaymentIntent: returns and errors](/api/payment-intents-confirm-errors).
