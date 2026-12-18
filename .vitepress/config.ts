@@ -354,10 +354,66 @@ export default defineMd3Config({
         {
           text: "Payments",
           items: [
-            { text: "Payment lifecycle", link: "/payments/lifecycle" },
+            {
+              text: "Payment lifecycle",
+              link: "/payments/lifecycle",
+              collapsed: true,
+              items: [
+                { text: "Two flow shapes", link: "/payments/lifecycle-flows" },
+                {
+                  text: "PaymentIntent states",
+                  link: "/payments/lifecycle-states",
+                },
+                {
+                  text: "The rules behind the transitions",
+                  link: "/payments/lifecycle-rules",
+                },
+                {
+                  text: "A redirect intent settles from requires_action",
+                  link: "/payments/lifecycle-redirect-state",
+                },
+                {
+                  text: "One charge per intent",
+                  link: "/payments/lifecycle-one-charge",
+                },
+                {
+                  text: "Which rail a confirm reaches",
+                  link: "/payments/lifecycle-routing",
+                },
+                {
+                  text: "Create, confirm, settle on a push rail",
+                  link: "/payments/lifecycle-push",
+                },
+                {
+                  text: "Create, confirm, settle on a redirect rail",
+                  link: "/payments/lifecycle-redirect",
+                },
+                {
+                  text: "What confirm can answer",
+                  link: "/payments/lifecycle-confirm",
+                },
+                {
+                  text: "What each status means to a merchant",
+                  link: "/payments/lifecycle-statuses",
+                },
+                {
+                  text: "What can go wrong in the lifecycle",
+                  link: "/payments/lifecycle-problems",
+                },
+                {
+                  text: "Where the lifecycle sequences have run",
+                  link: "/payments/lifecycle-evidence",
+                },
+                {
+                  text: "Payment lifecycle status in this release",
+                  link: "/payments/lifecycle-status",
+                },
+              ],
+            },
             {
               text: "Accept a mobile money payment",
               link: "/payments/accept-mobile-money",
+              collapsed: true,
               items: [
                 {
                   text: "Wait for the result",
@@ -369,30 +425,308 @@ export default defineMd3Config({
                 },
               ],
             },
-            { text: "Money", link: "/payments/money" },
+            {
+              text: "Money",
+              link: "/payments/money",
+              collapsed: true,
+              items: [
+                {
+                  text: "The single conversion point",
+                  link: "/payments/money-conversion",
+                },
+                { text: "Notch Pay amounts", link: "/payments/money-notchpay" },
+                { text: "Why EUR appears at all", link: "/payments/money-eur" },
+                {
+                  text: "The Money invariants",
+                  link: "/payments/money-invariants",
+                },
+                {
+                  text: "Money status in this release",
+                  link: "/payments/money-status",
+                },
+              ],
+            },
             {
               text: "Crash safety",
               link: "/payments/crash-safety",
+              collapsed: true,
               items: [
                 {
-                  text: "Two-step and redirect rails",
-                  link: "/payments/crash-safety-other-rails",
+                  text: "Push rails persist the reference before submit",
+                  link: "/payments/crash-safety-push",
+                },
+                {
+                  text: "The job, the clock and the retry rule",
+                  link: "/payments/crash-safety-job",
+                },
+                {
+                  text: "Recovering a submitting charge",
+                  link: "/payments/crash-safety-recovery",
+                },
+                {
+                  text: "Crash safety and one charge per intent",
+                  link: "/payments/crash-safety-one-charge",
+                },
+                {
+                  text: "Two-step push rails",
+                  link: "/payments/crash-safety-two-step",
+                },
+                {
+                  text: "Redirect rails persist the token before redirect",
+                  link: "/payments/crash-safety-redirect",
+                },
+                {
+                  text: "How crash safety is tested",
+                  link: "/payments/crash-safety-tests",
+                },
+                {
+                  text: "Crash safety status in this release",
+                  link: "/payments/crash-safety-status",
+                },
+                {
+                  text: "The order on an accepted and a declined submit",
+                  link: "/payments/crash-safety-decline-order",
+                },
+                {
+                  text: "Real SIGKILL tests",
+                  link: "/payments/crash-safety-kill",
+                },
+                {
+                  text: "Why Orange is integrable",
+                  link: "/payments/crash-safety-redirect-why",
+                },
+                {
+                  text: "The retry rule",
+                  link: "/payments/crash-safety-retry",
+                },
+                {
+                  text: "How recovery reads the rows",
+                  link: "/payments/crash-safety-rows",
+                },
+                {
+                  text: "Declined resubmits and status reads",
+                  link: "/payments/crash-safety-rows-more",
+                },
+                {
+                  text: "Crash safety status: kills and real rails",
+                  link: "/payments/crash-safety-status-kill",
+                },
+                {
+                  text: "Two-step evidence",
+                  link: "/payments/crash-safety-two-step-evidence",
+                },
+                {
+                  text: "The 409 and the lost prompt answer",
+                  link: "/payments/crash-safety-two-step-lost",
+                },
+                {
+                  text: "What the probe measured at Notch Pay",
+                  link: "/payments/crash-safety-two-step-probe",
+                },
+                {
+                  text: "The submit row proves nobody was prompted",
+                  link: "/payments/crash-safety-two-step-proof",
+                },
+                {
+                  text: "Two-step recovery",
+                  link: "/payments/crash-safety-two-step-recovery",
                 },
               ],
             },
             {
-              text: "The reconciler",
+              text: "Reconciler",
               link: "/payments/reconciler",
+              collapsed: true,
               items: [
+                { text: "The job queue", link: "/payments/reconciler-queue" },
                 {
-                  text: "Timers and callbacks",
+                  text: "The poll ladder",
+                  link: "/payments/reconciler-ladder",
+                },
+                {
+                  text: "Answers the adapter cannot read",
+                  link: "/payments/reconciler-answers",
+                },
+                {
+                  text: "An answer only a person can settle",
+                  link: "/payments/reconciler-needs-reconciliation",
+                },
+                {
+                  text: "Leases and crash recovery",
+                  link: "/payments/reconciler-leases",
+                },
+                {
+                  text: "SIGTERM and the drain",
+                  link: "/payments/reconciler-drain",
+                },
+                {
+                  text: "Timers assert nothing",
+                  link: "/payments/reconciler-timers",
+                },
+                {
+                  text: "The prompt-expiry rung is not built",
+                  link: "/payments/reconciler-prompt-expiry",
+                },
+                {
+                  text: "What the worker does not do",
+                  link: "/payments/reconciler-limits",
+                },
+                {
+                  text: "Callbacks are hints",
                   link: "/payments/reconciler-callbacks",
+                },
+                {
+                  text: "Callback signature checks",
+                  link: "/payments/reconciler-callbacks-verify",
+                },
+                {
+                  text: "Callback verdicts",
+                  link: "/payments/reconciler-callbacks-verdicts",
+                },
+                {
+                  text: "Where a rail sends its callbacks",
+                  link: "/payments/reconciler-callbacks-register",
+                },
+                {
+                  text: "Notch Pay registers no callback by default",
+                  link: "/payments/reconciler-callbacks-default",
+                },
+                {
+                  text: "Callbacks that never arrive, and open questions",
+                  link: "/payments/reconciler-callbacks-open",
+                },
+                {
+                  text: "Reconciler worker status",
+                  link: "/payments/reconciler-status",
+                },
+                {
+                  text: "Reconciler callbacks status",
+                  link: "/payments/reconciler-status-callbacks",
                 },
               ],
             },
-            { text: "The ledger", link: "/payments/ledger" },
-            { text: "Failures", link: "/payments/failures" },
-            { text: "Errors", link: "/payments/errors" },
+            {
+              text: "Ledger",
+              link: "/payments/ledger",
+              collapsed: true,
+              items: [
+                {
+                  text: "Ledger accounts and the sign convention",
+                  link: "/payments/ledger-accounts",
+                },
+                {
+                  text: "What a settled charge posts",
+                  link: "/payments/ledger-posting",
+                },
+                {
+                  text: "When ledger entries post",
+                  link: "/payments/ledger-timing",
+                },
+                {
+                  text: "Refunds and the ledger",
+                  link: "/payments/ledger-refunds",
+                },
+                { text: "Ledger guards", link: "/payments/ledger-guards" },
+                {
+                  text: "Ledger invariants",
+                  link: "/payments/ledger-invariants",
+                },
+                {
+                  text: "Ledger status in this release",
+                  link: "/payments/ledger-status",
+                },
+              ],
+            },
+            {
+              text: "Failure codes",
+              link: "/payments/failures",
+              collapsed: true,
+              items: [
+                {
+                  text: "How a rail's answer becomes a code",
+                  link: "/payments/failures-mapping",
+                },
+                {
+                  text: "Which rail can produce which code",
+                  link: "/payments/failures-by-rail",
+                },
+                {
+                  text: "Failure codes status in this release",
+                  link: "/payments/failures-status",
+                },
+                {
+                  text: "Which rail can produce which code, continued",
+                  link: "/payments/failures-by-rail-more",
+                },
+                {
+                  text: "Why Notch Pay can say so little",
+                  link: "/payments/failures-notchpay",
+                },
+                {
+                  text: "Why Orange can say so little",
+                  link: "/payments/failures-orange",
+                },
+                {
+                  text: "When Notch Pay yields provider_unavailable",
+                  link: "/payments/failures-provider-unavailable",
+                },
+                {
+                  text: "The sandbox sessions behind the failure codes",
+                  link: "/payments/failures-sessions",
+                },
+                {
+                  text: "Notch Pay failure mapping status",
+                  link: "/payments/failures-status-notchpay",
+                },
+                {
+                  text: "The wrong-network refusal",
+                  link: "/payments/failures-wrong-network",
+                },
+              ],
+            },
+            {
+              text: "Errors",
+              link: "/payments/errors",
+              collapsed: true,
+              items: [
+                {
+                  text: "The error envelope",
+                  link: "/payments/errors-envelope",
+                },
+                {
+                  text: "The Category table",
+                  link: "/payments/errors-category",
+                },
+                {
+                  text: "Codes beyond the default",
+                  link: "/payments/errors-codes",
+                },
+                {
+                  text: "How an error is classified, once",
+                  link: "/payments/errors-classified",
+                },
+                {
+                  text: "Leaf classifications worth knowing",
+                  link: "/payments/errors-leaves",
+                },
+                {
+                  text: "What can go wrong with error handling",
+                  link: "/payments/errors-problems",
+                },
+                {
+                  text: "Errors status in this release",
+                  link: "/payments/errors-status",
+                },
+                {
+                  text: "The Category table: pace, rail and system errors",
+                  link: "/payments/errors-category-system",
+                },
+                {
+                  text: "How startup classifies an error",
+                  link: "/payments/errors-startup",
+                },
+              ],
+            },
           ],
         },
         {
