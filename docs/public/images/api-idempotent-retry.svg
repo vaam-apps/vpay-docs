@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-labelledby="t d"><title id="t">A confirm that timed out at the rail, retried under the same key</title><desc id="d">The merchant confirms with key K. vpay claims K, commits a submitting charge and submits it. The rail gives no readable answer, vpay releases K and answers 502 provider_unavailable. The merchant repeats the call with K, vpay finds the intent already has a live charge and answers 409, then the merchant polls GET and gets the intent as the worker resolves it.</desc><rect width="680" height="430" rx="10" fill="#fff"/>
+<rect x="40" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="100" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Merchant</text>
+<line x1="100" y1="36" x2="100" y2="420" stroke="#D0D4DA"/>
+<rect x="200" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="260" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay /v1</text>
+<line x1="260" y1="36" x2="260" y2="420" stroke="#D0D4DA"/>
+<rect x="360" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="420" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Postgres</text>
+<line x1="420" y1="36" x2="420" y2="420" stroke="#D0D4DA"/>
+<rect x="520" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="580" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Rail</text>
+<line x1="580" y1="36" x2="580" y2="420" stroke="#D0D4DA"/>
+<line x1="100" y1="62" x2="260" y2="62" stroke="#555C66"/>
+<path d="M260 62 L254 58 L254 66 Z" fill="#555C66"/>
+<text x="180" y="57" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">1 POST confirm, key K</text>
+<line x1="260" y1="92" x2="420" y2="92" stroke="#555C66"/>
+<path d="M420 92 L414 88 L414 96 Z" fill="#555C66"/>
+<text x="340" y="87" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2 claim K, commit charge</text>
+<line x1="260" y1="122" x2="580" y2="122" stroke="#555C66"/>
+<path d="M580 122 L574 118 L574 126 Z" fill="#555C66"/>
+<text x="420" y="117" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">3 submit charge</text>
+<line x1="580" y1="152" x2="260" y2="152" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 152 L266 148 L266 156 Z" fill="#555C66"/>
+<text x="420" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4 no readable answer</text>
+<line x1="260" y1="182" x2="420" y2="182" stroke="#555C66"/>
+<path d="M420 182 L414 178 L414 186 Z" fill="#555C66"/>
+<text x="340" y="177" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">5 release K</text>
+<line x1="260" y1="212" x2="100" y2="212" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 212 L106 208 L106 216 Z" fill="#555C66"/>
+<text x="180" y="207" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">6 502 provider_unavailable</text>
+<line x1="100" y1="242" x2="260" y2="242" stroke="#555C66"/>
+<path d="M260 242 L254 238 L254 246 Z" fill="#555C66"/>
+<text x="180" y="237" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">7 same call, same key K</text>
+<line x1="260" y1="272" x2="420" y2="272" stroke="#555C66"/>
+<path d="M420 272 L414 268 L414 276 Z" fill="#555C66"/>
+<text x="340" y="267" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">8 claim K again</text>
+<line x1="420" y1="302" x2="260" y2="302" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 302 L266 298 L266 306 Z" fill="#555C66"/>
+<text x="340" y="297" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">9 intent has a live charge</text>
+<line x1="260" y1="332" x2="100" y2="332" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 332 L106 328 L106 336 Z" fill="#555C66"/>
+<text x="180" y="327" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">10 409 being resolved</text>
+<line x1="100" y1="362" x2="260" y2="362" stroke="#555C66"/>
+<path d="M260 362 L254 358 L254 366 Z" fill="#555C66"/>
+<text x="180" y="357" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">11 GET the intent</text>
+<line x1="260" y1="392" x2="100" y2="392" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 392 L106 388 L106 396 Z" fill="#555C66"/>
+<text x="180" y="387" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">12 the intent, as the worker resolves it</text>
+</svg>

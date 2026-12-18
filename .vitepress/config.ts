@@ -272,12 +272,130 @@ export default defineMd3Config({
               link: "/api/",
               items: [
                 {
-                  text: "Payment methods, idempotency and refunds",
-                  link: "/api/requests",
+                  text: "Surfaces and credentials",
+                  link: "/api/surfaces",
+                  items: [
+                    {
+                      text: "What is mounted when",
+                      link: "/api/surfaces-mounting",
+                    },
+                  ],
+                },
+                {
+                  text: "Routes on /v1",
+                  link: "/api/routes",
+                  items: [
+                    {
+                      text: "How the table is kept",
+                      link: "/api/routes-contract",
+                    },
+                  ],
+                },
+                { text: "Resource map", link: "/api/resource-map" },
+                { text: "Filtering by customer", link: "/api/list-filters" },
+                { text: "Scopes", link: "/api/scopes" },
+                { text: "Bodies and errors", link: "/api/bodies-and-errors" },
+                {
+                  text: "Status",
+                  link: "/api/status",
+                  items: [
+                    { text: "Status detail", link: "/api/status-detail" },
+                  ],
                 },
               ],
             },
-            { text: "Signed requests", link: "/api/signed-requests" },
+            {
+              text: "Payment methods, idempotency and refunds",
+              link: "/api/requests",
+              items: [
+                {
+                  text: "Payment-method types",
+                  link: "/api/payment-method-types",
+                  items: [
+                    { text: "What to know", link: "/api/routing-caveats" },
+                    { text: "The outcome", link: "/api/routing-outcome" },
+                    {
+                      text: "Refunds by type, SDKs",
+                      link: "/api/routing-refunds",
+                    },
+                  ],
+                },
+                {
+                  text: "Idempotency-Key",
+                  link: "/api/idempotency",
+                  items: [
+                    {
+                      text: "A confirm that timed out",
+                      link: "/api/idempotency-retry",
+                    },
+                    {
+                      text: "Declines and reconciliation",
+                      link: "/api/idempotency-declines",
+                    },
+                  ],
+                },
+                {
+                  text: "Refunds",
+                  link: "/api/refunds",
+                  items: [
+                    {
+                      text: "Destination and cancel",
+                      link: "/api/refunds-destination",
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              text: "Signed requests",
+              link: "/api/signed-requests",
+              items: [
+                { text: "One call", link: "/api/signed-call" },
+                {
+                  text: "What a signature binds",
+                  link: "/api/signed-binding",
+                  items: [
+                    {
+                      text: "What an answer binds",
+                      link: "/api/signed-answer",
+                    },
+                  ],
+                },
+                { text: "The keys", link: "/api/signed-keys" },
+                { text: "Rotation", link: "/api/signed-rotation" },
+                {
+                  text: "What a refusal looks like",
+                  link: "/api/signed-refusals",
+                  items: [
+                    {
+                      text: "Refusals in the SDKs",
+                      link: "/api/signed-refusals-sdk",
+                    },
+                  ],
+                },
+                { text: "The replay cache", link: "/api/signed-replay" },
+                {
+                  text: "A token beside the signature",
+                  link: "/api/signed-token",
+                  items: [
+                    {
+                      text: "Rules for a token caller",
+                      link: "/api/signed-token-rules",
+                    },
+                  ],
+                },
+                {
+                  text: "Status",
+                  link: "/api/signed-status",
+                  items: [
+                    {
+                      text: "Status detail",
+                      link: "/api/signed-status-detail",
+                    },
+                  ],
+                },
+              ],
+            },
             {
               text: "Confirm a PaymentIntent",
               link: "/api/payment-intents-confirm",
@@ -297,16 +415,221 @@ export default defineMd3Config({
               link: "/api/authentication",
               items: [
                 {
+                  text: "Which ways in",
+                  link: "/api/auth-methods",
+                  items: [
+                    { text: "What boot refuses", link: "/api/auth-boot" },
+                  ],
+                },
+                {
+                  text: "Why no sk_live keys",
+                  link: "/api/auth-no-keys",
+                  items: [{ text: "What it costs", link: "/api/auth-costs" }],
+                },
+                { text: "Discovery and JWKS", link: "/api/auth-discovery" },
+                { text: "What can go wrong", link: "/api/auth-failures" },
+                { text: "Known limitations", link: "/api/auth-limitations" },
+                { text: "Status", link: "/api/auth-status" },
+                {
                   text: "The token handshake",
                   link: "/api/authentication-handshake",
+                  items: [
+                    {
+                      text: "The client assertion",
+                      link: "/api/handshake-assertion",
+                    },
+                    { text: "The audience", link: "/api/handshake-audience" },
+                    { text: "The jti sweep", link: "/api/handshake-jti" },
+                    {
+                      text: "The token request",
+                      link: "/api/handshake-request",
+                    },
+                    { text: "Using the token", link: "/api/handshake-use" },
+                    { text: "Scopes", link: "/api/handshake-scopes" },
+                  ],
                 },
               ],
             },
-            { text: "Webhooks", link: "/api/webhooks" },
-            { text: "Customers", link: "/api/customers" },
-            { text: "Invoices", link: "/api/invoices" },
-            { text: "Stripe compatibility", link: "/api/stripe-compat" },
-            { text: "MCP for agents", link: "/api/mcp" },
+            {
+              text: "Webhooks",
+              link: "/api/webhooks",
+              items: [
+                {
+                  text: "Event types",
+                  link: "/api/webhooks-events",
+                  items: [
+                    {
+                      text: "Billing events",
+                      link: "/api/webhooks-events-billing",
+                    },
+                  ],
+                },
+                { text: "Event shapes", link: "/api/webhooks-shapes" },
+                { text: "The outbox", link: "/api/webhooks-outbox" },
+                {
+                  text: "Signing",
+                  link: "/api/webhooks-signing",
+                  items: [{ text: "Verifying", link: "/api/webhooks-verify" }],
+                },
+                {
+                  text: "Delivery and retries",
+                  link: "/api/webhooks-delivery",
+                  items: [
+                    {
+                      text: "When delivery fails",
+                      link: "/api/webhooks-delivery-failures",
+                    },
+                  ],
+                },
+                { text: "The egress guard", link: "/api/webhooks-egress" },
+                {
+                  text: "Endpoints and secrets",
+                  link: "/api/webhooks-endpoints",
+                  items: [{ text: "Other keys", link: "/api/webhooks-keys" }],
+                },
+                { text: "Receiver rules", link: "/api/webhooks-receiver" },
+                { text: "Status", link: "/api/webhooks-status" },
+              ],
+            },
+            {
+              text: "Customers",
+              link: "/api/customers",
+              items: [
+                { text: "The fields", link: "/api/customers-fields" },
+                { text: "Address and GPS", link: "/api/customers-address" },
+                {
+                  text: "The routes",
+                  link: "/api/customers-routes",
+                  items: [{ text: "Tenancy", link: "/api/customers-tenancy" }],
+                },
+                {
+                  text: "Erasure",
+                  link: "/api/customers-erasure",
+                  items: [
+                    {
+                      text: "Every copy",
+                      link: "/api/customers-erasure-copies",
+                      items: [
+                        {
+                          text: "Through a session",
+                          link: "/api/customers-erasure-session",
+                        },
+                      ],
+                    },
+                  ],
+                },
+                {
+                  text: "Retention and events",
+                  link: "/api/customers-retention",
+                },
+                { text: "Status", link: "/api/customers-status" },
+              ],
+            },
+            {
+              text: "Invoices",
+              link: "/api/invoices",
+              items: [
+                { text: "The object", link: "/api/invoices-object" },
+                { text: "Lines", link: "/api/invoices-lines" },
+                { text: "The state machine", link: "/api/invoices-states" },
+                { text: "Numbers", link: "/api/invoices-numbers" },
+                {
+                  text: "Paying",
+                  link: "/api/invoices-pay",
+                  items: [
+                    {
+                      text: "The rules of pay",
+                      link: "/api/invoices-pay-rules",
+                    },
+                  ],
+                },
+                {
+                  text: "Paid out of band",
+                  link: "/api/invoices-out-of-band",
+                  items: [
+                    {
+                      text: "The limits",
+                      link: "/api/invoices-out-of-band-limits",
+                    },
+                  ],
+                },
+                { text: "Refunds and events", link: "/api/invoices-events" },
+                { text: "The surface", link: "/api/invoices-surface" },
+                { text: "Not built", link: "/api/invoices-not-built" },
+                { text: "Status", link: "/api/invoices-status" },
+              ],
+            },
+            {
+              text: "Stripe compatibility",
+              link: "/api/stripe-compat",
+              items: [
+                { text: "The client", link: "/api/stripe-compat-client" },
+                {
+                  text: "How a refusal arrives",
+                  link: "/api/stripe-compat-refusals",
+                },
+                {
+                  text: "What carries over",
+                  link: "/api/stripe-compat-carries",
+                },
+                {
+                  text: "Error classes",
+                  link: "/api/stripe-compat-errors",
+                  items: [
+                    { text: "Retries", link: "/api/stripe-compat-retries" },
+                  ],
+                },
+                {
+                  text: "Divergences",
+                  link: "/api/stripe-compat-diverge",
+                  items: [
+                    {
+                      text: "Credentials and limits",
+                      link: "/api/stripe-compat-diverge-edges",
+                    },
+                    {
+                      text: "Intents",
+                      link: "/api/stripe-compat-diverge-intents",
+                    },
+                    {
+                      text: "The object",
+                      link: "/api/stripe-compat-diverge-object",
+                    },
+                    {
+                      text: "Money and refunds",
+                      link: "/api/stripe-compat-diverge-money",
+                    },
+                  ],
+                },
+                {
+                  text: "What the suite proves",
+                  link: "/api/stripe-compat-suite",
+                  items: [
+                    { text: "Not proven", link: "/api/stripe-compat-unproven" },
+                  ],
+                },
+                { text: "Status", link: "/api/stripe-compat-status" },
+                { text: "Go deeper", link: "/api/stripe-compat-more" },
+              ],
+            },
+            {
+              text: "MCP for agents",
+              link: "/api/mcp",
+              items: [
+                { text: "Turning it on", link: "/api/mcp-enable" },
+                { text: "One tool call", link: "/api/mcp-call" },
+                {
+                  text: "What every call obeys",
+                  link: "/api/mcp-rules",
+                  items: [
+                    { text: "Refusals and output", link: "/api/mcp-output" },
+                  ],
+                },
+                { text: "The nine tools", link: "/api/mcp-tools" },
+                { text: "What can go wrong", link: "/api/mcp-risks" },
+                { text: "Status", link: "/api/mcp-status" },
+              ],
+            },
           ],
         },
         {

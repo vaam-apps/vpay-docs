@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" role="img" aria-labelledby="t d"><title id="t">Paying an invoice</title><desc id="d">The merchant posts success_url and cancel_url to pay. vpay mints a PaymentIntent for amount_remaining, creates a hosted checkout session for it, and attaches the intent to the invoice with a compare-and-swap. It answers 200 with the invoice, its payment_intent and hosted_invoice_url. The merchant sends the URL to the payer, who opens it and pays on a rail. When the intent succeeds, the settlement transaction marks the invoice paid and emits invoice.paid.</desc><rect width="680" height="310" rx="10" fill="#fff"/>
+<rect x="67" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="127" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Merchant</text>
+<line x1="127" y1="36" x2="127" y2="300" stroke="#D0D4DA"/>
+<rect x="280" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="340" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay /v1</text>
+<line x1="340" y1="36" x2="340" y2="300" stroke="#D0D4DA"/>
+<rect x="493" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="553" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Payer</text>
+<line x1="553" y1="36" x2="553" y2="300" stroke="#D0D4DA"/>
+<line x1="127" y1="62" x2="340" y2="62" stroke="#555C66"/>
+<path d="M340 62 L334 58 L334 66 Z" fill="#555C66"/>
+<text x="233" y="57" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">1 POST /invoices/in_x/pay</text>
+<path d="M340 84 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="370" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2 mint pi_ for amount_remaining</text>
+<path d="M340 114 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="370" y="122" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">3 create hosted session</text>
+<path d="M340 144 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="370" y="152" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4 attach intent (compare-and-swap)</text>
+<line x1="340" y1="182" x2="127" y2="182" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M127 182 L133 178 L133 186 Z" fill="#555C66"/>
+<text x="233" y="177" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">5 200 invoice + hosted_invoice_url</text>
+<line x1="127" y1="212" x2="553" y2="212" stroke="#555C66"/>
+<path d="M553 212 L547 208 L547 216 Z" fill="#555C66"/>
+<text x="340" y="207" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">6 send hosted_invoice_url</text>
+<line x1="553" y1="242" x2="340" y2="242" stroke="#555C66"/>
+<path d="M340 242 L346 238 L346 246 Z" fill="#555C66"/>
+<text x="447" y="237" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">7 open it, pay on a rail</text>
+<path d="M340 264 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="370" y="272" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">8 intent succeeds: paid, invoice.paid</text>
+</svg>

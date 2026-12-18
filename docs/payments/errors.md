@@ -54,7 +54,7 @@ as a signed answer, with the same JSON inside. One refusal is **not** the
 envelope at all: a request the signed transport refuses (unsigned, an unknown or
 disabled key, a bad signature, a replay) gets one coarse, unsigned `401`, the
 same bytes whatever the cause, so that the answer is no oracle for the cause
-([Signed requests](/api/signed-requests#what-a-refusal-looks-like)). The
+([Signed requests](/api/signed-refusals)). The
 `Authentication` row below is what a **bearer-token** caller still receives
 (`missing_bearer_token`, `invalid_token`), on a deployment whose `auth.methods`
 permits tokens.
