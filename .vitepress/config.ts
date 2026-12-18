@@ -1554,14 +1554,158 @@ export default defineMd3Config({
             {
               text: "Hosted checkout",
               link: "/checkout/hosted",
+              collapsed: true,
               items: [
+                {
+                  text: "The rule hosted checkout rests on",
+                  link: "/checkout/hosted-rule",
+                },
+                {
+                  text: "Hosted and embedded modes",
+                  link: "/checkout/hosted-modes",
+                },
+                {
+                  text: "The checkout session object",
+                  link: "/checkout/hosted-session",
+                },
+                {
+                  text: "Checkout session routes",
+                  link: "/checkout/hosted-routes",
+                },
+                {
+                  text: "Checkout session lifecycle",
+                  link: "/checkout/hosted-lifecycle",
+                },
+                {
+                  text: "Configuring the hosted page",
+                  link: "/checkout/hosted-config",
+                },
                 {
                   text: "The hosted checkout page",
                   link: "/checkout/hosted-page",
                 },
+                {
+                  text: "What can go wrong with hosted checkout",
+                  link: "/checkout/hosted-problems",
+                },
+                {
+                  text: "Hosted checkout status in this release",
+                  link: "/checkout/hosted-status",
+                },
+                {
+                  text: "A closed session refuses the confirm",
+                  link: "/checkout/hosted-lifecycle-confirm",
+                },
+                {
+                  text: "Two credentials, and why",
+                  link: "/checkout/hosted-page-credentials",
+                },
+                {
+                  text: "Embedded mode messages",
+                  link: "/checkout/hosted-page-embedded",
+                },
+                {
+                  text: "The payer's journey",
+                  link: "/checkout/hosted-page-journey",
+                },
+                {
+                  text: "The two locks on framing",
+                  link: "/checkout/hosted-page-locks",
+                },
+                {
+                  text: "Properties of the checkout page",
+                  link: "/checkout/hosted-page-properties",
+                },
+                {
+                  text: "The return page is not the outcome",
+                  link: "/checkout/hosted-page-return",
+                },
+                {
+                  text: "The checkout screens, part one",
+                  link: "/checkout/hosted-page-screens",
+                },
+                {
+                  text: "The checkout screens, the hand-off",
+                  link: "/checkout/hosted-page-screens-handoff",
+                },
+                {
+                  text: "The checkout screens, part two",
+                  link: "/checkout/hosted-page-screens-more",
+                },
+                {
+                  text: "What the checkout screenshots are",
+                  link: "/checkout/hosted-page-screens-note",
+                },
+                {
+                  text: "What the checkout page shows",
+                  link: "/checkout/hosted-page-states",
+                },
+                {
+                  text: "Browser checkout session routes",
+                  link: "/checkout/hosted-routes-browser",
+                },
+                {
+                  text: "Hosted checkout status, the rest",
+                  link: "/checkout/hosted-status-more",
+                },
               ],
             },
-            { text: "Browser checkout", link: "/checkout/browser" },
+            {
+              text: "Browser checkout",
+              link: "/checkout/browser",
+              collapsed: true,
+              items: [
+                {
+                  text: "The browser credential model",
+                  link: "/checkout/browser-credentials",
+                },
+                {
+                  text: "The browser checkout routes",
+                  link: "/checkout/browser-routes",
+                },
+                {
+                  text: "A direct browser integration",
+                  link: "/checkout/browser-integration",
+                },
+                {
+                  text: "What the vpay Stripe.js package offers",
+                  link: "/checkout/browser-package",
+                },
+                {
+                  text: "Browser checkout on redirect rails",
+                  link: "/checkout/browser-redirect",
+                },
+                {
+                  text: "Embedded checkout in a browser integration",
+                  link: "/checkout/browser-embedded",
+                },
+                { text: "The checkout popup", link: "/checkout/browser-popup" },
+                {
+                  text: "What can go wrong with browser checkout",
+                  link: "/checkout/browser-problems",
+                },
+                {
+                  text: "Browser checkout status in this release",
+                  link: "/checkout/browser-status",
+                },
+                {
+                  text: "The intent says which rail took the payment",
+                  link: "/checkout/browser-package-details",
+                },
+                {
+                  text: "No Idempotency-Key, and CORS on this nest only",
+                  link: "/checkout/browser-routes-notes",
+                },
+                {
+                  text: "A client_secret that is not vpay's is refused",
+                  link: "/checkout/browser-secret-check",
+                },
+                {
+                  text: "Browser checkout status, the rest",
+                  link: "/checkout/browser-status-more",
+                },
+              ],
+            },
             { text: "Mobile checkout", link: "/checkout/mobile" },
             {
               text: "Tauri checkout",
