@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" role="img" aria-labelledby="t d"><title id="t">The four layouts</title><desc id="d">Home: top bar, spec panel, four roads. Guide: tree, page, on this page. API reference: tree, prose, sticky request and response. Phone: top bar, TOC bar, text, and a bottom sheet.</desc><rect width="680" height="250" rx="10" fill="#fff"/>
+<text x="14" y="22" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">HOME</text>
+<rect x="14" y="30" width="150" height="200" rx="3" fill="#0B0D10" stroke="#8a9099"/>
+<rect x="22" y="38" width="134" height="10" rx="3" fill="#12151A" stroke="#353B44"/>
+<rect x="22" y="54" width="134" height="58" rx="6" fill="#12151A" stroke="#353B44"/>
+<rect x="114" y="54" width="42" height="58" rx="0" fill="#FF5A1F" stroke="#FF5A1F"/>
+<rect x="22" y="120" width="134" height="34" rx="3" fill="#12151A" stroke="#353B44"/>
+<rect x="22" y="160" width="134" height="28" rx="3" fill="#12151A" stroke="#353B44"/>
+<rect x="22" y="194" width="134" height="28" rx="3" fill="#12151A" stroke="#353B44"/>
+<text x="180" y="22" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">GUIDE</text>
+<rect x="180" y="30" width="150" height="200" rx="3" fill="#F5F6F7" stroke="#8a9099"/>
+<rect x="180" y="30" width="150" height="12" rx="3" fill="#fff" stroke="#8a9099"/>
+<rect x="186" y="50" width="30" height="170" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="224" y="50" width="70" height="170" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="224" y="106" width="70" height="30" rx="3" fill="#14171B" stroke="#14171B"/>
+<rect x="224" y="150" width="70" height="30" rx="3" fill="#14171B" stroke="#14171B"/>
+<rect x="302" y="50" width="22" height="60" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="186" y="66" width="30" height="8" rx="3" fill="#FFF1EA" stroke="#FF5A1F"/>
+<text x="346" y="22" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">API REFERENCE</text>
+<rect x="346" y="30" width="150" height="200" rx="3" fill="#F5F6F7" stroke="#8a9099"/>
+<rect x="346" y="30" width="150" height="12" rx="3" fill="#fff" stroke="#8a9099"/>
+<rect x="352" y="50" width="26" height="170" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="384" y="50" width="56" height="170" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="446" y="50" width="44" height="40" rx="3" fill="#14171B" stroke="#14171B"/>
+<rect x="446" y="96" width="44" height="40" rx="3" fill="#14171B" stroke="#14171B"/>
+<text x="446" y="150" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#555C66">sticky</text>
+<text x="512" y="22" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">PHONE</text>
+<rect x="512" y="30" width="70" height="200" rx="3" fill="#F5F6F7" stroke="#8a9099"/>
+<rect x="512" y="30" width="70" height="12" rx="3" fill="#fff" stroke="#8a9099"/>
+<rect x="512" y="42" width="70" height="10" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="517" y="58" width="60" height="18" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="517" y="82" width="60" height="30" rx="3" fill="#14171B" stroke="#14171B"/>
+<rect x="596" y="30" width="70" height="200" rx="3" fill="#F5F6F7" stroke="#8a9099"/>
+<rect x="596" y="30" width="70" height="200" rx="0" fill="#11131666" stroke="none"/>
+<rect x="596" y="76" width="70" height="154" rx="8" fill="#fff" stroke="#D0D4DA"/>
+<rect x="604" y="84" width="54" height="8" rx="3" fill="#F5F6F7" stroke="#D0D4DA"/>
+<rect x="604" y="98" width="54" height="6" rx="3" fill="#111316" stroke="#111316"/>
+<rect x="604" y="112" width="54" height="5" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="604" y="122" width="54" height="5" rx="3" fill="#fff" stroke="#D0D4DA"/>
+<rect x="604" y="132" width="54" height="5" rx="3" fill="#FFF1EA" stroke="#FF5A1F"/>
+</svg>

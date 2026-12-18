@@ -62,6 +62,31 @@ export function vpayMarkdown(lock: Lock) {
       }
     });
 
+    // `::: code-group POST /v1/payment_intents` titles the group: the text after
+    // the name becomes the label at the left of the tab bar (the charter's
+    // code block). The base theme ignores it.
+    const groupOpen = md.renderer.rules["container_code-group_open"];
+    if (groupOpen) {
+      md.renderer.rules["container_code-group_open"] = (
+        tokens,
+        idx,
+        options,
+        env,
+        self,
+      ) => {
+        const html = groupOpen(tokens, idx, options, env, self);
+        const title = tokens[idx]!.info.trim()
+          .slice("code-group".length)
+          .trim();
+        return title
+          ? html.replace(
+              '<div class="tabs">',
+              `<div class="tabs"><span class="vd-cg-title">${md.utils.escapeHtml(title)}</span>`,
+            )
+          : html;
+      };
+    }
+
     // ```mermaid fences become <Mermaid>, rendered on the client (mermaid
     // needs a DOM) and re-rendered when the reader toggles dark mode.
     const fence = md.renderer.rules.fence!;

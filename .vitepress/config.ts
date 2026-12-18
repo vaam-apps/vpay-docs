@@ -1,5 +1,7 @@
-import { readFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readFileSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
 import { defineMd3Config } from "@vaam-apps/vitepress-md3/config";
+import { vpayCodeTheme } from "./code-theme";
 import { vpayMarkdown, type Lock } from "./markdown";
 
 const lock: Lock = JSON.parse(
@@ -40,7 +42,43 @@ export default defineMd3Config({
   ],
 
   markdown: {
+    // One code palette in both modes: a code block is dark on a light page.
+    theme: { light: vpayCodeTheme, dark: vpayCodeTheme },
     config: vpayMarkdown(lock),
+  },
+
+  // Reading time for the meta row, counted like tools/check-page-length.mjs
+  // counts words, code included, at 200 words a minute.
+  transformPageData(pageData, { siteConfig }) {
+    try {
+      const raw = readFileSync(
+        join(siteConfig.srcDir, pageData.relativePath),
+        "utf8",
+      );
+      const words = raw.split(/\s+/).filter(Boolean).length;
+      pageData.frontmatter.readMinutes = Math.max(1, Math.round(words / 200));
+    } catch {
+      // A generated page has no file yet in dev; the row just omits the time.
+    }
+  },
+
+  // "Copy as Markdown" fetches the page's own source from beside it.
+  buildEnd(siteConfig) {
+    const walk = (dir: string): string[] =>
+      readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+        e.isDirectory()
+          ? e.name === "public" || e.name === "architecture"
+            ? []
+            : walk(join(dir, e.name))
+          : e.name.endsWith(".md")
+            ? [join(dir, e.name)]
+            : [],
+      );
+    for (const file of walk(siteConfig.srcDir)) {
+      const to = join(siteConfig.outDir, file.slice(siteConfig.srcDir.length));
+      mkdirSync(dirname(to), { recursive: true });
+      copyFileSync(file, to);
+    }
   },
 
   // mermaid is the only large dependency, and Mermaid.vue imports it
@@ -59,22 +97,29 @@ export default defineMd3Config({
     // Exposed to the theme so every page can say what it was verified against.
     // @ts-expect-error — custom key, read by PageProvenance.vue
     vpayLock: lock,
+    // The top bar of the charter: sections, then the version switcher (the one
+    // item with a menu). activeMatch decides which section is lit.
     nav: [
-      { text: "Guide", link: "/guide/what-is-vpay", activeMatch: "/guide/" },
+      {
+        text: "Get started",
+        link: "/guide/what-is-vpay",
+        activeMatch: "/guide/",
+      },
       {
         text: "Payments",
         link: "/payments/lifecycle",
-        activeMatch: "/payments/",
+        activeMatch: "/(payments|rails)/",
       },
+      { text: "API reference", link: "/api/", activeMatch: "/api/" },
       {
-        text: "Integrate",
-        link: "/api/",
-        activeMatch: "/(api|checkout|sdks)/",
+        text: "SDKs",
+        link: "/sdks/",
+        activeMatch: "/(sdks|checkout)/",
       },
       {
         text: "Operate",
         link: "/operate/configuration",
-        activeMatch: "/operate/",
+        activeMatch: "/(operate|dashboard)/",
       },
       { text: "Agent skills", link: "/skills/", activeMatch: "/skills/" },
       {
@@ -82,6 +127,7 @@ export default defineMd3Config({
         items: [
           { text: "Release notes", link: "/releases/" },
           { text: "How these docs stay current", link: "/about/parity" },
+          { text: "Visual charter", link: "/about/charter/" },
           {
             text: `vpay ${lock.vpay.tag} on GitHub`,
             link: `https://github.com/${lock.vpay.repository}/tree/${lock.vpay.tag}`,
@@ -133,6 +179,10 @@ export default defineMd3Config({
           text: "Payments",
           items: [
             { text: "Payment lifecycle", link: "/payments/lifecycle" },
+            {
+              text: "Accept a mobile money payment",
+              link: "/payments/accept-mobile-money",
+            },
             { text: "Money", link: "/payments/money" },
             {
               text: "Crash safety",
@@ -218,6 +268,10 @@ export default defineMd3Config({
               ],
             },
             { text: "Signed requests", link: "/api/signed-requests" },
+            {
+              text: "Confirm a PaymentIntent",
+              link: "/api/payment-intents-confirm",
+            },
             {
               text: "Authentication",
               link: "/api/authentication",
@@ -341,6 +395,16 @@ export default defineMd3Config({
           text: "About these docs",
           items: [
             { text: "How they stay current", link: "/about/parity" },
+            {
+              text: "Visual charter",
+              link: "/about/charter/",
+              items: [
+                { text: "Tokens", link: "/about/charter/tokens" },
+                { text: "Layouts", link: "/about/charter/layouts" },
+                { text: "Components", link: "/about/charter/components" },
+                { text: "Rules", link: "/about/charter/rules" },
+              ],
+            },
             { text: "Release notes", link: "/releases/" },
           ],
         },
@@ -354,7 +418,17 @@ export default defineMd3Config({
       pattern: "https://github.com/vaam-apps/vpay-docs/edit/main/docs/:path",
       text: "Edit this page",
     },
-    search: { provider: "local" },
+    search: {
+      provider: "local",
+      options: {
+        translations: {
+          button: {
+            buttonText: "Search the docs",
+            buttonAriaLabel: "Search the docs",
+          },
+        },
+      },
+    },
     outline: [2, 3],
     footer: {
       message: `Verified against vpay ${lock.vpay.tag} (${lock.vpay.tagDate}). vpay is in live testing, not generally available.`,

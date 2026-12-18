@@ -2,59 +2,90 @@
 layout: home
 title: vpay
 titleTemplate: Human documentation
+description: Human documentation for vpay, a payment orchestrator for Cameroon mobile money rails.
 sources:
   - README.md
   - docs/status.md
 
-hero:
+# The Datasheet panel (docs/about/charter/layouts). Every word is data here.
+datasheet:
+  label: VPAY / PAYMENT GATEWAY
+  state: LIVE TESTING
+  sheet: SPEC SHEET 01
   name: vpay
-  text: A Stripe-shaped gateway for Cameroon mobile money
-  tagline: One API for MTN MoMo, Orange Money and the Notch Pay aggregator, with
-    PaymentIntents, idempotency and signed webhooks. These docs cover it as it really is, release by release.
+  lead: A Stripe-shaped payment gateway for Cameroon mobile money. Every request is a signed message; no API key.
   actions:
-    - theme: brand
-      text: What is vpay?
-      link: /guide/what-is-vpay
-    - theme: alt
-      text: What works today
+    - text: Run it locally
+      link: /guide/quickstart
+    - text: What works today
       link: /guide/status
-    - theme: alt
-      text: Agent skills
+  command: just demo
+  stats:
+    - value: "3"
+      label: RAILS
+    - value: Ed25519
+      label: SIGNED
+    - value: "2"
+      label: MERCHANT SDKS
+    - value: Apache-2.0
+      label: LICENCE
+  roads:
+    - kicker: 01 · START
+      title: Run it locally
+      text: Server, worker and a stub rail on your machine.
+      link: /guide/quickstart
+    - kicker: 02 · INTEGRATE
+      title: Take a payment
+      text: Signed requests, the SDKs, hosted checkout.
+      link: /payments/accept-mobile-money
+    - kicker: 03 · OPERATE
+      title: Run it in production
+      text: Configuration, deployment, runbooks.
+      link: /operate/configuration
+    - kicker: 04 · AGENTS
+      title: Agent skills
+      text: What your coding agent should load first.
       link: /skills/
-
-features:
-  - icon: 💳
-    title: Payments that survive a crash
-    details:
-      One charge per intent, forever. vpay writes the rail's reference down
-      before the payer can act. On Notch Pay, whose reference exists only in
-      its own answer, that has taken two calls with a commit between them
-      since v0.11.0. Only the rail's authenticated status query moves money.
-    link: /payments/lifecycle
-    linkText: Payment lifecycle
-  - icon: 📱
-    title: Three rails, two journeys
-    details:
-      MTN MoMo and the Notch Pay aggregator prompt the payer's handset. Orange
-      Money redirects them to Orange's page. vpay branches on the adapter's
-      capability, never on the rail's name.
-    link: /rails/provider-port
-    linkText: The provider port
-  - icon: 🔌
-    title: Integrate the Stripe way
-    details:
-      Stripe's object model, idempotency and webhook signatures. Every call is
-      a signed message under the merchant's own key, and the official stripe
-      package works through a sealing httpClient.
-    link: /api/
-    linkText: Merchant API
-  - icon: 🤖
-    title: Briefings for agents
-    details:
-      Every page names the agent skills that cover the same ground, and the
-      parity check fails when the two drift apart.
-    link: /skills/
-    linkText: Agent skills
+  figure:
+    label: FIG. 01
+    title: HOW A PAYMENT SETTLES
+    steps:
+      - who: MERCHANT
+        text: Create intent
+      - who: MERCHANT
+        text: Confirm on a rail
+      - who: VPAY
+        text: Commit the charge
+        hot: true
+      - who: RAIL
+        text: Payer approves
+      - who: WORKER
+        text: Read status, settle
+        hot: true
+      - who: MERCHANT
+        text: Signed webhook
+    note: A CALLBACK CARRIES IDS, NEVER A STATUS. ONLY THE RAIL'S STATUS QUERY MOVES MONEY.
+  status:
+    title: In live testing, not GA.
+    text: What the evidence shows, rail by rail.
+    link:
+      text: Every feature's status
+      link: /guide/status
+    rows:
+      - rail: MTN MoMo
+        sandbox: Settled, over 7 payments
+        proven: true
+        production: Not yet
+      - rail: Notch Pay
+        sandbox: 2 of 6 test payments settled
+        proven: true
+        production: Not yet
+      - rail: Orange Money
+        sandbox: Never called
+        production: Not yet
+      - rail: Refunds
+        sandbox: None settled
+        production: Not yet
 ---
 
 ::: warning vpay is in live testing, not generally available
@@ -72,6 +103,25 @@ to Orange's own API, no call to a production rail, and no refund settled. Check
 each feature's status before you rely on it.
 [What works today →](/guide/status)
 :::
+
+## What vpay does
+
+- **Payments that survive a crash.** One charge per intent, forever. vpay writes
+  the rail's reference down before the payer can act. On Notch Pay, whose
+  reference exists only in its own answer, that has taken two calls with a commit
+  between them since v0.11.0. Only the rail's authenticated status query moves
+  money. [Payment lifecycle](/payments/lifecycle).
+- **Three rails, two journeys.** MTN MoMo and the Notch Pay aggregator prompt the
+  payer's handset. Orange Money redirects them to Orange's page. vpay branches on
+  the adapter's capability, never on the rail's name.
+  [The provider port](/rails/provider-port).
+- **Integrate the Stripe way.** Stripe's object model, idempotency and webhook
+  signatures. Every call is a signed message under the merchant's own key, and
+  the official stripe package works through a sealing httpClient.
+  [Merchant API](/api/).
+- **Briefings for agents.** Every page names the agent skills that cover the same
+  ground, and the parity check fails when the two drift apart.
+  [Agent skills](/skills/).
 
 ## The shape of it
 

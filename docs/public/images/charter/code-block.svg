@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 150" width="680" height="150" role="img" aria-labelledby="t d"><title id="t">The code block</title><desc id="d">A dark block. A bar holds the title POST /v1/payment_intents, three language tabs with TypeScript active under an orange line, and a copy button at the right. Below it, code in orange keywords, green strings, gold numbers and grey comments.</desc><rect width="680" height="150" rx="10" fill="#fff"/>
+<rect x="12" y="12" width="656" height="126" rx="10" fill="#14171B"/><path d="M12 22a10 10 0 0 1 10-10h636a10 10 0 0 1 10 10v28H12z" fill="#1B1F25"/><path d="M12 50h656" stroke="#2A3038"/>
+<text x="28" y="35" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" fill="#A9B1BB">POST /v1/payment_intents</text><path d="M205 14v36" stroke="#2A3038"/>
+<text x="222" y="36" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="13" fill="#fff">TypeScript</text><rect x="214" y="48" width="78" height="2" fill="#FF5A1F"/>
+<text x="310" y="36" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="13" fill="#A9B1BB">Rust</text><text x="362" y="36" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="13" fill="#A9B1BB">Shell</text>
+<g transform="translate(634 24)" fill="none" stroke="#A9B1BB" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M2 11V3.5A1.5 1.5 0 0 1 3.5 2H11"/></g>
+<text x="30" y="78" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" fill="#E6E9ED"><tspan fill="#FF9B73">const</tspan> intent = <tspan fill="#FF9B73">await</tspan> vpay.paymentIntents.create(</text>
+<text x="30" y="98" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" fill="#E6E9ED">    amount: <tspan fill="#E9C46A">5000</tspan>, <tspan fill="#8F98A3">// XAF has no decimals</tspan></text>
+<text x="30" y="118" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" fill="#E6E9ED">    currency: <tspan fill="#8FD19E">"xaf"</tspan>,</text>
+</svg>

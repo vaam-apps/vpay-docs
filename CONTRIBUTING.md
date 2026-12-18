@@ -44,6 +44,10 @@ Never hard-code `blob/v0.4.1/...`. It is wrong the day the lock moves.
 
 ## Diagrams and images
 
+The look of the site, and the rule for a new page's figures (hand-written SVG,
+not Mermaid), is the [visual charter](docs/about/charter/index.md). Charter
+pages are held to 400 tokens by `tools/check-page-tokens.mjs`.
+
 - **Mermaid** for anything that is a process, a state machine or a structure: a
   ` ```mermaid ` fence. It renders on the client and re-renders in dark mode.
   State and route names must be exactly vpay's. Something unbuilt is drawn as

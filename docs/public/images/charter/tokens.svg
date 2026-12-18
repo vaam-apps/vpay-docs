@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img" aria-labelledby="t d"><title id="t">Colour tokens</title><desc id="d">Seven tokens in light on a white strip and in dark on a black strip: background, card, text, muted, line, accent and link.</desc><rect width="680" height="220" rx="10" fill="#fff"/>
+<rect x="12" y="14" width="656" height="92" rx="8" fill="#F5F6F7" stroke="#D0D4DA"/>
+<text x="24" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" letter-spacing="1.4" fill="#555C66">LIGHT</text>
+<rect x="24" y="44" width="80" height="34" rx="6" fill="#F5F6F7" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="24" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">bg #F5F6F7</text>
+<rect x="116" y="44" width="80" height="34" rx="6" fill="#FFFFFF" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="116" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">card #FFFFFF</text>
+<rect x="208" y="44" width="80" height="34" rx="6" fill="#111316" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="208" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">text #111316</text>
+<rect x="300" y="44" width="80" height="34" rx="6" fill="#555C66" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="300" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">muted #555C66</text>
+<rect x="392" y="44" width="80" height="34" rx="6" fill="#E1E4E8" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="392" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">line #E1E4E8</text>
+<rect x="484" y="44" width="80" height="34" rx="6" fill="#FF5A1F" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="484" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">accent #FF5A1F</text>
+<rect x="576" y="44" width="80" height="34" rx="6" fill="#C2410C" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="576" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#555C66">link #C2410C</text>
+<rect x="12" y="118" width="656" height="92" rx="8" fill="#0B0D10" stroke="#D0D4DA"/>
+<text x="24" y="138" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" letter-spacing="1.4" fill="#A2A9B3">DARK</text>
+<rect x="24" y="148" width="80" height="34" rx="6" fill="#0B0D10" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="24" y="196" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#A2A9B3">bg #0B0D10</text>
+<rect x="116" y="148" width="80" height="34" rx="6" fill="#12151A" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="116" y="196" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#A2A9B3">card #12151A</text>
+<rect x="208" y="148" width="80" height="34" rx="6" fill="#ECEEF1" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="208" y="196" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#A2A9B3">text #ECEEF1</text>
+<rect x="300" y="148" width="80" height="34" rx="6" fill="#A2A9B3" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="300" y="196" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#A2A9B3">muted #A2A9B3</text>
+<rect x="392" y="148" width="80" height="34" rx="6" fill="#252A31" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="392" y="196" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#A2A9B3">line #252A31</text>
+<rect x="484" y="148" width="80" height="34" rx="6" fill="#FF5A1F" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="484" y="196" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#A2A9B3">accent #FF5A1F</text>
+<rect x="576" y="148" width="80" height="34" rx="6" fill="#FF7A45" stroke="#8a9099" stroke-opacity=".5"/>
+<text x="576" y="196" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#A2A9B3">link #FF7A45</text>
+</svg>
