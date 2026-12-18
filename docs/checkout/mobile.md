@@ -142,7 +142,7 @@ sequenceDiagram
    session is refused here with a typed error. So is a session secret whose id
    is empty or only dots: the client refuses it before any request, `start`
    answers `VpayCheckoutUnresolved`, and no dot segment can reach a
-   `/v1/browser` path ([Flutter checkout plugin](/sdks/flutter#credentials-on-the-device)).
+   `/v1/browser` path ([Flutter checkout plugin](/sdks/flutter-credentials)).
 2. **Render natively.** The sheet is a Flutter widget tree driven by the rail
    spec the server sends: rail choice, the phone field, waiting, outcome. It is
    French by default (`VpayLocale.fr` / `.en`), carries the same 72 message keys
