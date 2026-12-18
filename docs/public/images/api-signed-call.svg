@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" role="img" aria-labelledby="t d"><title id="t">One signed /v1 call</title><desc id="d">The merchant SDK seals the call and sends it as a COSE_Sign1 body. The EnvelopeLayer finds the merchant by the signing key. If the key is unknown, the client disabled, or the signature, audience, route, query or digest is wrong, it answers an unsigned 401. Otherwise it claims (kid, cti) in envelope_nonces; a replay is the same 401. On first sight the handler runs on a plain form request and the answer is sealed under vpay key and verified by the SDK.</desc><rect width="680" height="370" rx="10" fill="#fff"/>
+<rect x="40" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="100" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">SDK</text>
+<line x1="100" y1="36" x2="100" y2="360" stroke="#D0D4DA"/>
+<rect x="200" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="260" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">EnvelopeLayer</text>
+<line x1="260" y1="36" x2="260" y2="360" stroke="#D0D4DA"/>
+<rect x="360" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="420" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">envelope_nonces</text>
+<line x1="420" y1="36" x2="420" y2="360" stroke="#D0D4DA"/>
+<rect x="520" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="580" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">/v1 handler</text>
+<line x1="580" y1="36" x2="580" y2="360" stroke="#D0D4DA"/>
+<path d="M100 54 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="130" y="62" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">1 seal the call</text>
+<line x1="100" y1="92" x2="260" y2="92" stroke="#555C66"/>
+<path d="M260 92 L254 88 L254 96 Z" fill="#555C66"/>
+<text x="180" y="87" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2 COSE_Sign1 body, even for GET</text>
+<path d="M260 114 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="290" y="122" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">3 find merchant by key</text>
+<line x1="260" y1="152" x2="100" y2="152" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 152 L106 148 L106 156 Z" fill="#555C66"/>
+<text x="180" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4a refused: unsigned 401, same for every cause</text>
+<line x1="260" y1="182" x2="420" y2="182" stroke="#555C66"/>
+<path d="M420 182 L414 178 L414 186 Z" fill="#555C66"/>
+<text x="340" y="177" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4b claim (kid, cti)</text>
+<line x1="420" y1="212" x2="260" y2="212" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 212 L266 208 L266 216 Z" fill="#555C66"/>
+<text x="340" y="207" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">5 seen: unsigned 401; first: ok</text>
+<line x1="260" y1="242" x2="580" y2="242" stroke="#555C66"/>
+<path d="M580 242 L574 238 L574 246 Z" fill="#555C66"/>
+<text x="420" y="237" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">6 plain form request, tenant and scopes</text>
+<line x1="580" y1="272" x2="260" y2="272" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 272 L266 268 L266 276 Z" fill="#555C66"/>
+<text x="420" y="267" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">7 success or error envelope</text>
+<line x1="260" y1="302" x2="100" y2="302" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 302 L106 298 L106 306 Z" fill="#555C66"/>
+<text x="180" y="297" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">8 same status, COSE_Sign1(JSON)</text>
+<path d="M100 324 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="130" y="332" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">9 verify under pinned keys</text>
+</svg>

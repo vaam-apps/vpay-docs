@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img" aria-labelledby="t d"><title id="t">A webhook delivery</title><desc id="d">Fan-out creates a delivery in pending. Any 2xx makes it succeeded. A non-2xx or no answer with a rung left keeps it pending. The eighth failed attempt, or the egress guard refusing the address on the first attempt, makes it exhausted. A manual replay with SQL from the runbook returns an exhausted delivery to pending.</desc><rect width="680" height="220" rx="10" fill="#fff"/>
+<rect x="30" y="95" width="110" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="85.0" y="114" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">pending</text>
+<rect x="300" y="30" width="120" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="360.0" y="49" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">succeeded</text>
+<rect x="300" y="160" width="120" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="360.0" y="179" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">exhausted</text>
+<line x1="140" y1="100" x2="300" y2="50" stroke="#555C66"/>
+<text x="170" y="62" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">any 2xx</text>
+<line x1="140" y1="120" x2="300" y2="170" stroke="#555C66"/><text x="20" y="160" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">8th failure, or guard refusal</text>
+<path d="M360 190 V205 H85 V125" fill="none" stroke="#555C66" stroke-dasharray="5 4"/><text x="150" y="200" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">manual replay SQL</text>
+<path d="M60 95 v-30 h50 v30" fill="none" stroke="#555C66"/>
+<text x="30" y="55" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">non-2xx, a rung left</text>
+<text x="30" y="30" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">fan-out creates the delivery in pending</text>
+</svg>

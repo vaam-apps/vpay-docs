@@ -159,7 +159,7 @@ worker mounts none of them — it issues no tokens and seals no answers. The cha
 generates no envelope key and fails the render unless
 `envelopeKeys.existingSecret` names a Secret holding two **different** seeds.
 Every merchant pins both public halves, so rotating them is a swap with no flag
-day ([Signed requests](/api/signed-requests#rotation)).
+day ([Signed requests](/api/signed-rotation)).
 [Configuration](/operate/configuration) explains the `${VAR}` rules.
 
 **A Notch Pay overlay adds three keys to the rails Secret**: the public and
