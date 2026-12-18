@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" role="img" aria-labelledby="t d"><title id="t">Confirming a mobile-money payment with vpay-stripe-js</title><desc id="d">The payer page calls confirmMobileMoneyPayment with the client_secret, mtn_momo and an msisdn. vpay-stripe-js posts the confirm to vpay /v1/browser with the publishable key and client_secret, and gets the intent with status processing. The rail prompts the payer handset through vpay adapter. While waitForPaymentIntent runs, the client polls GET payment_intents/id, seeing processing and then succeeded or requires_payment_method. It returns the settled intent or an error object to the page.</desc><rect width="680" height="280" rx="10" fill="#fff"/>
+<rect x="40" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="100" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Payer page</text>
+<line x1="100" y1="36" x2="100" y2="270" stroke="#D0D4DA"/>
+<rect x="200" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="260" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay-stripe-js</text>
+<line x1="260" y1="36" x2="260" y2="270" stroke="#D0D4DA"/>
+<rect x="360" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="420" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay /v1/browser</text>
+<line x1="420" y1="36" x2="420" y2="270" stroke="#D0D4DA"/>
+<rect x="520" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="580" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Payer handset</text>
+<line x1="580" y1="36" x2="580" y2="270" stroke="#D0D4DA"/>
+<line x1="100" y1="62" x2="260" y2="62" stroke="#555C66"/>
+<path d="M260 62 L254 58 L254 66 Z" fill="#555C66"/>
+<text x="180" y="57" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">1 confirmMobileMoneyPayment</text>
+<line x1="260" y1="92" x2="420" y2="92" stroke="#555C66"/>
+<path d="M420 92 L414 88 L414 96 Z" fill="#555C66"/>
+<text x="340" y="87" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2 POST confirm: pk + client_secret</text>
+<line x1="420" y1="122" x2="260" y2="122" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 122 L266 118 L266 126 Z" fill="#555C66"/>
+<text x="340" y="117" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">3 intent: processing</text>
+<line x1="420" y1="152" x2="580" y2="152" stroke="#555C66"/>
+<path d="M580 152 L574 148 L574 156 Z" fill="#555C66"/>
+<text x="500" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4 rail prompts the payer</text>
+<line x1="260" y1="182" x2="420" y2="182" stroke="#555C66"/>
+<path d="M420 182 L414 178 L414 186 Z" fill="#555C66"/>
+<text x="340" y="177" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">5 poll GET payment_intents/id</text>
+<line x1="420" y1="212" x2="260" y2="212" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 212 L266 208 L266 216 Z" fill="#555C66"/>
+<text x="340" y="207" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">6 succeeded, or requires_payment_method</text>
+<line x1="260" y1="242" x2="100" y2="242" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 242 L106 238 L106 246 Z" fill="#555C66"/>
+<text x="180" y="237" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">7 settled intent, or an error object</text>
+</svg>

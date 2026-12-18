@@ -1578,20 +1578,232 @@ export default defineMd3Config({
         {
           text: "SDKs",
           items: [
-            { text: "Overview and parity", link: "/sdks/" },
+            {
+              text: "Overview",
+              link: "/sdks/",
+              items: [
+                {
+                  text: "The family",
+                  link: "/sdks/family",
+                  items: [
+                    {
+                      text: "Compat suite and Tauri",
+                      link: "/sdks/family-notes",
+                    },
+                  ],
+                },
+                { text: "Which one", link: "/sdks/which" },
+                { text: "The parity rule", link: "/sdks/parity-rule" },
+                {
+                  text: "The matrix",
+                  link: "/sdks/matrix",
+                  items: [
+                    { text: "Resources", link: "/sdks/matrix-resources" },
+                    {
+                      text: "Refusals and secrets",
+                      link: "/sdks/matrix-diagnostics",
+                    },
+                  ],
+                },
+                { text: "Live evidence", link: "/sdks/live-evidence" },
+                { text: "Routing by type", link: "/sdks/routing-support" },
+                {
+                  text: "Status",
+                  link: "/sdks/status",
+                  items: [{ text: "Two gaps", link: "/sdks/status-gaps" }],
+                },
+              ],
+            },
             {
               text: "Node.js",
               link: "/sdks/nodejs",
               items: [
+                { text: "Install", link: "/sdks/nodejs-install" },
+                { text: "What it does", link: "/sdks/nodejs-sealing" },
+                { text: "Usage", link: "/sdks/nodejs-usage" },
+                { text: "Payment-method types", link: "/sdks/nodejs-types" },
+                { text: "Additions", link: "/sdks/nodejs-additions" },
+                { text: "The client_secret", link: "/sdks/nodejs-secret" },
+                { text: "Configuration", link: "/sdks/nodejs-config" },
                 {
-                  text: "Errors, webhooks and tests",
+                  text: "Errors",
                   link: "/sdks/nodejs-errors",
+                  items: [
+                    {
+                      text: "Invalid params",
+                      link: "/sdks/nodejs-invalid-params",
+                      items: [
+                        {
+                          text: "Not a TypeError",
+                          link: "/sdks/nodejs-not-typeerror",
+                        },
+                      ],
+                    },
+                  ],
+                },
+                { text: "Webhooks", link: "/sdks/nodejs-webhooks" },
+                { text: "Official Stripe SDK", link: "/sdks/nodejs-stripe" },
+                {
+                  text: "Its tests",
+                  link: "/sdks/nodejs-tests",
+                  items: [
+                    {
+                      text: "Examples and sandbox",
+                      link: "/sdks/nodejs-tests-sandbox",
+                    },
+                  ],
+                },
+                {
+                  text: "Status",
+                  link: "/sdks/nodejs-status",
+                  items: [
+                    {
+                      text: "By version",
+                      link: "/sdks/nodejs-status-versions",
+                    },
+                  ],
                 },
               ],
             },
-            { text: "Rust", link: "/sdks/rust" },
-            { text: "Flutter", link: "/sdks/flutter" },
-            { text: "Stripe-compatible SDKs", link: "/sdks/stripe" },
+            {
+              text: "Rust",
+              link: "/sdks/rust",
+              items: [
+                { text: "Install", link: "/sdks/rust-install" },
+                {
+                  text: "What it does",
+                  link: "/sdks/rust-sealing",
+                  items: [{ text: "The key", link: "/sdks/rust-key" }],
+                },
+                { text: "Usage", link: "/sdks/rust-usage" },
+                { text: "Payment-method types", link: "/sdks/rust-types" },
+                { text: "Resources", link: "/sdks/rust-resources" },
+                {
+                  text: "Errors",
+                  link: "/sdks/rust-errors",
+                  items: [
+                    { text: "The id refusal", link: "/sdks/rust-errors-id" },
+                  ],
+                },
+                { text: "Webhooks", link: "/sdks/rust-webhooks" },
+                {
+                  text: "The demo",
+                  link: "/sdks/rust-demo",
+                  items: [
+                    {
+                      text: "Its six payments",
+                      link: "/sdks/rust-demo-outcomes",
+                    },
+                  ],
+                },
+                { text: "Its tests", link: "/sdks/rust-tests" },
+                {
+                  text: "Status",
+                  link: "/sdks/rust-status",
+                  items: [
+                    { text: "Not built", link: "/sdks/rust-status-gaps" },
+                  ],
+                },
+              ],
+            },
+            {
+              text: "Flutter",
+              link: "/sdks/flutter",
+              items: [
+                { text: "Poll, never trust a URL", link: "/sdks/flutter-poll" },
+                {
+                  text: "Opening a checkout",
+                  link: "/sdks/flutter-open",
+                  items: [
+                    {
+                      text: "Browser surfaces",
+                      link: "/sdks/flutter-surfaces",
+                    },
+                  ],
+                },
+                {
+                  text: "The five outcomes",
+                  link: "/sdks/flutter-results",
+                  items: [
+                    {
+                      text: "How a result is reached",
+                      link: "/sdks/flutter-states",
+                    },
+                  ],
+                },
+                {
+                  text: "Credentials",
+                  link: "/sdks/flutter-credentials",
+                  items: [
+                    {
+                      text: "Malformed secrets",
+                      link: "/sdks/flutter-secrets",
+                    },
+                  ],
+                },
+                { text: "Store policy", link: "/sdks/flutter-policy" },
+                {
+                  text: "Status",
+                  link: "/sdks/flutter-status",
+                  items: [
+                    { text: "Not built", link: "/sdks/flutter-status-gaps" },
+                  ],
+                },
+                { text: "Go deeper", link: "/sdks/flutter-more" },
+              ],
+            },
+            {
+              text: "Stripe-compatible SDKs",
+              link: "/sdks/stripe",
+              items: [
+                {
+                  text: "The browser client",
+                  link: "/sdks/stripe-js",
+                  items: [
+                    { text: "Using it", link: "/sdks/stripe-js-usage" },
+                    {
+                      text: "Compatibility",
+                      link: "/sdks/stripe-js-compat",
+                      items: [
+                        {
+                          text: "Checkout and redirects",
+                          link: "/sdks/stripe-js-checkout",
+                          items: [
+                            {
+                              text: "The return trip",
+                              link: "/sdks/stripe-js-return",
+                            },
+                          ],
+                        },
+                      ],
+                    },
+                    {
+                      text: "Errors",
+                      link: "/sdks/stripe-js-errors",
+                      items: [
+                        {
+                          text: "Refused secrets",
+                          link: "/sdks/stripe-js-secrets",
+                        },
+                      ],
+                    },
+                  ],
+                },
+                {
+                  text: "The compat suite",
+                  link: "/sdks/stripe-suite",
+                  items: [
+                    { text: "Its files", link: "/sdks/stripe-suite-files" },
+                  ],
+                },
+                { text: "What can go wrong", link: "/sdks/stripe-risks" },
+                {
+                  text: "Status",
+                  link: "/sdks/stripe-status",
+                  items: [{ text: "Go deeper", link: "/sdks/stripe-more" }],
+                },
+              ],
+            },
           ],
         },
         {

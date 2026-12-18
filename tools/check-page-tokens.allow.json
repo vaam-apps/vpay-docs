@@ -16,11 +16,5 @@
   "docs/operate/runbooks-incidents.md": 2514,
   "docs/operate/runbooks-self-hosted.md": 2459,
   "docs/operate/runbooks.md": 3078,
-  "docs/releases/index.md": 10447,
-  "docs/sdks/flutter.md": 2753,
-  "docs/sdks/index.md": 4357,
-  "docs/sdks/nodejs-errors.md": 1760,
-  "docs/sdks/nodejs.md": 2940,
-  "docs/sdks/rust.md": 3839,
-  "docs/sdks/stripe.md": 3496
+  "docs/releases/index.md": 10447
 }
