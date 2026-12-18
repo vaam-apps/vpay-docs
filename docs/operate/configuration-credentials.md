@@ -116,8 +116,8 @@ acknowledgement, not a switch: a configured secret is checked whatever it says.
 `verify: off` is what lets a livemode deployment boot a signing rail with no
 secret, and the server warns at every boot that says it. The boot rules are in
 the table below. The check itself is proven against stubs, and on 2026-10-24
-it verified four real sandbox webhooks offline; none has reached a running
-vpay ([Notch Pay](/rails/notchpay-signatures#webhook-signatures)).
+it verified four real sandbox webhooks offline; none reached a running
+vpay ([Notch Pay](/rails/notchpay-signatures)).
 
 ### Routing weights
 
