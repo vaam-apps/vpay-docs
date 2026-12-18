@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" role="img" aria-labelledby="t d"><title id="t">Poll, never trust a URL</title><desc id="d">The merchant app asks the merchant server to pay. The server creates a Checkout Session with a merchant SDK and returns the session url, the secret in its fragment. The app calls showVpayCheckoutSheet with the session url, the base URL and the publishable key. The plugin reads the session and confirms the intent on vpay /v1/browser, then polls GET payment_intents/id until terminal or the budget is spent, and returns a VpayCheckoutResult. The vpay worker sends the merchant server the signed webhook, which is the only thing to fulfil from.</desc><rect width="680" height="280" rx="10" fill="#fff"/>
+<rect x="40" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="100" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Merchant app</text>
+<line x1="100" y1="36" x2="100" y2="270" stroke="#D0D4DA"/>
+<rect x="200" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="260" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Merchant server</text>
+<line x1="260" y1="36" x2="260" y2="270" stroke="#D0D4DA"/>
+<rect x="360" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="420" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Plugin</text>
+<line x1="420" y1="36" x2="420" y2="270" stroke="#D0D4DA"/>
+<rect x="520" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="580" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay /v1/browser</text>
+<line x1="580" y1="36" x2="580" y2="270" stroke="#D0D4DA"/>
+<line x1="100" y1="62" x2="260" y2="62" stroke="#555C66"/>
+<path d="M260 62 L254 58 L254 66 Z" fill="#555C66"/>
+<text x="180" y="57" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">1 I want to pay</text>
+<line x1="260" y1="92" x2="100" y2="92" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 92 L106 88 L106 96 Z" fill="#555C66"/>
+<text x="180" y="87" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2 session url (secret in fragment)</text>
+<line x1="100" y1="122" x2="420" y2="122" stroke="#555C66"/>
+<path d="M420 122 L414 118 L414 126 Z" fill="#555C66"/>
+<text x="260" y="117" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">3 showVpayCheckoutSheet(...)</text>
+<line x1="420" y1="152" x2="580" y2="152" stroke="#555C66"/>
+<path d="M580 152 L574 148 L574 156 Z" fill="#555C66"/>
+<text x="500" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4 read session, confirm intent</text>
+<line x1="420" y1="182" x2="580" y2="182" stroke="#555C66"/>
+<path d="M580 182 L574 178 L574 186 Z" fill="#555C66"/>
+<text x="500" y="177" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">5 poll GET payment_intents/id</text>
+<line x1="420" y1="212" x2="100" y2="212" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 212 L106 208 L106 216 Z" fill="#555C66"/>
+<text x="260" y="207" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">6 VpayCheckoutResult</text>
+<line x1="580" y1="242" x2="260" y2="242" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 242 L266 238 L266 246 Z" fill="#555C66"/>
+<text x="420" y="237" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">7 signed webhook: fulfil from this</text>
+</svg>

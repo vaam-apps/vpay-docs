@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="680" height="200" role="img" aria-labelledby="t d"><title id="t">How the plugin reaches a result</title><desc id="d">The plugin starts confirming. If confirm is accepted it polls; if it could not confirm or read, the result is VpayCheckoutUnresolved. While polling the result is VpayCheckoutSucceeded on succeeded, VpayCheckoutFailed when the rail declined, VpayCheckoutCanceled on canceled, and VpayCheckoutPending when the budget is spent and the intent is still moving.</desc><rect width="680" height="200" rx="10" fill="#fff"/>
+<rect x="20" y="85" width="110" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="75.0" y="104" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">confirming</text>
+<rect x="200" y="85" width="100" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="250.0" y="104" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">polling</text>
+<line x1="130" y1="100" x2="200" y2="100" stroke="#555C66"/><path d="M200 100 l-7 -4 v8 z" fill="#555C66"/>
+<text x="132" y="92" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">accepted</text>
+<rect x="20" y="150" width="230" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="135.0" y="169" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">VpayCheckoutUnresolved</text>
+<line x1="75" y1="115" x2="75" y2="150" stroke="#555C66"/>
+<text x="82" y="136" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">could not confirm or read</text>
+<rect x="400" y="15" width="230" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="515.0" y="34" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">VpayCheckoutSucceeded</text>
+<line x1="300" y1="100" x2="400" y2="30" stroke="#555C66"/>
+<text x="640" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#14171C"></text>
+<rect x="400" y="60" width="230" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="515.0" y="79" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">VpayCheckoutFailed</text>
+<line x1="300" y1="100" x2="400" y2="75" stroke="#555C66"/>
+<text x="640" y="79" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#14171C"></text>
+<rect x="400" y="105" width="230" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="515.0" y="124" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">VpayCheckoutCanceled</text>
+<line x1="300" y1="100" x2="400" y2="120" stroke="#555C66"/>
+<text x="640" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#14171C"></text>
+<rect x="400" y="150" width="230" height="30" rx="15" fill="#F5F6F7" stroke="#8a9099"/><text x="515.0" y="169" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">VpayCheckoutPending</text>
+<line x1="300" y1="100" x2="400" y2="165" stroke="#555C66"/>
+<text x="640" y="169" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#14171C"></text>
+<text x="310" y="188" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C"></text>
+<text x="318" y="52" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#555C66">succeeded</text><text x="318" y="88" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#555C66">rail declined</text><text x="318" y="125" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#555C66">canceled</text><text x="318" y="160" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" fill="#555C66">budget spent</text></svg>
