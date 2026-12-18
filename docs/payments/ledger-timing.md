@@ -12,6 +12,8 @@ skills:
 
 Part of [Ledger](/payments/ledger). In one Postgres transaction the worker:
 
+![One transaction settles the charge, the intent and the ledger](/images/payments-ledger-posting.svg){.diagram}
+
 1. marks the charge succeeded with its `provider_txn_id`;
 2. marks the intent succeeded with `amount_received = amount`;
 3. writes the `payment_intent.succeeded` event;

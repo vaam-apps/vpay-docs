@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" role="img" aria-labelledby="t d"><title id="t">How a rail answer becomes a failure code</title><desc id="d">The rail answers a submit or a status query. A transport error or unreadable body is ProviderError Transport or Malformed, not a decline, and is retried. A 401 or 403 on vpay's credentials is provider_account_blocked, which pages. A documented decline reason is looked up in the adapter's mapping table: if present it becomes the mapped FailureCode, if absent it becomes provider_error with the raw reason kept. All of them end in charges.failure_code and failure_raw, and the intent gets last_payment_error and a payment_intent.payment_failed event.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.p{stroke:#555C66;fill:none}.k{fill:#555C66}</style>
+<rect width="680" height="390" rx="10" fill="#fff"/>
+<rect class="b" x="190" y="14" width="300" height="28" rx="6"/><text class="c q" x="340" y="32">rail answers a submit or a status query</text>
+<rect class="n" x="190" y="62" width="300" height="28" rx="15"/><text class="c q" x="340" y="80">a decline, or a failure to answer?</text>
+<path class="m" d="M340 42V62"/>
+<rect class="b" x="10" y="116" width="200" height="44" rx="6"/><text class="c q" x="110" y="136">Transport or Malformed:</text><text class="c q" x="110" y="148">not a decline, retried</text>
+<rect class="b" x="240" y="116" width="200" height="44" rx="6"/><text class="c q" x="340" y="136">401 or 403 on our credentials:</text><text class="c q" x="340" y="148">provider_account_blocked, pages</text>
+<rect class="b" x="470" y="116" width="200" height="44" rx="6"/><text class="c q" x="570" y="136">a documented</text><text class="c q" x="570" y="148">decline reason</text>
+<path class="m" d="M260 90L110 116"/>
+<path class="m" d="M340 90V116"/>
+<path class="m" d="M420 90L570 116"/>
+<rect class="n" x="470" y="196" width="200" height="28" rx="15"/><text class="c q" x="570" y="214">in the adapter's mapping table?</text>
+<path class="m" d="M570 160V196"/>
+<rect class="b" x="380" y="256" width="150" height="36" rx="6"/><text class="c q" x="455" y="272">the mapped</text><text class="c q" x="455" y="284">FailureCode</text>
+<rect class="b" x="545" y="256" width="125" height="36" rx="6"/><text class="c q" x="607" y="272">provider_error,</text><text class="c q" x="607" y="284">raw reason kept</text>
+<path class="m" d="M520 224L455 256"/>
+<text x="468" y="242">yes</text>
+<path class="m" d="M620 224L607 256"/>
+<text x="616" y="242">no</text>
+<rect class="b" x="100" y="326" width="480" height="40" rx="6"/><text class="c q" x="340" y="344">charges.failure_code and failure_raw; intent: last_payment_error,</text><text class="c q" x="340" y="356">payment_intent.payment_failed</text>
+<path class="m" d="M105 160V310H250V326"/><path class="m" d="M340 160V326"/><path class="m" d="M455 292V326"/><path class="p" d="M607 292V310H430"/><path class="m" d="M430 310V326"/>
+</svg>

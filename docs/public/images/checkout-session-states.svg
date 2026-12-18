@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="680" height="180" role="img" aria-labelledby="t d"><title id="t">The checkout session's states</title><desc id="d">A session is created open by POST /v1/checkout/sessions. It becomes complete on settlement when the intent succeeded. It becomes expired on a terminal decline, when the merchant calls expire, or on the hourly sweep after the 24-hour horizon. Complete and expired are terminal.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="180" rx="10" fill="#fff"/>
+<circle cx="40" cy="90" r="5" fill="#555C66"/><path class="m" d="M45 90H110"/><text x="30" y="68">POST /v1/checkout/sessions</text>
+<rect class="b" x="110" y="76" width="90" height="28" rx="14"/><text class="c q" x="155" y="94">open</text>
+<rect class="b" x="470" y="40" width="110" height="28" rx="14"/><text class="c q" x="525" y="58">complete</text>
+<rect class="b" x="470" y="124" width="110" height="28" rx="14"/><text class="c q" x="525" y="142">expired</text>
+<path class="m" d="M200 84L470 56"/><text x="250" y="58">settlement: intent succeeded</text>
+<path class="m" d="M200 98L470 134"/><text x="250" y="128">settlement: terminal decline</text><text x="250" y="140">merchant calls expire</text><text x="250" y="152">hourly sweep, 24 h horizon</text>
+<path class="m" d="M580 54H620"/><path class="m" d="M580 138H620"/><text x="624" y="58">end</text><text x="624" y="142">end</text>
+</svg>

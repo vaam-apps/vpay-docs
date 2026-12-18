@@ -3,6 +3,7 @@ title: The submit row proves nobody was prompted
 description: Why a submitting charge with no submit row was never prompted.
 status: partial
 sources:
+  - docs/adr/0032-a-rail-issued-reference-is-committed-before-the-prompt.md
   - docs/flows/adapter-notchpay.md
 
 skills:

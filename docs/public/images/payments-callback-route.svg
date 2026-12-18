@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="t d"><title id="t">What the callback route does</title><desc id="d">A POST to /provider/{code}/callback first looks for an adapter for the code; with none the router's fallback answers 404. parse_callback extracts identifiers only; a body that is not a notification this rail could send is a 400. If the reference does not name a charge the answer is 202, logged at info. If it does, verify_callback checks the headers and raw body: Invalid or Unavailable gives 202, nothing moved, logged at warn; Verified, NotChecked or NoSecret runs one transaction that enqueues the poll with ON CONFLICT DO NOTHING and then pulls it forward, and answers 202. The worker later settles the charge with an authenticated status query.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.p{stroke:#555C66;fill:none}.k{fill:#555C66}</style>
+<rect width="680" height="400" rx="10" fill="#fff"/>
+<rect class="b" x="20" y="14" width="230" height="28" rx="6"/><text class="c q" x="135" y="32">POST /provider/{code}/callback</text>
+<rect class="n" x="20" y="64" width="230" height="28" rx="15"/><text class="c q" x="135" y="82">an adapter for code?</text>
+<rect class="b" x="300" y="64" width="130" height="28" rx="6"/><text class="c q" x="365" y="82">404: router fallback</text>
+<rect class="b" x="20" y="120" width="230" height="36" rx="6"/><text class="c q" x="135" y="136">parse_callback:</text><text class="c q" x="135" y="148">identifiers only</text>
+<rect class="b" x="330" y="120" width="160" height="36" rx="6"/><text class="c q" x="410" y="142">400: not a notification</text>
+<rect class="n" x="20" y="186" width="230" height="28" rx="15"/><text class="c q" x="135" y="204">reference names a charge?</text>
+<rect class="b" x="300" y="186" width="160" height="28" rx="6"/><text class="c q" x="380" y="204">202, logged at info</text>
+<rect class="n" x="20" y="244" width="230" height="28" rx="15"/><text class="c q" x="135" y="262">verify_callback: headers, raw body</text>
+<rect class="b" x="300" y="244" width="190" height="36" rx="6"/><text class="c q" x="395" y="260">Invalid or Unavailable: 202,</text><text class="c q" x="395" y="272">nothing moved, logged at warn</text>
+<rect class="b" x="10" y="310" width="340" height="40" rx="6"/><text class="c q" x="180" y="328">Verified, NotChecked or NoSecret: one transaction,</text><text class="c q" x="180" y="340">enqueue poll ON CONFLICT DO NOTHING, pull forward</text>
+<rect class="b" x="400" y="318" width="70" height="24" rx="6"/><text class="c q" x="435" y="334">202</text>
+<rect class="b" x="510" y="310" width="165" height="40" rx="6"/><text class="c q" x="592" y="328">later, the worker:</text><text class="c q" x="592" y="340">authenticated status query</text>
+<path class="m" d="M135 42V64"/>
+<path class="m" d="M250 78H300"/>
+<text x="262" y="72">no</text>
+<path class="m" d="M135 92V120"/>
+<text x="141" y="110">yes</text>
+<path class="m" d="M250 138H330"/>
+<path class="m" d="M135 156V186"/>
+<path class="m" d="M250 200H300"/>
+<text x="262" y="194">no</text>
+<path class="m" d="M135 214V244"/>
+<text x="141" y="232">yes</text>
+<path class="m" d="M250 262H300"/>
+<text x="252" y="256">Invalid</text>
+<path class="m" d="M135 272V310"/>
+<text x="141" y="292">Verified</text>
+<path class="m" d="M350 330H400"/>
+<path class="m r" d="M470 330H510"/>
+</svg>

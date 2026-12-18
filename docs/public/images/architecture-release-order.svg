@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img" aria-labelledby="t d"><title id="t">The release, in order</title><desc id="d">vpay sends a vpay-release dispatch, or the 3-hour schedule fires, to release-parity.yml. It checks whether vpay's latest release is newer than the lock, runs bump-lock.mjs and opens one draft pull request. verify.yml fails the first run because verifiedAt is unset and lists the stale pages. A person re-reads them, fixes them and writes both dates. CI runs again and passes, and the person marks the pull request ready.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="340" rx="10" fill="#fff"/>
+<rect class="b" x="20" y="10" width="100" height="26" rx="4"/><text class="c" x="70" y="27">vpay</text><line class="l" x1="70" y1="36" x2="70" y2="330"/>
+<rect class="b" x="143" y="10" width="124" height="26" rx="4"/><text class="c" x="205" y="27">release-parity.yml</text><line class="l" x1="205" y1="36" x2="205" y2="330"/>
+<rect class="b" x="290" y="10" width="100" height="26" rx="4"/><text class="c" x="340" y="27">Parity PR</text><line class="l" x1="340" y1="36" x2="340" y2="330"/>
+<rect class="b" x="425" y="10" width="100" height="26" rx="4"/><text class="c" x="475" y="27">verify.yml</text><line class="l" x1="475" y1="36" x2="475" y2="330"/>
+<rect class="b" x="560" y="10" width="100" height="26" rx="4"/><text class="c" x="610" y="27">A person</text><line class="l" x1="610" y1="36" x2="610" y2="330"/>
+<path class="m" d="M70 66H205"/><text class="c" x="137" y="61">1 vpay-release dispatch, or 3 h</text>
+<path class="m" d="M205 80h24v14h-24"/><text x="235" y="89">2 latest release newer than the lock?</text>
+<path class="m" d="M205 124H340"/><text class="c" x="272" y="119">3 bump-lock.mjs, draft PR</text>
+<path class="m" d="M340 152H475"/><text class="c" x="407" y="147">4 CI runs</text>
+<path class="m r" d="M475 180H340"/><text class="c" x="407" y="175">5 fails: verifiedAt unset</text>
+<path class="m" d="M610 208H340"/><text class="c" x="475" y="203">6 fix pages, write both dates</text>
+<path class="m" d="M340 236H475"/><text class="c" x="407" y="231">7 CI runs again</text>
+<path class="m r" d="M475 264H340"/><text class="c" x="407" y="259">8 parity, prettier, build pass</text>
+<path class="m" d="M610 292H340"/><text class="c" x="475" y="287">9 marks it ready</text>
+</svg>

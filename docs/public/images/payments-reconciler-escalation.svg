@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" role="img" aria-labelledby="t d"><title id="t">Unresolved at 24 hours, then settled at hour 30</title><desc id="d">The worker polls the rail on the ladder for up to 24 hours from charges.created_at and the rail keeps answering pending. The worker marks the charge unresolved and leaves the intent unchanged, then alerts the operator to reconcile against the rail's statement. It keeps polling every hour, still getting pending. At hour 30 the rail answers succeeded, and in one transaction the worker marks the charge and intent succeeded and writes payment_intent.succeeded.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="330" rx="10" fill="#fff"/>
+<rect class="b" x="40" y="10" width="100" height="26" rx="4"/><text class="c" x="90" y="27">worker</text><line class="l" x1="90" y1="36" x2="90" y2="320"/>
+<rect class="b" x="280" y="10" width="100" height="26" rx="4"/><text class="c" x="330" y="27">rail</text><line class="l" x1="330" y1="36" x2="330" y2="320"/>
+<rect class="b" x="470" y="10" width="100" height="26" rx="4"/><text class="c" x="520" y="27">Postgres</text><line class="l" x1="520" y1="36" x2="520" y2="320"/>
+<rect class="b" x="590" y="10" width="80" height="26" rx="4"/><text class="c" x="630" y="27">operator</text><line class="l" x1="630" y1="36" x2="630" y2="320"/>
+<path class="m" d="M90 66H330"/><text class="c" x="210" y="61">1 status query, on the ladder, up to 24 h</text>
+<path class="m r" d="M330 90H90"/><text class="c" x="210" y="85">2 pending</text>
+<path class="m" d="M90 118H520"/><text class="c" x="305" y="113">3 charge unresolved, intent unchanged</text>
+<path class="m" d="M90 142H630"/><text class="c" x="360" y="137">4 alert: reconcile against statement</text>
+<path class="m" d="M90 170H330"/><text class="c" x="210" y="165">5 status query, every hour</text>
+<path class="m r" d="M330 194H90"/><text class="c" x="210" y="189">6 pending</text>
+<path class="m r" d="M330 222H90"/><text class="c" x="210" y="217">7 succeeded at hour 30</text>
+<path class="m" d="M90 246H520"/><text class="c" x="305" y="241">8 one transaction: charge, intent, event</text>
+</svg>

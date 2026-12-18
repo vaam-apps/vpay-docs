@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 462" width="680" height="462" role="img" aria-labelledby="t d"><title id="t">A rail callback is a hint</title><desc id="d">The rail posts to /provider/{code}/callback with headers and a raw body. The callback route asks the adapter parse_callback and gets a CallbackRef, identifiers only, never a status. It asks verify_callback with the headers, raw body and charge and gets a CallbackVerdict; Invalid or Unavailable stops here and the answer is still 202. It pulls the poll_charge job forward, with a floor of 10 seconds, and answers 202 whether or not the charge exists. No charge or intent state is written. The worker claims poll_charge, calls query_status, the adapter makes an authenticated status query to the rail, gets the status and returns ChargeStatus, and the worker settles the charge and the intent in one transaction.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="462" rx="10" fill="#fff"/>
+<rect class="b" x="16" y="10" width="88" height="26" rx="4"/><text class="c" x="60" y="27">Rail</text><line class="l" x1="60" y1="36" x2="60" y2="452"/>
+<rect class="b" x="134" y="10" width="112" height="26" rx="4"/><text class="c" x="190" y="27">callback route</text><line class="l" x1="190" y1="36" x2="190" y2="452"/>
+<rect class="b" x="274" y="10" width="92" height="26" rx="4"/><text class="c" x="320" y="27">Adapter</text><line class="l" x1="320" y1="36" x2="320" y2="452"/>
+<rect class="b" x="400" y="10" width="100" height="26" rx="4"/><text class="c" x="450" y="27">jobs table</text><line class="l" x1="450" y1="36" x2="450" y2="452"/>
+<rect class="b" x="548" y="10" width="104" height="26" rx="4"/><text class="c" x="600" y="27">vpay worker</text><line class="l" x1="600" y1="36" x2="600" y2="452"/>
+<path class="m" d="M60 66H190"/><text class="c" x="125" y="61">1 POST /provider/{code}/callback</text>
+<path class="m" d="M190 90H320"/><text class="c" x="255" y="85">2 parse_callback(body)</text>
+<path class="m r" d="M320 114H190"/><text class="c" x="255" y="109">3 CallbackRef: ids, never a status</text>
+<path class="m" d="M190 138H320"/><text class="c" x="255" y="133">4 verify_callback(headers, body)</text>
+<path class="m r" d="M320 162H190"/><text class="c" x="255" y="157">5 CallbackVerdict</text>
+<rect class="n" x="200" y="186" width="440" height="20" rx="4"/><text class="c q" x="420" y="200">Invalid or Unavailable stops here, still 202</text>
+<path class="m" d="M190 220H450"/><text class="c" x="320" y="215">6 pull poll_charge forward (floor 10 s)</text>
+<path class="m r" d="M190 244H60"/><text class="c" x="125" y="239">7 202, same if the charge exists or not</text>
+<rect class="n" x="200" y="268" width="440" height="20" rx="4"/><text class="c q" x="420" y="282">no charge or intent state is written here</text>
+<path class="m" d="M600 302H450"/><text class="c" x="525" y="297">8 claim poll_charge</text>
+<path class="m" d="M600 326H320"/><text class="c" x="460" y="321">9 query_status(charge)</text>
+<path class="m" d="M320 350H60"/><text class="c" x="190" y="345">10 authenticated status query</text>
+<path class="m r" d="M60 374H320"/><text class="c" x="190" y="369">11 status</text>
+<path class="m r" d="M320 398H600"/><text class="c" x="460" y="393">12 ChargeStatus</text>
+<rect class="n" x="240" y="422" width="420" height="20" rx="4"/><text class="c q" x="450" y="436">13 worker settles charge and intent in one transaction</text>
+</svg>

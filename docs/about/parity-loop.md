@@ -11,6 +11,8 @@ skills:
 
 Part of [How these docs stay current](/about/parity).
 
+![The release loop](/images/about-parity-pipeline.svg){.diagram}
+
 1. vpay tags vX.Y.Z (release-please). Its `notify-docs` workflow sends a dispatch.
 2. The `release-parity` workflow runs on that dispatch, or every 3 hours if the dispatch is lost.
 3. If the lock already names vX.Y.Z, there is nothing to do.

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img" aria-labelledby="t d"><title id="t">The two-step order on Notch Pay</title><desc id="d">vpay-server commits the charge as submitting with its reference and a poll_charge job, then inserts a prepare row in provider_requests with status_code NULL and posts the prepare call to Notch Pay. Notch Pay returns the trx reference and nobody is prompted. The server commits the trx reference on the charge and marks the prepare row answered. The prompt is sent only after this commit. It then inserts the submit row with status_code NULL, posts submit to payments/{trx}, Notch Pay answers 202 and the payer is prompted, and the server records the status_code and marks the charge submitted.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="340" rx="10" fill="#fff"/>
+<rect class="b" x="10" y="10" width="160" height="26" rx="4"/><text class="c" x="90" y="27">vpay-server confirm</text><line class="l" x1="90" y1="36" x2="90" y2="330"/>
+<rect class="b" x="270" y="10" width="100" height="26" rx="4"/><text class="c" x="320" y="27">Postgres</text><line class="l" x1="320" y1="36" x2="320" y2="330"/>
+<rect class="b" x="520" y="10" width="100" height="26" rx="4"/><text class="c" x="570" y="27">Notch Pay</text><line class="l" x1="570" y1="36" x2="570" y2="330"/>
+<path class="m" d="M90 66H320"/><text class="c" x="205" y="61">1 COMMIT submitting, reference, job</text>
+<path class="m" d="M90 90H320"/><text class="c" x="205" y="85">2 INSERT prepare row, NULL</text>
+<path class="m" d="M90 114H570"/><text class="c" x="330" y="109">3 prepare: POST /payments</text>
+<path class="m r" d="M570 138H90"/><text class="c" x="330" y="133">4 trx reference, nobody prompted</text>
+<path class="m" d="M90 162H320"/><text class="c" x="205" y="157">5 COMMIT trx on the charge</text>
+<rect class="n" x="40" y="178" width="600" height="20" rx="4"/><text class="c q" x="340" y="192">the prompt is sent only after this commit</text>
+<path class="m" d="M90 216H320"/><text class="c" x="205" y="211">6 INSERT submit row, NULL</text>
+<path class="m" d="M90 240H570"/><text class="c" x="330" y="235">7 submit: POST /payments/{trx}</text>
+<path class="m r" d="M570 264H90"/><text class="c" x="330" y="259">8 202, the payer is prompted</text>
+<path class="m" d="M90 288H320"/><text class="c" x="205" y="283">9 record status_code, charge submitted</text>
+</svg>

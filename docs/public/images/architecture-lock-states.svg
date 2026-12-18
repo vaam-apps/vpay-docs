@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="680" height="200" role="img" aria-labelledby="t d"><title id="t">The lock's states</title><desc id="d">The lock is Signed. bump-lock.mjs moves the tag and clears verifiedAt, making it Unsigned. A person re-reads the stale pages and writes the dates, making it Signed again. While a date is unset, verify-parity.mjs refuses, so the lock stays Unsigned. verify.yml re-checks a Signed lock on every pull request and push.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="200" rx="10" fill="#fff"/>
+<circle cx="50" cy="90" r="5" fill="#555C66"/><path class="m" d="M55 90H90"/>
+<rect class="b" x="90" y="72" width="130" height="34" rx="17"/><text class="c q" x="155" y="93">Signed</text>
+<rect class="b" x="460" y="72" width="130" height="34" rx="17"/><text class="c q" x="525" y="93">Unsigned</text>
+<path class="m" d="M220 82H460"/><text class="c" x="340" y="68">bump-lock.mjs moves the tag,</text><text class="c" x="340" y="79">clears verifiedAt</text>
+<path class="m r" d="M460 98H220"/><text class="c" x="340" y="116">a person re-reads, writes the dates</text>
+<path class="m" d="M505 72C500 40 550 40 545 72"/><text class="c" x="525" y="34">refused: verify-parity.mjs fails</text><text class="c" x="525" y="46">while a date is unset</text>
+<path class="m" d="M135 106C130 138 180 138 175 106"/><text class="c" x="155" y="158">verify.yml on every PR and push</text>
+</svg>

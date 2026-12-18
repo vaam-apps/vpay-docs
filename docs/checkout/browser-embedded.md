@@ -12,6 +12,8 @@ skills:
 
 Part of [Browser checkout](/checkout/browser). Embedded checkout is a **checkout session** (`ui_mode: "embedded"`) rendered in an iframe. The merchant's server creates it and returns its `client_secret`. The merchant's page hands a function that fetches it to `initEmbeddedCheckout`. From the runbook's example, `examples/shop`:
 
+![Embedded checkout: the page, the iframe and vpay](/images/checkout-browser-embedded.svg){.diagram}
+
 ```tsx
 const stripe = await loadStripe(publishableKey, {
   baseUrl: apiBaseUrl,

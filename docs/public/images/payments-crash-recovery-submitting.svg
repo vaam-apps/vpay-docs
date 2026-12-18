@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" role="img" aria-labelledby="t d"><title id="t">How poll_charge recovers a charge stuck in submitting</title><desc id="d">poll_charge finds a charge in submitting and checks whether it is older than the not_found_window of 60 seconds. If not, it waits, because a confirm may still be in its rail call. If so, the flow shape decides. A redirect rail fails the charge with provider_unavailable and puts the intent back to requires_payment_method. A push rail looks at the latest provider_requests row. With none, it resubmits under the same reference; if the rail declines it the charge fails with payment_failed and the intent returns to requires_payment_method; if the adapter refuses it or the call fails, it polls the rail. With a status_code of NULL, it polls the rail; three NotFound answers over 60 seconds or more lead to a resubmit and any other answer advances from the rail's answer. With a status code recorded it advances from the rail's answer.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.p{stroke:#555C66;fill:none}.k{fill:#555C66}</style>
+<rect width="680" height="440" rx="10" fill="#fff"/>
+<rect class="b" x="190" y="14" width="300" height="28" rx="6"/><text class="c q" x="340" y="32">poll_charge finds a charge in submitting</text>
+<rect class="n" x="200" y="62" width="280" height="28" rx="15"/><text class="c q" x="340" y="80">older than not_found_window, 60 s?</text>
+<rect class="b" x="520" y="56" width="150" height="40" rx="6"/><text class="c q" x="595" y="74">wait: a confirm may</text><text class="c q" x="595" y="86">still be in its rail call</text>
+<rect class="n" x="270" y="110" width="140" height="28" rx="15"/><text class="c q" x="340" y="128">flow shape</text>
+<rect class="b" x="10" y="170" width="250" height="40" rx="6"/><text class="c q" x="135" y="188">redirect: fail it, provider_unavailable,</text><text class="c q" x="135" y="200">intent back to requires_payment_method</text>
+<rect class="n" x="360" y="170" width="200" height="28" rx="15"/><text class="c q" x="460" y="188">latest provider_requests row</text>
+<path class="m" d="M340 42V62"/>
+<path class="m" d="M480 76H520"/>
+<text x="490" y="70">no</text>
+<path class="m" d="M340 90V110"/>
+<text x="346" y="104">yes</text>
+<path class="m" d="M270 124H135V170"/>
+<text x="142" y="150">redirect</text>
+<path class="m" d="M410 124H460V170"/>
+<text x="466" y="150">push</text>
+<rect class="b" x="230" y="250" width="120" height="40" rx="6"/><text class="c q" x="290" y="268">resubmit under</text><text class="c q" x="290" y="280">same reference</text>
+<rect class="b" x="390" y="250" width="120" height="40" rx="6"/><text class="c q" x="450" y="268">poll the rail</text><text class="c q" x="450" y="280">(NULL status_code)</text>
+<rect class="b" x="550" y="250" width="120" height="40" rx="6"/><text class="c q" x="610" y="268">advance from</text><text class="c q" x="610" y="280">the rail's answer</text>
+<path class="m" d="M420 198L290 250"/>
+<text x="330" y="222">none</text>
+<path class="m" d="M460 198V250"/>
+<text x="466" y="226">NULL</text>
+<path class="m" d="M510 198L610 250"/>
+<text x="560" y="222">has status code</text>
+<path class="m" d="M350 270H390"/>
+<path class="m" d="M510 270H550"/>
+<path class="m" d="M450 290V312H290V290"/>
+<text class="c" x="340" y="330">3 NotFound over 60 s or more: resubmit</text>
+<text x="350" y="372">resubmit refused, or the call fails: poll the rail</text>
+<text x="350" y="392">any other answer: advance from the rail's answer</text>
+<rect class="b" x="20" y="360" width="300" height="40" rx="6"/><text class="c q" x="170" y="378">rail declines the resubmit: fail, payment_failed,</text><text class="c q" x="170" y="390">intent back to requires_payment_method</text>
+<path class="m" d="M290 290V312H170V360"/>
+<text x="175" y="350">declines</text>
+</svg>

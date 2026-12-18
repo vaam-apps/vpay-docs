@@ -12,6 +12,8 @@ skills:
 
 Part of [Failure codes](/payments/failures).
 
+![From a rail answer to a failure code](/images/payments-failure-mapping.svg){.diagram}
+
 - A **transport error or unreadable body** is `ProviderError::Transport` or `Malformed`: not a decline, and retried.
 - A **401 or 403 on our credentials** is `provider_account_blocked`, and pages.
 - A **documented decline reason** in the adapter's mapping table becomes its `FailureCode`.

@@ -12,6 +12,8 @@ skills:
 
 Part of [Payment lifecycle](/payments/lifecycle).
 
+![A redirect-rail payment from create to webhook](/images/payments-lifecycle-redirect.svg){.diagram}
+
 1. The merchant creates the intent and gets `requires_payment_method`.
 2. The merchant sends `POST /v1/payment_intents/{id}/confirm` with a `return_url`.
 3. vpay commits the charge in `submitting`, the `return_url` and the `poll_charge` job.

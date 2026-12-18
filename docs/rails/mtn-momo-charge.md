@@ -12,6 +12,8 @@ skills:
 
 Part of [MTN MoMo](/rails/mtn-momo).
 
+![The MTN push charge, with the optional callback](/images/rails-mtn-momo-charge.svg){.diagram}
+
 1. The merchant sends `POST /v1/payment_intents/{id}/confirm` for `mtn_momo` with the payer's MSISDN.
 2. The adapter mints a token: `POST /collection/token/`, Basic auth, JSON grant. MTN answers `access_token`, `expires_in 3600`.
 3. It sends `POST /collection/v1_0/requesttopay` with `X-Reference-Id` and `X-Callback-Url`. MTN answers `202`, empty body.

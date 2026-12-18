@@ -12,6 +12,8 @@ skills:
 
 Part of [The provider port](/rails/provider-port). MTN and Orange send no signature or shared secret, so anyone who can reach their callback URLs can post anything. Notch Pay signs its webhooks, and since v0.12.0 vpay checks the signature (`verify_callback`, [RFC-0014](vpay:docs/rfc/0014-verifying-rail-callbacks.md)). Either way a callback is only a _hint to look sooner_:
 
+![A rail callback pulls the poll forward and settles nothing](/images/rails-provider-callbacks.svg){.diagram}
+
 1. `parse_callback` extracts identifiers and nothing else. The body's `status` field is not read.
 2. The route finds the charge the identifiers name, then asks `verify_callback`. `Invalid` or `Unavailable` stops here: the same `202`, nothing enqueued.
 3. Otherwise `POST /provider/{code}/callback` uses the identifiers only to bring the charge's `poll_charge` job forward, enqueueing it first if none is queued. It never writes charge or intent state, and discards any key material the adapter extracted.

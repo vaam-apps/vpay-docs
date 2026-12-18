@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 610" width="680" height="610" role="img" aria-labelledby="t d"><title id="t">An account-holder lookup</title><desc id="d">The merchant server sends a signed GET /v1/account_holders with the msisdn and payment_method_type mtn_momo. The API resolves the tenant and checks the rail is offered and enabled, that it supports account-holder lookup, else 400, and that the msisdn is Cameroon E.164, else 400. It asks the mtn_momo adapter account_holder_name, which calls MTN Collections GET basicuserinfo; this has only been run against WireMock and never against MTN's real sandbox. A 200 with a name returns the holder with the name only. A 404 means no record and returns Ok(None). Anything else, an error or unreachable, returns Err. The API counts one outcome, logs one masked line, and answers with a four-key account_holder object or an error.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="610" rx="10" fill="#fff"/>
+<rect class="b" x="4" y="10" width="112" height="26" rx="4"/><text class="c" x="60" y="27">Merchant server</text><line class="l" x1="60" y1="36" x2="60" y2="600"/>
+<rect class="b" x="174" y="10" width="92" height="26" rx="4"/><text class="c" x="220" y="27">vpay-api</text><line class="l" x1="220" y1="36" x2="220" y2="600"/>
+<rect class="b" x="298" y="10" width="124" height="26" rx="4"/><text class="c" x="360" y="27">mtn_momo adapter</text><line class="l" x1="360" y1="36" x2="360" y2="600"/>
+<rect class="b" x="498" y="10" width="124" height="26" rx="4"/><text class="c" x="560" y="27">MTN Collections</text><line class="l" x1="560" y1="36" x2="560" y2="600"/>
+<path class="m" d="M60 66H220"/><text class="c" x="140" y="61">1 GET /v1/account_holders?msisdn=…</text>
+<rect class="n" x="40" y="90" width="600" height="20" rx="4"/><text class="c q" x="340" y="104">signed request (or bearer where permitted), payments:read or payments:write</text>
+<path class="m" d="M220 112h24v14h-24"/><text x="250" y="121">2 tenant resolved, rail offered and enabled</text>
+<path class="m" d="M220 144h24v14h-24"/><text x="250" y="153">3 lookup supported, else 400</text>
+<path class="m" d="M220 176h24v14h-24"/><text x="250" y="185">4 msisdn is Cameroon E.164, else 400</text>
+<path class="m" d="M220 220H360"/><text class="c" x="290" y="215">5 account_holder_name(msisdn)</text>
+<path class="m" d="M360 244H560"/><text class="c" x="460" y="239">6 GET …/basicuserinfo</text>
+<rect class="n" x="290" y="268" width="370" height="20" rx="4"/><text class="c q" x="475" y="282">WireMock only: never called against MTN's real sandbox</text>
+<rect class="n" x="40" y="302" width="600" height="20" rx="4"/><text class="c q" x="340" y="316">alt: 200 with a name</text>
+<path class="m r" d="M560 336H360"/><text class="c" x="460" y="331">7 given_name, family_name, status…</text>
+<path class="m r" d="M360 360H220"/><text class="c" x="290" y="355">8 Ok(Some(holder)): name only</text>
+<rect class="n" x="40" y="384" width="600" height="20" rx="4"/><text class="c q" x="340" y="398">alt: 404</text>
+<path class="m r" d="M560 418H360"/><text class="c" x="460" y="413">9 no record</text>
+<path class="m r" d="M360 442H220"/><text class="c" x="290" y="437">10 Ok(None)</text>
+<rect class="n" x="40" y="466" width="600" height="20" rx="4"/><text class="c q" x="340" y="480">alt: anything else</text>
+<path class="m r" d="M560 500H360"/><text class="c" x="460" y="495">11 error, or unreachable</text>
+<path class="m r" d="M360 524H220"/><text class="c" x="290" y="519">12 Err</text>
+<path class="m" d="M220 536h24v14h-24"/><text x="250" y="545">13 count one outcome, log one masked line</text>
+<path class="m r" d="M220 580H60"/><text class="c" x="140" y="575">14 account_holder object, or error</text>
+</svg>

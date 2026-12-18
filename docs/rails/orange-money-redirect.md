@@ -13,6 +13,8 @@ skills:
 
 Part of [Orange Money](/rails/orange-money). Every call here is WireMock-only.
 
+![The Orange redirect payment](/images/rails-orange-money-charge.svg){.diagram}
+
 1. The merchant or checkout sends `POST /v1/payment_intents/{id}/confirm` for `orange_money` with a `return_url`.
 2. The adapter mints a token: `POST /oauth/v2/token`, Basic auth, form grant.
 3. It sends `POST /orange-money-webpay/{env}/v1/webpayment`. Orange answers `pay_token`, `payment_url`, `notif_token`.

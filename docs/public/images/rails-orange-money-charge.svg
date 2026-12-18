@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 614" width="680" height="614" role="img" aria-labelledby="t d"><title id="t">One Orange Money charge</title><desc id="d">The merchant or checkout confirms with orange_money and a return_url. vpay-api calls the adapter submit, which posts the OAuth token request to Orange and gets an access_token, then posts webpayment and gets pay_token, payment_url and notif_token. The adapter returns Submitted with redirect_url and ref_extra, the API commits the pay_token and redirect_url on the charge and answers 200 with the intent requires_action and next_action.redirect_to_url. The merchant redirects the payer's browser to payment_url, the payer enters a one-time code obtained by USSD and Orange sends the payer back to return_url. Optionally Orange posts a notification to /provider/orange_money/callback, a hint only, never received, and the API answers 202 and pulls the poll job forward. The worker calls query_status, the adapter posts transactionstatus and Orange answers INITIATED, PENDING, EXPIRED, SUCCESS or FAILED, and the worker settles the charge and the intent. Every Orange call here is WireMock-only, because Orange has never been called.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="614" rx="10" fill="#fff"/>
+<rect class="b" x="6" y="10" width="88" height="26" rx="4"/><text class="c" x="50" y="27">Merchant</text><line class="l" x1="50" y1="36" x2="50" y2="604"/>
+<rect class="b" x="114" y="10" width="92" height="26" rx="4"/><text class="c" x="160" y="27">vpay-api</text><line class="l" x1="160" y1="36" x2="160" y2="604"/>
+<rect class="b" x="217" y="10" width="116" height="26" rx="4"/><text class="c" x="275" y="27">orange adapter</text><line class="l" x1="275" y1="36" x2="275" y2="604"/>
+<rect class="b" x="355" y="10" width="80" height="26" rx="4"/><text class="c" x="395" y="27">Orange</text><line class="l" x1="395" y1="36" x2="395" y2="604"/>
+<rect class="b" x="456" y="10" width="108" height="26" rx="4"/><text class="c" x="510" y="27">Payer browser</text><line class="l" x1="510" y1="36" x2="510" y2="604"/>
+<rect class="b" x="568" y="10" width="104" height="26" rx="4"/><text class="c" x="620" y="27">vpay worker</text><line class="l" x1="620" y1="36" x2="620" y2="604"/>
+<rect class="n" x="40" y="66" width="600" height="20" rx="4"/><text class="c q" x="340" y="80">every Orange call here is WireMock-only: Orange has never been called</text>
+<path class="m" d="M50 100H160"/><text class="c" x="105" y="95">1 confirm: return_url</text>
+<path class="m" d="M160 124H275"/><text class="c" x="217" y="119">2 submit(charge)</text>
+<path class="m" d="M275 148H395"/><text class="c" x="335" y="143">3 POST /oauth/v2/token</text>
+<path class="m r" d="M395 172H275"/><text class="c" x="335" y="167">4 access_token</text>
+<path class="m" d="M275 196H395"/><text class="c" x="335" y="191">5 POST …/webpayment</text>
+<path class="m r" d="M395 220H275"/><text class="c" x="335" y="215">6 pay_token, payment_url, notif_token</text>
+<path class="m r" d="M275 244H160"/><text class="c" x="217" y="239">7 Submitted, redirect_url</text>
+<path class="m" d="M160 256h24v14h-24"/><text x="190" y="265">8 commit pay_token, redirect_url</text>
+<path class="m r" d="M160 300H50"/><text class="c" x="105" y="295">9 200 requires_action</text>
+<path class="m" d="M50 324H510"/><text class="c" x="280" y="319">10 redirect to payment_url</text>
+<path class="m" d="M510 348H395"/><text class="c" x="452" y="343">11 payer enters a one-time code (USSD)</text>
+<path class="m r" d="M395 372H510"/><text class="c" x="452" y="367">12 back to return_url</text>
+<rect class="n" x="40" y="396" width="600" height="20" rx="4"/><text class="c q" x="340" y="410">optional notification: a hint, never received</text>
+<path class="m" d="M395 430H160"/><text class="c" x="277" y="425">13 POST /provider/orange_money/callback</text>
+<path class="m r" d="M160 454H395"/><text class="c" x="277" y="449">14 202, poll pulled forward</text>
+<path class="m" d="M620 478H275"/><text class="c" x="447" y="473">15 query_status(charge)</text>
+<path class="m" d="M275 502H395"/><text class="c" x="335" y="497">16 POST …/transactionstatus</text>
+<path class="m r" d="M395 526H275"/><text class="c" x="335" y="521">17 INITIATED, PENDING, EXPIRED, SUCCESS, FAILED</text>
+<path class="m r" d="M275 550H620"/><text class="c" x="447" y="545">18 ChargeStatus</text>
+<rect class="n" x="330" y="574" width="310" height="20" rx="4"/><text class="c q" x="485" y="588">19 worker settles the charge and the intent</text>
+</svg>

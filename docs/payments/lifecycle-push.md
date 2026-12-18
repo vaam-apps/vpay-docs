@@ -12,6 +12,8 @@ skills:
 
 Part of [Payment lifecycle](/payments/lifecycle).
 
+![A push-rail payment from create to webhook](/images/payments-lifecycle-push.svg){.diagram}
+
 1. The merchant sends `POST /v1/payment_intents`. vpay inserts the intent in `requires_payment_method` and answers `200`.
 2. The merchant sends `POST /v1/payment_intents/{id}/confirm` with the `msisdn`.
 3. vpay commits the charge in `submitting` and its `poll_charge` job.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 572" width="680" height="572" role="img" aria-labelledby="t d"><title id="t">One Notch Pay charge</title><desc id="d">vpay-api calls the notchpay adapter prepare. The adapter posts /payments to Notch Pay with the amount, XAF, phone and reference equal to the charge UUID. Notch Pay answers 201 pending with a trx reference and nobody is prompted. The adapter returns the notchpay_reference and the API commits it on the charge and then the submit row. The API calls submit, the adapter posts /payments/{trx} with the channel cm.mtn, cm.orange or cm.mobile and the phone. Notch Pay sends a USSD prompt to the payer's handset and answers 202, and the adapter returns Submitted with no redirect. Optionally a webhook, a hint only that no vpay has received yet, posts to /provider/notchpay/callback, the API calls verify_callback with headers and raw body and gets Verified, Invalid or NoSecret, and answers 202, pulling the poll forward unless Invalid. The worker calls query_status, the adapter reads GET /payments/{trx} and Notch Pay answers pending, complete, failed, expired or canceled.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555C66"/></marker></defs>
+<style>text{font:10px IBM Plex Mono,ui-monospace,monospace;fill:#14171C;stroke:#fff;stroke-width:3;paint-order:stroke}.q{stroke:none}.b{fill:#F5F6F7;stroke:#8a9099}.l{stroke:#D0D4DA}.m{stroke:#555C66;fill:none;marker-end:url(#a)}.r{stroke-dasharray:5 4}.n{fill:#FFF4EE;stroke:#FF5A1F}.c{text-anchor:middle}.k{fill:#555C66}</style>
+<rect width="680" height="572" rx="10" fill="#fff"/>
+<rect class="b" x="6" y="10" width="88" height="26" rx="4"/><text class="c" x="50" y="27">vpay-api</text><line class="l" x1="50" y1="36" x2="50" y2="562"/>
+<rect class="b" x="114" y="10" width="92" height="26" rx="4"/><text class="c" x="160" y="27">Postgres</text><line class="l" x1="160" y1="36" x2="160" y2="562"/>
+<rect class="b" x="213" y="10" width="124" height="26" rx="4"/><text class="c" x="275" y="27">notchpay adapter</text><line class="l" x1="275" y1="36" x2="275" y2="562"/>
+<rect class="b" x="350" y="10" width="100" height="26" rx="4"/><text class="c" x="400" y="27">Notch Pay</text><line class="l" x1="400" y1="36" x2="400" y2="562"/>
+<rect class="b" x="456" y="10" width="108" height="26" rx="4"/><text class="c" x="510" y="27">Payer handset</text><line class="l" x1="510" y1="36" x2="510" y2="562"/>
+<rect class="b" x="568" y="10" width="104" height="26" rx="4"/><text class="c" x="620" y="27">vpay worker</text><line class="l" x1="620" y1="36" x2="620" y2="562"/>
+<rect class="n" x="40" y="66" width="600" height="20" rx="4"/><text class="c q" x="340" y="80">sandbox: six payments through vpay; elsewhere WireMock only; production never</text>
+<path class="m" d="M50 100H275"/><text class="c" x="162" y="95">1 prepare(charge)</text>
+<path class="m" d="M275 124H400"/><text class="c" x="337" y="119">2 POST /payments (XAF, phone, ref)</text>
+<path class="m r" d="M400 148H275"/><text class="c" x="337" y="143">3 201 pending, trx.…</text>
+<path class="m r" d="M275 172H50"/><text class="c" x="162" y="167">4 notchpay_reference = trx.…</text>
+<path class="m" d="M50 196H160"/><text class="c" x="105" y="191">5 commit trx, then submit row</text>
+<path class="m" d="M50 220H275"/><text class="c" x="162" y="215">6 submit(charge)</text>
+<path class="m" d="M275 244H400"/><text class="c" x="337" y="239">7 POST /payments/{trx} (channel)</text>
+<path class="m" d="M400 268H510"/><text class="c" x="455" y="263">8 USSD prompt</text>
+<path class="m r" d="M400 292H275"/><text class="c" x="337" y="287">9 202</text>
+<path class="m r" d="M275 316H50"/><text class="c" x="162" y="311">10 Submitted, no redirect</text>
+<rect class="n" x="40" y="340" width="600" height="20" rx="4"/><text class="c q" x="340" y="354">optional webhook: a hint only, none has reached vpay yet</text>
+<path class="m" d="M400 374H50"/><text class="c" x="225" y="369">11 POST /provider/notchpay/callback</text>
+<path class="m" d="M50 398H275"/><text class="c" x="162" y="393">12 verify_callback(headers, raw body)</text>
+<path class="m r" d="M275 422H50"/><text class="c" x="162" y="417">13 Verified, Invalid or NoSecret</text>
+<path class="m r" d="M50 446H400"/><text class="c" x="225" y="441">14 202, poll forward unless Invalid</text>
+<path class="m" d="M620 470H275"/><text class="c" x="447" y="465">15 query_status(charge)</text>
+<path class="m" d="M275 494H400"/><text class="c" x="337" y="489">16 GET /payments/{trx}</text>
+<path class="m r" d="M400 518H275"/><text class="c" x="337" y="513">17 pending, complete, failed, expired, canceled</text>
+<path class="m r" d="M275 542H620"/><text class="c" x="447" y="537">18 ChargeStatus</text>
+</svg>

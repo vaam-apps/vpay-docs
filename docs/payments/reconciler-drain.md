@@ -12,6 +12,8 @@ skills:
 
 Part of [Reconciler](/payments/reconciler). A `SIGTERM` is different from a `kill -9`. On shutdown the worker stops **claiming** and each task finishes its job. The grace clock (`--shutdown-grace-seconds`) starts when the signal arrives.
 
+![The drain on SIGTERM](/images/payments-worker-drain.svg){.diagram}
+
 - If in-flight jobs finish within the grace period: `Drain::Clean`, exit 0.
 - If not: tasks are aborted, `Jobs::release_all` hands the leases back, `Drain::TimedOut`, exit 1, and another worker claims the job at once.
 
