@@ -1,17 +1,4 @@
 {
-  "docs/checkout/mobile.md": 2844,
-  "docs/checkout/tauri-platforms.md": 1427,
-  "docs/checkout/tauri.md": 2920,
-  "docs/dashboard/authentication-staff.md": 2142,
-  "docs/dashboard/authentication.md": 3634,
-  "docs/dashboard/index.md": 3807,
   "docs/index.md": 778,
-  "docs/operate/configuration-credentials.md": 4588,
-  "docs/operate/configuration.md": 3641,
-  "docs/operate/deployment-kubernetes.md": 2837,
-  "docs/operate/deployment.md": 3133,
-  "docs/operate/runbooks-incidents.md": 2514,
-  "docs/operate/runbooks-self-hosted.md": 2459,
-  "docs/operate/runbooks.md": 3078,
   "docs/releases/index.md": 10447
 }
