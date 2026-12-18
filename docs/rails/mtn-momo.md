@@ -31,7 +31,7 @@ production, the callback — is proven against WireMock stubs or not at all.
 
 Since v0.12.0 `mtn_momo` serves the payment-method type `mtn_wallet`, and so
 does `notchpay`. A confirm by type is routed to one of the two (see
-[the merchant API](/api/requests#payment-method-types-and-routing)); with the default
+[the merchant API](/api/payment-method-types)); with the default
 equal weights the tie-break sends `mtn_wallet` here. A merchant naming the
 rail code `mtn_momo` gets this rail, as before.
 

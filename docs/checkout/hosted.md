@@ -112,7 +112,7 @@ A session created with `customer=cus_…` on an intent that has no customer also
 writes that customer onto the intent, in the same transaction
 ([ADR-0025](vpay:docs/adr/0025-session-customer-onto-intent.md)); a later
 session naming a different customer is a `400` naming `customer`. See
-[filtering a list by customer](/api/#filtering-a-list-by-customer).
+[filtering a list by customer](/api/list-filters).
 
 The `/v1` routes need a merchant token and an `Idempotency-Key` on POST, like
 every other merchant route. Every failure on the two browser session reads is

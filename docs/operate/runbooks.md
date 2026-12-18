@@ -154,7 +154,7 @@ real database by `a_credential_export_taken_before_0056_is_restored_after_0058`.
 tokens where `machine_tokens` is permitted, staff tokens where `human_login` is
 served), or a server crash-looping on a retired `kid`. This is not the signed
 `/v1`'s response key: that pair is rotated by publishing `next` first and then
-swapping the seeds ([Signed requests](/api/signed-requests#rotation)), and no
+swapping the seeds ([Signed requests](/api/signed-rotation)), and no
 runbook covers it yet.
 
 - Rotation is a restart: replace the Secret, restart the server Deployment. The

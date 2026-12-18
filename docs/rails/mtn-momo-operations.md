@@ -83,7 +83,7 @@ records, `destination[mtn_wallet][msisdn]`. The type is what to send for a
 charge routed here as `mtn_wallet` without reading where it went. Since v0.14.0
 the intent says where: its `payment_method_details.rail` is `mtn_momo`, so the
 rail code works too
-([the merchant API](/api/requests#payment-method-types-and-routing)). The call is
+([the merchant API](/api/payment-method-types)). The call is
 written:
 
 ```http

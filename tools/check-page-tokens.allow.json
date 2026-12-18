@@ -1,14 +1,4 @@
 {
-  "docs/api/authentication-handshake.md": 1604,
-  "docs/api/authentication.md": 3094,
-  "docs/api/customers.md": 2882,
-  "docs/api/index.md": 3576,
-  "docs/api/invoices.md": 3760,
-  "docs/api/mcp.md": 2425,
-  "docs/api/requests.md": 2446,
-  "docs/api/signed-requests.md": 3894,
-  "docs/api/stripe-compat.md": 6011,
-  "docs/api/webhooks.md": 3478,
   "docs/checkout/browser.md": 4014,
   "docs/checkout/hosted-page.md": 2314,
   "docs/checkout/hosted.md": 3671,
@@ -42,5 +32,5 @@
   "docs/sdks/nodejs-errors.md": 1760,
   "docs/sdks/nodejs.md": 2940,
   "docs/sdks/rust.md": 3839,
-  "docs/sdks/stripe.md": 3496,
+  "docs/sdks/stripe.md": 3496
 }

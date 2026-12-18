@@ -184,11 +184,11 @@ existing call.
 
 - **`ListPaymentIntentsParams`, `ListCheckoutSessionsParams` and
   `ListRefundsParams` gained `customer: Option<String>`**, the
-  [customer filter](/api/#filtering-a-list-by-customer). Add `customer: None`.
+  [customer filter](/api/list-filters). Add `customer: None`.
   A server older than 0.6.0 ignores the filter and returns the unfiltered list.
 - **`PayInvoiceParams` gained `out_of_band: Option<OutOfBandParams>`**, to
   record a payment made outside vpay
-  ([paid out of band](/api/invoices#paid-out-of-band)). The invoice model
+  ([paid out of band](/api/invoices-out-of-band)). The invoice model
   gained `paid_out_of_band` and `out_of_band_payment`.
 
 ## Errors

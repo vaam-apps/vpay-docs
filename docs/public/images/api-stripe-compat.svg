@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" role="img" aria-labelledby="t d"><title id="t">stripe-node through the sealing httpClient</title><desc id="d">The merchant code calls stripe.paymentIntents.create. stripe-node makes one outbound request with a form body and an Idempotency-Key. The vpay httpClient binds it to an operation and seals it with the merchant Ed25519 key, then posts to /v1/payment_intents with a COSE_Sign1 body. vpay answers sealed, with request-id and x-request-id. The httpClient verifies under the pinned server keys and unwraps the JSON; stripe-node returns a typed object.</desc><rect width="680" height="310" rx="10" fill="#fff"/>
+<rect x="40" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="100" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Merchant code</text>
+<line x1="100" y1="36" x2="100" y2="300" stroke="#D0D4DA"/>
+<rect x="200" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="260" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">stripe-node</text>
+<line x1="260" y1="36" x2="260" y2="300" stroke="#D0D4DA"/>
+<rect x="360" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="420" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay httpClient</text>
+<line x1="420" y1="36" x2="420" y2="300" stroke="#D0D4DA"/>
+<rect x="520" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="580" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay /v1</text>
+<line x1="580" y1="36" x2="580" y2="300" stroke="#D0D4DA"/>
+<line x1="100" y1="62" x2="260" y2="62" stroke="#555C66"/>
+<path d="M260 62 L254 58 L254 66 Z" fill="#555C66"/>
+<text x="180" y="57" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">1 paymentIntents.create(params)</text>
+<line x1="260" y1="92" x2="420" y2="92" stroke="#555C66"/>
+<path d="M420 92 L414 88 L414 96 Z" fill="#555C66"/>
+<text x="340" y="87" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2 one request: form, Idempotency-Key</text>
+<path d="M420 114 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="450" y="122" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">3 bind operation, seal (Ed25519)</text>
+<line x1="420" y1="152" x2="580" y2="152" stroke="#555C66"/>
+<path d="M580 152 L574 148 L574 156 Z" fill="#555C66"/>
+<text x="500" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4 POST /v1/payment_intents, COSE_Sign1</text>
+<line x1="580" y1="182" x2="420" y2="182" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M420 182 L426 178 L426 186 Z" fill="#555C66"/>
+<text x="500" y="177" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">5 sealed answer, request-id</text>
+<path d="M420 204 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="450" y="212" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">6 verify pinned keys, unwrap JSON</text>
+<line x1="420" y1="242" x2="260" y2="242" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M260 242 L266 238 L266 246 Z" fill="#555C66"/>
+<text x="340" y="237" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">7 an ordinary response</text>
+<line x1="260" y1="272" x2="100" y2="272" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 272 L106 268 L106 276 Z" fill="#555C66"/>
+<text x="180" y="267" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">8 typed object</text>
+</svg>

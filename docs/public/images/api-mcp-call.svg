@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img" aria-labelledby="t d"><title id="t">One MCP tool call</title><desc id="d">The agent reads the protected-resource metadata at /mcp/v1 and learns the authorization server is the vpay OP at /v1/oauth. It gets a token with client_credentials and private_key_jwt for the audience {public_base_url}/mcp/v1. It sends a JSON-RPC tools/call with the bearer token. The transport checks Origin, token and MCP headers, MerchantMcpAuth checks the audience, the client-to-merchant link and the kill switch, the procedure policy requires payments:write for a write, then the same function the /v1 route runs answers with the /v1 object reshaped in three named places.</desc><rect width="680" height="340" rx="10" fill="#fff"/>
+<rect x="40" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="100" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Agent</text>
+<line x1="100" y1="36" x2="100" y2="330" stroke="#D0D4DA"/>
+<rect x="200" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="260" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">vpay OP</text>
+<line x1="260" y1="36" x2="260" y2="330" stroke="#D0D4DA"/>
+<rect x="360" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="420" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">/mcp/v1</text>
+<line x1="420" y1="36" x2="420" y2="330" stroke="#D0D4DA"/>
+<rect x="520" y="10" width="120" height="26" rx="4" fill="#F5F6F7" stroke="#8a9099"/><text x="580" y="27" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">/v1 function</text>
+<line x1="580" y1="36" x2="580" y2="330" stroke="#D0D4DA"/>
+<line x1="100" y1="62" x2="420" y2="62" stroke="#555C66"/>
+<path d="M420 62 L414 58 L414 66 Z" fill="#555C66"/>
+<text x="260" y="57" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">1 GET oauth-protected-resource</text>
+<line x1="420" y1="92" x2="100" y2="92" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 92 L106 88 L106 96 Z" fill="#555C66"/>
+<text x="260" y="87" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2 authz server = /v1/oauth</text>
+<line x1="100" y1="122" x2="260" y2="122" stroke="#555C66"/>
+<path d="M260 122 L254 118 L254 126 Z" fill="#555C66"/>
+<text x="180" y="117" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">3 client_credentials, aud = MCP URL</text>
+<line x1="260" y1="152" x2="100" y2="152" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 152 L106 148 L106 156 Z" fill="#555C66"/>
+<text x="180" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">4 token, aud = MCP resource</text>
+<line x1="100" y1="182" x2="420" y2="182" stroke="#555C66"/>
+<path d="M420 182 L414 178 L414 186 Z" fill="#555C66"/>
+<text x="260" y="177" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">5 tools/call, Bearer token</text>
+<path d="M420 204 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="450" y="212" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">6 Origin, token, kill switch</text>
+<path d="M420 234 h24 v14 h-24" fill="none" stroke="#555C66"/><text x="450" y="242" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">7 procedure @allow (write scope)</text>
+<line x1="420" y1="272" x2="580" y2="272" stroke="#555C66"/>
+<path d="M580 272 L574 268 L574 276 Z" fill="#555C66"/>
+<text x="500" y="267" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">8 the same function as the route</text>
+<line x1="580" y1="302" x2="100" y2="302" stroke="#555C66" stroke-dasharray="5 4"/>
+<path d="M100 302 L106 298 L106 306 Z" fill="#555C66"/>
+<text x="340" y="297" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">9 /v1 object, reshaped in 3 places</text>
+</svg>

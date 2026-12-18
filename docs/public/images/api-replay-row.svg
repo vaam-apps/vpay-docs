@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 190" width="680" height="190" role="img" aria-labelledby="t d"><title id="t">A replay-cache row</title><desc id="d">A (kid, cti) is Unseen. The first request that verifies makes it Recorded. A second request inside the window is refused with a 401 and the row stays Recorded. When the window closes the next claim takes the row over, back to Unseen. The worker hourly sweep deletes it.</desc><rect width="680" height="190" rx="10" fill="#fff"/>
+<rect x="40" y="70" width="140" height="40" rx="6" fill="#F5F6F7" stroke="#8a9099"/><text x="110" y="95" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Unseen</text>
+<rect x="400" y="70" width="140" height="40" rx="6" fill="#F5F6F7" stroke="#8a9099"/><text x="470" y="95" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#14171C">Recorded</text>
+<line x1="180" y1="80" x2="400" y2="80" stroke="#555C66"/><path d="M400 80 l-7 -4 v8 z" fill="#555C66"/>
+<text x="290" y="72" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">first request verifies</text>
+<line x1="400" y1="102" x2="180" y2="102" stroke="#555C66" stroke-dasharray="5 4"/><path d="M180 102 l7 -4 v8 z" fill="#555C66"/>
+<text x="290" y="120" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">window closes, next claim takes over</text>
+<path d="M470 70 v-30 h30 v30" fill="none" stroke="#555C66"/>
+<text x="515" y="45" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">2nd request in window: 401</text>
+<line x1="470" y1="110" x2="470" y2="150" stroke="#555C66"/><path d="M470 150 l-4 -7 h8 z" fill="#555C66"/>
+<text x="480" y="168" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#14171C">worker hourly sweep deletes it</text>
+</svg>
